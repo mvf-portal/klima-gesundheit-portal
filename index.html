@@ -1927,8 +1927,8 @@
               <span class="schritt-erkl"><b>Gezielt recherchieren:</b> Begriff in alle Datenbank-Kacheln eintragen, dann einzeln öffnen</span>
             </span>
             <span class="schritt" data-nr="2">
-              <button class="btn-meta" id="goMeta" type="button" title="Fragt sieben Datenbanken unmittelbar ab und zeigt die Treffer hier auf der Seite">Treffer direkt anzeigen</button>
-              <span class="schritt-erkl"><b>Schnellüberblick:</b> Treffer aus sieben Datenbanken hier auf der Seite, mit Download</span>
+              <button class="btn-meta" id="goMeta" type="button" title="Fragt alle Metasuche-Datenbanken unmittelbar ab und zeigt die Treffer hier auf der Seite">Treffer direkt anzeigen</button>
+              <span class="schritt-erkl"><b>Schnellüberblick:</b> Treffer aus <span id="cntMetaB">7</span> Datenbanken hier auf der Seite, mit Download</span>
             </span>
           </div>
           <!-- Datenschutzhinweis direkt am Knopf (Canvas 2 von Mariann, Post-it
@@ -3835,6 +3835,27 @@ function mtJson(url, zweiterVersuch){
     .finally(function(){ clearTimeout(uhr); });
 }
 
+// Dieselbe Abfrage als POST mit JSON-Koerper. Gebraucht fuer den Health Study
+// Hub, dessen Suche keine Adresse mit Parametern annimmt, sondern einen
+// Koerper verlangt. Zeitgrenze und Nachfassen sind bewusst dieselben wie oben,
+// damit sich keine Quelle anders verhaelt als die anderen.
+function mtJsonPost(url, koerper, zweiterVersuch){
+  const ctrl = new AbortController();
+  const uhr = setTimeout(function(){ ctrl.abort(); }, MT_ZEIT * 1000);
+  return fetch(url, {method: 'POST', signal: ctrl.signal, referrerPolicy: 'no-referrer',
+                     headers: {'Content-Type': 'application/json'},
+                     body: JSON.stringify(koerper)})
+    .then(function(r){
+      if((r.status === 429 || r.status === 503) && !zweiterVersuch){
+        return new Promise(function(fertig){ setTimeout(fertig, 1500); })
+          .then(function(){ return mtJsonPost(url, koerper, true); });
+      }
+      if(!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .finally(function(){ clearTimeout(uhr); });
+}
+
 // Zusammenfassungen kommen je nach Quelle mit Auszeichnung (Crossref liefert
 // JATS-XML). Fuer Anzeige und Download wird reiner Text gebraucht.
 function mtText(v){
@@ -3882,6 +3903,25 @@ const MT_CT_STATUS = {
   'NO_LONGER_AVAILABLE':     'nicht mehr verfügbar',
   'APPROVED_FOR_MARKETING':  'zugelassen',
   'WITHHELD':                'zurückgehalten'
+};
+
+// Der Health Study Hub fuehrt nicht nur Studien, sondern auch deren Material.
+// Diese Art steht in der Trefferliste an der Stelle der Zeitschrift, denn sie
+// ist die Auskunft, die hier zaehlt: Ein Fragebogen ist etwas anderes als eine
+// Studie. Die Bezeichnungen sind am 01.12.2026 von der Startseite des Hubs
+// abgelesen. Unbekannte Werte werden unveraendert durchgereicht, lieber
+// englisch als leer.
+const MT_HSH_ART = {
+  'Study':                            'Studie',
+  'Substudy':                         'Teilstudie',
+  'Dataset':                          'Datensatz',
+  'Registry':                         'Register',
+  'Questionnaire':                    'Fragebogen',
+  'Data dictionary':                  'Datenwörterbuch',
+  'Code book':                        'Codebuch',
+  'Manual of operations (SOPs)':      'Verfahrensanweisung',
+  'Other data collection instrument': 'weiteres Erhebungsinstrument',
+  'Other study document':             'weiteres Studiendokument'
 };
 
 // Jede Quelle liefert {gesamt, liste}. Ein Treffer traegt immer dieselben
@@ -4128,6 +4168,58 @@ const MT_QUELLEN = [
                        ? d.hits.total.value : d.hits.total)) || liste.length;
       return {gesamt: +gesamt || liste.length, liste: liste};
     }
+  },
+  {
+    id: 'hsh', n: 'Health Study Hub', art: 'Studienregister',
+    u: 'https://health-study-hub.de/',
+    hole: async function(term, seite){
+      // Die einzige Quelle dieser Liste, die einen POST verlangt. Die
+      // Parameternamen sind am 01.12.2026 gemessen, nicht geraten: perPage
+      // ist die Seitengroesse, start der Versatz. page, limit, size und
+      // offset werden stillschweigend ignoriert und liefern immer dieselbe
+      // erste Seite - ein Blaetterfehler, den man nie bemerkt haette.
+      const d = await mtJsonPost('https://health-study-hub.de/api/resources/', {
+        q: term,
+        perPage: MT_PRO_SEITE,
+        start: (seite - 1) * MT_PRO_SEITE
+      });
+      const liste = (d.content || []).map(function(e){
+        const r = e.resource || {};
+        const t = r.titles || [];
+        const kennung = r.identifier || '';
+        // Der Hub fuehrt deutsche und englische Fassungen nebeneinander, und
+        // die Sprachangabe stimmt nicht immer. Genommen wird deshalb die
+        // erste Fassung, nicht die mit dem schoensten Etikett.
+        const bes = (r.descriptions || []);
+        const deutsch = bes.filter(function(b){ return /^DE/.test(b.language || ''); })[0];
+        const erster = (r.contributors || [])[0] || {};
+        const person = erster.personal
+          ? [erster.personal.givenName, erster.personal.familyName].filter(Boolean).join(' ')
+          : '';
+        const haus = ((erster.affiliations || [])[0] || {}).name || erster.name || '';
+        return {
+          titel: mtText(t[0] && t[0].text),
+          // Eine Studie hat keine Autoren, sondern Beteiligte. Person vor
+          // Einrichtung, weil die Person die genauere Angabe ist.
+          autoren: (person || haus) ? [person || haus] : [],
+          // An der Stelle der Zeitschrift steht die Art des Datensatzes. Der
+          // Hub fuehrt nicht nur Studien, sondern auch Fragebogen,
+          // Datenwoerterbucher und Verfahrensanweisungen, und das ist die
+          // Auskunft, die hier zaehlt.
+          journal: MT_HSH_ART[(r.classification || {}).type] || (r.classification || {}).type || '',
+          // Ein Erscheinungsjahr gibt die Trefferliste nicht her. Lieber leer
+          // als ein Jahr, das aus einem anderen Feld gedeutet wurde.
+          jahr: '',
+          doi: '',
+          pmid: '',
+          url: kennung ? 'https://health-study-hub.de/resource/' + encodeURIComponent(kennung) : '',
+          abstract: mtText((deutsch || bes[0] || {}).text),
+          oaUrl: r.webpage || '',
+          kennung: kennung
+        };
+      }).filter(function(t){ return t.titel; });
+      return {gesamt: +d.totalElements || liste.length, liste: liste};
+    }
   }
 ];
 
@@ -4154,6 +4246,9 @@ const metaArtBox  = document.getElementById('metaArt');
 const metaBlaetterEl = document.getElementById('metaBlaetter');
 
 setzeZahl('cntMeta', MT_QUELLEN.length);
+// Dieselbe Zahl am Knopf. Sie stand bis zum 01.12.2026 als Wort "sieben"
+// im Markup und waere beim achten Quelle still falsch geworden.
+setzeZahl('cntMetaB', MT_QUELLEN.length);
 
 // Ein Treffer kann in allen vier Quellen stehen. Zusammengelegt wird ueber
 // die DOI, ersatzweise ueber die PubMed-Nummer, zuletzt ueber den auf
