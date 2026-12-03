@@ -2438,62 +2438,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "2. Dez. 2026, 03:16 Uhr";
+const SNAP_DATE = "3. Dez. 2026, 05:00 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Int J Biometeorol", year:"2026", pmid:"43117555",
-    author:"Pereira SR et al.", pubdate:"01.12.2026",
+    journal:"JMIR Public Health Surveill", year:"2026", pmid:"43123712",
+    author:"Jang G et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Hitzebedingte Erkrankungen vorhersagen: Machine-Learning-Methode für Warnsysteme",
+    sum:"Studie entwickelt Machine-Learning-Modelle zur Vorhersage regionaler hitzebedingter Erkrankungen in Südkorea und identifiziert zusätzliche Hochrisiko-Tage, die aktuelle Hitzewellenwarnungen nicht erfassten.",
+    result:"Das LSTM-Modell zeigte beste Vorhersageleistung (R²=0,86). Zusätzliche Warntage ohne offizielle Warnungen: Niveau 3 mit Komplementärquote 0,71, Niveau 4 mit 1,00. Bis 2070 könnten zusätzliche Warntage um 12–27 Tage (Niveau 3) und 10–18 Tage (Niveau 4) ansteigen. Alter und WBGT waren Schlüsselprädiktoren.",
+    transfer:"Südkorea, gemäßigte Klimazone; Methodik auf Deutschland übertragbar, aber Temperaturschwellen regional unterschiedlich."
+  },
+  {
+    journal:"Sci Prog", year:"2026", pmid:"43123629",
+    author:"Supphapipat A et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Feinstaubexposition vor Herzoperation erhöht postoperative Komplikationen",
+    sum:"Studie untersucht, ob Kurzzeit-PM₂.₅-Exposition vor elektiver Bypassoperation das Komplikationsrisiko erhöht.",
+    result:"Postoperative Morbidität trat in 24,3% (220/907) auf. Höchste vs. niedrigste PM₂.₅-Quartile zeigten OR 2,06 (95%-KI: 1,03–4,11, p=0,041; Trend p=0,033). Pro 10 µg/m³ Exposition am Vortag der Operation: OR 1,24 (95%-KI: 1,07–1,45). Nichtlineare Dosis-Wirkungs-Beziehung beobachtet.",
+    transfer:"Thailand, aber kardiovaskuläre Anfälligkeit universell; Methodik und Kritikalität des Operationstimings relevant für deutsches OP-Management."
+  },
+  {
+    journal:"Continuum (Minneap Minn)", year:"2026", pmid:"43122800",
+    author:"Diaz MM et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Klimawandel und Gehirngesundheit: Luftqualität, Hitze, neue Infektionen",
+    sum:"Narrative Übersichtsarbeit für Neurologen zu Mechanismen, wie Klimawandel (Luftverschmutzung, Extremtemperaturen, Vektorverschiebung) neurologische Erkrankungen auslöst.",
+    result:"Feinstaub (PM₂.₅, NO₂) assoziiert mit erhöhtem Schlaganfall-, Demenz-, Parkinson-, MS- und Migrainerisiko. Extreme Hitze und Kälte erhöhen Schlaganfall, Dementia-Hospitalisierungen und Mortalität; nächtliche Temperaturerhöhung beeinträchtigt Schlafarchitektur. Vektorverschiebung expandiert Lyme-Erkrankung, West-Nil-Virus, Kokzidioidomykose.",
+    transfer:"USA/Nordamerika, aber Pathomechanismen klimazonenunabhängig; Vektoren in Mitteleuropa expandierend."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43121706",
+    author:"Ran X et al.", pubdate:"17.11.2026",
+    added:"02.12.2026",
+    title:"Temperatur und Stickoxide: Auslöser für Diabetes-Hospitalisierungen",
+    sum:"Studie untersucht Zusammenhang zwischen meteorologischen Faktoren, Luftschadstoffexposition und Krankenhausaufnahmen wegen Typ-2-Diabetes in Urumqi.",
+    result:"Tiefe Temperaturen (5. Perzentil -13,08 °C) zeigten erhöhtes Hospitalisierungsrisiko (RR 1,47, 95%-KI: 1,14–1,90) über 0–21 Tage. Stickstoffdioxid (NO₂) war positiv assoziiert mit Aufnahmen (multivariabel adjustiert). Ozon zeigte saisonale Muster; Kältewellen verstärkten Ozon-Effekt (Interaktions-RR 1,68, 95%-KI: 1,05–2,70).",
+    transfer:"China, aber Mechanismus und Risikogruppen-Prinzip relevant; absolute Temperaturschwellen nicht auf Deutschland übertragbar."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43115408",
+    author:"Wang C et al.", pubdate:"16.11.2026",
     added:"01.12.2026",
-    title:"Extremhitze und respiratorische Mortalität in Zentralbrasilien",
-    sum:"Kommunale Langzeituntersuchung zur Assoziation zwischen Extremhitzeereignissen und atemwegsbedingt Todesfällen unter Berücksichtigung sozioökonomischer und ökologischer Gradienten.",
-    result:"In 79 Gemeinden Mato Grosso do Suls war Extremhitze-Exposition (Tage ≥5 °C über monatlichem Durchschnitt) signifikant mit respiratorischer Mortalität assoziiert (β = 0,261; 95%-KI: 0,011–0,511; p = 0,041). Ein Unterschied von 100 Extremhitzetagen entsprach ca. 26 zusätzlichen respiratorischen Todesfällen pro 100.000 Einwohner. Grünflächenanteil modifizierte diese Assoziation nicht. Drei Risikotypologien identifiziert: Gemeinden mit hoher Hitze, Entwaldung und ungünstigen respiratorischen Profilen besonders gefährdet.",
-    transfer:"Tropen – Temperaturschwellen nicht übertragbar; Methodik und Risikostratifizierung relevant"
+    title:"Luftverschmutzung und Schlafstörungen: Metaanalyse belegt Zusammenhang",
+    sum:"Systematische Übersichtsarbeit und Metaanalyse untersucht Assoziationen zwischen Luftschadstoffexposition und adversem Schlaf.",
+    result:"22 Studien mit 3,6 Mio. Teilnehmern eingeschlossen. PM₂.₅ zeigte OR 1,43 (95%-KI: 1,25–1,64) pro 10 µg/m³, aber nach Trim-and-Fill-Adjustment nicht signifikant (OR 1,12, 95%-KI: 0,89–1,42). PM₁₀, NO₂ und Black Carbon positiv assoziiert mit Schlafstörungen. Heterogenität substanziell (PM₂.₅ I²=96,4%).",
+    transfer:"Global, aber schlafhygienische Effekte von Luftqualität universell relevant für deutsche Public-Health-Praxis."
   },
   {
-    journal:"Risk Anal", year:"2026", pmid:"43117071",
-    author:"He Q et al.", pubdate:"Dez. 2026",
+    journal:"J Ethnobiol Ethnomed", year:"2026", pmid:"43114497",
+    author:"Vasconcelos CD et al.", pubdate:"08.09.2026",
     added:"01.12.2026",
-    title:"Mobilitätsmuster nach Hurrikan Helene 2024",
-    sum:"GPS-Mobilitätsdatenanalyse zu post-katastrophalen Reiseveränderungen nach Hurrikan Helene (Kategorie 4, September 2024, &gt;230 Todesfälle) in Bezug auf Evakuierungsbefehle, Sturmintensität und soziodemographische Disparitäten.",
-    result:"Evakuierungsbefehle erhöhten Mobilität; hohe Windgeschwindigkeiten verringerten sie. Gemeinden mit niedrigerem Einkommen, ländliche Gebiete und höherem Schwarzenanteil zeigten stärkste Mobilitätsrückgänge (Ressourcenmangel). Reichere, urbane und höher gebildete Regionen behielten größere Mobilität. Positive soziale Sentimentalität assoziiert mit höherer Mobilität (Odds-Ratios zeigten signifikante Disparitäten). Befunde deuten auf strukturelle Barrieren in der post-desaströsen Reaktion.",
-    transfer:"USA – Versorgungsstruktur weniger ähnlich; Methodik und Equity-Aspekte für Deutschland relevant"
-  },
-  {
-    journal:"Front Public Health", year:"2026", pmid:"43115816",
-    author:"Belgardt AJ et al.", pubdate:"16.11.2026",
-    added:"01.12.2026",
-    title:"Flüssigkeitszufuhr bei Kindern unter Klimawandel",
-    sum:"Übersichtsarbeit zu Dehydrierungsrisiken bei Kindern durch Hitzebelastung im Klimawandel und Mängeln in aktuellen Trinkempfehlungen.",
-    result:"Die Studie identifiziert erhebliche Wissenslücken bei der Flüssigkeitshomöostase von Kindern unter Hitzeexposition. Aktuelle Trinkempfehlungen berücksichtigen nicht ausreichend die verstärkte Dehydrierungsgefahr durch Klimawandel. Freiwillige Dehydrierung ist unter Kindern weit verbreitet; unzureichende Wasserzufuhr führt zu kurz- und langfristigen Gesundheitsproblemen. Die Autorin ruft zu dringender Forschung auf, um klimasensible Trinkempfehlungen zu entwickeln.",
-    transfer:"Deutschsprachiger Raum, Fachüberblick zu Risikogruppen und Prävention"
-  },
-  {
-    journal:"Medicina (Kaunas)", year:"2026", pmid:"43091562",
-    author:"Lombardo C et al.", pubdate:"06.11.2026",
-    added:"26.11.2026",
-    title:"Temperament und Klimaangst: Psychologische Vulnerabilität",
-    sum:"Querschnittstudie (n=209 italienische Erwachsene, Mai–Dezember 2024) zur Assoziation zwischen affektiven Temperamenten und Eco-Anxiety-Dimensionen.",
-    result:"Regressionsmodelle erklärten 16–22% der Varianz. Ängstliches Temperament war konsistentester Korrelat für affektive Symptome, Rumination, Verhaltenssymptome und persönliche Angst (alle signifikant). Zyklothymes Temperament assoziiert mit Verhaltenssymptomen und persönlicher Angst, nicht aber Rumination nach Korrektur für multiples Testen. Frauen berichteten höhere ängstliche Temperamentswerte und persönliche Angst. Nach Adjustierung für Alter/Geschlecht verschwanden Assoziationen mit persönlicher Angst.",
-    transfer:"Europa, qualitativ-psychologische Fragestellung; Temperament als Vulnerabilitätsfaktor universal"
-  },
-  {
-    journal:"Health Place", year:"2026", pmid:"42766892",
-    author:"Feeney S et al.", pubdate:"21.09.2026",
-    added:"21.09.2026",
-    title:"Luftschadstoffbelastung an Wohn-, Arbeits- und Schulorten in Irland",
-    sum:"Studie zu unterschiedlichen Feinstaubbelastungen (PM2,5, PM10, NO2, O3) an Wohnort versus Arbeits-/Schulort unter Berücksichtigung von Pendlermustern.",
-    result:"Durchschnittliche PM2,5-, PM10- und besonders NO2-Konzentrationen waren am Arbeits-/Schulort höher als am Wohnort; für Ozon umgekehrt. Unterschiede besonders ausgeprägt bei Pendlerströmen zwischen rural und urban (z. B. Unterschiede &gt;10 μg/m³ für NO2 in manchen Fällen). Sozioökonomisch besser gestellte Gruppen zeigten größere Kontraste zwischen Wohn- und Arbeitsplatzbelastung.",
-    transfer:"Mitteleuropa, vergleichbare Versorgungsstruktur; Methodik übertragbar"
-  },
-  {
-    journal:"BMC Vet Res", year:"2026", pmid:"43114474",
-    author:"Maia C et al.", pubdate:"09.09.2026",
-    added:"01.12.2026",
-    title:"Frühwarnsystem für Leishmaniose in Portugal: Protokoll und Machbarkeit",
-    sum:"Prospektive Längsschnittstudie zur Machbarkeit eines integrierten Early Warning and Response System (EWRS) kombiniert mit Schulung zur Prävention der Zoonose-Leishmaniose unter Hundehaltern in Portugal (klimabedingte Vektorausbreitung).",
-    result:"Studienprotokoll evaluiert Wissens-, Wahrnehmungs- und Verhaltensänderungen (KPP-Scores) vor/nach Schulung und am Ende der Sandfliegenzeit. Intervention umfasst Schulungsmaterialien (Flyer, Videos, Einzelterminen) und saisonale EWRS-Mitteilungen. Folgenabschätzung durch Telefonabruf zur Einhaltung von Schutzmaßnahmen (Repellentien, Nachtschutz). One-Health-Ansatz zur Reduktion der Zoonose-Übertragung; methodische Stärken: prospektives Längsschnittsdesign mit Baseline-Querschnitt.",
-    transfer:"Mittelmeerraum, südliche Europa; Vektorbioökologie klimaabhängig, aber Warnsystem-Methodik übertragbar"
+    title:"Klimawandel und traditionelles Feuer: Wahrnehmungen am Rande eines Nationalparks",
+    sum:"Qualitative Interviewstudie dokumentiert lokale Wahrnehmungen von Feuer, Waldbrandrisiken und Klimawandelfolgen bei 50 Bewohnern eines Schutzgebiets in Brasilien.",
+    result:"90% nannten Umweltschäden durch Feuer (Vegetationsverlust, Tiertod, Wasserdegradation); 76% verbanden häufigere/intensivere Feuer mit heißeren, trockeneren, weniger vorhersehbaren Bedingungen; 36% berichteten, traditionelle Feuernutzung sei riskanter geworden; 60% betonten Prävention, 56% Umweltbildung, 24% Gesundheitsfolgen als Prioritäten.",
+    transfer:"Brasilien/Tropen, aber Adaptationsprinzipien und Klimawahrnehmung lokal wertvoll; für Deutschland ist Methodik (qualitative Risikowahrnehmung) übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2518,7 +2518,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "02.12.2026";
+const NEWS_STAND = "03.12.2026";
 const NEWS = [
   {titel:"Menschen zweifeln an der Handlungsfähigkeit des Staates im Klimaschutz", datum:"2026-11-10", url:"https://www.monitor-versorgungsforschung.de/news/menschen-zweifeln-an-der-handlungsfaehigkeit-des-staates-im-klimaschutz/"},
   {titel:"Hitzeschutz-Erklärung für Europa: IKK classic unterzeichnet", datum:"2026-08-31", url:"https://www.monitor-versorgungsforschung.de/news/hitzeschutz-erklaerung-fuer-europa-ikk-classic-unterzeichnet/"},
