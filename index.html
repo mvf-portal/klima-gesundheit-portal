@@ -2438,62 +2438,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "3. Dez. 2026, 05:00 Uhr";
+const SNAP_DATE = "4. Dez. 2026, 05:00 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"JMIR Public Health Surveill", year:"2026", pmid:"43123712",
-    author:"Jang G et al.", pubdate:"02.12.2026",
+    journal:"Age Ageing", year:"2026", pmid:"43126475",
+    author:"Takemura K et al.", pubdate:"30.11.2026",
     added:"02.12.2026",
-    title:"Hitzebedingte Erkrankungen vorhersagen: Machine-Learning-Methode für Warnsysteme",
-    sum:"Studie entwickelt Machine-Learning-Modelle zur Vorhersage regionaler hitzebedingter Erkrankungen in Südkorea und identifiziert zusätzliche Hochrisiko-Tage, die aktuelle Hitzewellenwarnungen nicht erfassten.",
-    result:"Das LSTM-Modell zeigte beste Vorhersageleistung (R²=0,86). Zusätzliche Warntage ohne offizielle Warnungen: Niveau 3 mit Komplementärquote 0,71, Niveau 4 mit 1,00. Bis 2070 könnten zusätzliche Warntage um 12–27 Tage (Niveau 3) und 10–18 Tage (Niveau 4) ansteigen. Alter und WBGT waren Schlüsselprädiktoren.",
-    transfer:"Südkorea, gemäßigte Klimazone; Methodik auf Deutschland übertragbar, aber Temperaturschwellen regional unterschiedlich."
+    title:"Hitzekrankheiten und Alzheimer-Risiko im Alter",
+    sum:"Verschachtelte Fall-Kontroll-Studie (104.360 Fälle, 514.520 Kontrollen) in Japan zu Langzeitfolgen von Hitzekrankheiten auf Demenzrisiko bei Älteren (≥65 Jahre).",
+    result:"Hitzekrankheiten waren mit erhöhtem Alzheimer-Risiko assoziiert (OR 1,57; 95%-KI 1,50–1,64). Risiko stieg dosisabhängig: leichte HRI (OR 1,50), mittelschwere (OR 1,70), schwere (OR 2,20; 95%-KI 1,94–2,50). Effekt war deutlich und konsistent.",
+    transfer:"Japan, gemäßigte Klimazone mit alternder Bevölkerung wie Deutschland; neurologische Langzeitfolgen von Hitze bislang wenig beachtet, Findings sind methodisch robust."
   },
   {
-    journal:"Sci Prog", year:"2026", pmid:"43123629",
-    author:"Supphapipat A et al.", pubdate:"02.12.2026",
+    journal:"Front Public Health", year:"2026", pmid:"43129075",
+    author:"Mesihovic-Dinarevic S et al.", pubdate:"18.11.2026",
+    added:"03.12.2026",
+    title:"Luftverschmutzung und Atemwegserkrankungen bei Kindern und Erwachsenen",
+    sum:"Querschnittsstudie in Sarajevo (1.800 Kinder, 883 Erwachsene) zur Assoziation zwischen Feinstaubbelastung (PM10, PM2,5, NO2, SO2) und Atemwegserkrankungen.",
+    result:"PM10-Anstieg um 10 μg/m³ war mit erhöhtem Asthmarisiko bei Kindern assoziiert (OR 1,47; 95%-KI 1,15–1,88). NO2 zeigte Assoziationen mit chronischer Bronchitis (OR 1,45) und Husten (OR 1,55). PM2,5 überschritt WHO-Richtwerte an 65–73% der Tage, NO2 an 64–93% der Tage.",
+    transfer:"Südosteuropa mit vergleichbarem Klima und Luftqualitätsproblemen wie Südmitteleuropa; Risikogruppe Kinder bestätigt."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43128802",
+    author:"Litvinchuk S et al.", pubdate:"18.11.2026",
+    added:"03.12.2026",
+    title:"Dekarbonisierung von Gesundheitssystemen als Resilienzstrategie",
+    sum:"Fallstudie des Alberta Health Services (2013–2024) zur Frage, wie Klimadekarbonisierung von Krankenhäusern neben Emissionsreduktion auch Kapazität, Personalressourcen und finanzielle Nachhaltigkeit unter Klimastress bewältigen kann.",
+    result:"Dekarbonisierung kann einen dreifachen Vorteil generieren: Verbesserung der Bevölkerungsgesundheit, Personalunterstützung und Fiskalisierung. Purpose-Preserving Resilience (PPR) erfordert Einbettung in Governance, Kapazitätsplanung und Infrastrukturauslegung – sonst entstehen neue Lasten an anderer Stelle.",
+    transfer:"Kanadisches Provinzsystem mit Langzeit-Betriebsdaten; Governance- und Adaptationsprinzipien auf deutsches Gesundheitswesen übertragbar."
+  },
+  {
+    journal:"Front Neurol", year:"2026", pmid:"43121751",
+    author:"Pang Y et al.", pubdate:"17.11.2026",
     added:"02.12.2026",
-    title:"Feinstaubexposition vor Herzoperation erhöht postoperative Komplikationen",
-    sum:"Studie untersucht, ob Kurzzeit-PM₂.₅-Exposition vor elektiver Bypassoperation das Komplikationsrisiko erhöht.",
-    result:"Postoperative Morbidität trat in 24,3% (220/907) auf. Höchste vs. niedrigste PM₂.₅-Quartile zeigten OR 2,06 (95%-KI: 1,03–4,11, p=0,041; Trend p=0,033). Pro 10 µg/m³ Exposition am Vortag der Operation: OR 1,24 (95%-KI: 1,07–1,45). Nichtlineare Dosis-Wirkungs-Beziehung beobachtet.",
-    transfer:"Thailand, aber kardiovaskuläre Anfälligkeit universell; Methodik und Kritikalität des Operationstimings relevant für deutsches OP-Management."
+    title:"Guillain-Barré-Syndrom als neurologische Komplikation von Hitzeschlag",
+    sum:"Narrativer Review zu Pathophysiologie, Epidemiologie und Management von Guillain-Barré-Syndrom (GBS) als seltener aber lebensbedrohlicher Folge von Hitzeschlag.",
+    result:"GBS nach Hitzeschlag entsteht durch Entzündung und oxidativen Stress mit peripherer Neuropathie; ältere Männer sind stärker gefährdet. Diagnostik nutzt Liquoranalyse, Neurophysiologie und klinische Kriterien. Behandlung: Immunglobuline, Plasmapherese, Beatmung, Rehabilitation. Fälle nehmen zu, standardisierte Therapieprotokolle fehlen noch.",
+    transfer:"China, aber Mechanismus und Risikogruppen-Profil klimazonenunabhängig; relevante Komplikation für deutsche Hitzenotfall-Versorgung."
   },
   {
-    journal:"Continuum (Minneap Minn)", year:"2026", pmid:"43122800",
-    author:"Diaz MM et al.", pubdate:"02.12.2026",
+    journal:"BMC Public Health", year:"2026", pmid:"43127429",
+    author:"Wang Z et al.", pubdate:"19.08.2026",
     added:"02.12.2026",
-    title:"Klimawandel und Gehirngesundheit: Luftqualität, Hitze, neue Infektionen",
-    sum:"Narrative Übersichtsarbeit für Neurologen zu Mechanismen, wie Klimawandel (Luftverschmutzung, Extremtemperaturen, Vektorverschiebung) neurologische Erkrankungen auslöst.",
-    result:"Feinstaub (PM₂.₅, NO₂) assoziiert mit erhöhtem Schlaganfall-, Demenz-, Parkinson-, MS- und Migrainerisiko. Extreme Hitze und Kälte erhöhen Schlaganfall, Dementia-Hospitalisierungen und Mortalität; nächtliche Temperaturerhöhung beeinträchtigt Schlafarchitektur. Vektorverschiebung expandiert Lyme-Erkrankung, West-Nil-Virus, Kokzidioidomykose.",
-    transfer:"USA/Nordamerika, aber Pathomechanismen klimazonenunabhängig; Vektoren in Mitteleuropa expandierend."
+    title:"Feinstaub (PM2,5) und Grippe-Anfälligkeit",
+    sum:"Regionale Fall-Kreuzungs-Studie (32.407 Influenzafälle, 2023–2025) in 13 chinesischen Städten zu Kurzzeit-PM2,5-Exposition und Gripperisiko mit Effektmodifikation nach Alter und Influenza-Subtyp.",
+    result:"Jeder 100-μg/m³-Anstieg in PM2,5 erhöhte Gripperisiko am selben Tag (OR 1,051; 95%-KI 1,025–1,077) und kumulativ über 3 Tage (OR 1,067; 95%-KI 1,032–1,103). Effekt stärker bei Kindern (0–14 Jahre) und A(H3)-Epidemien; keine Unterschiede nach Alter &gt;65 Jahren oder Geschlecht. Effekt ganzjährig und robust gegenüber Co-Pollutanten.",
+    transfer:"Tropen/Subtropik, aber Mechanismus (PM2,5-vermittelte Infektanfälligkeit) und vulnerable Gruppen (Kinder) sind übertragbar auf gemäßigte Zonen."
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43121706",
-    author:"Ran X et al.", pubdate:"17.11.2026",
+    journal:"BMC Public Health", year:"2026", pmid:"43127408",
+    author:"Wilson S et al.", pubdate:"07.08.2026",
     added:"02.12.2026",
-    title:"Temperatur und Stickoxide: Auslöser für Diabetes-Hospitalisierungen",
-    sum:"Studie untersucht Zusammenhang zwischen meteorologischen Faktoren, Luftschadstoffexposition und Krankenhausaufnahmen wegen Typ-2-Diabetes in Urumqi.",
-    result:"Tiefe Temperaturen (5. Perzentil -13,08 °C) zeigten erhöhtes Hospitalisierungsrisiko (RR 1,47, 95%-KI: 1,14–1,90) über 0–21 Tage. Stickstoffdioxid (NO₂) war positiv assoziiert mit Aufnahmen (multivariabel adjustiert). Ozon zeigte saisonale Muster; Kältewellen verstärkten Ozon-Effekt (Interaktions-RR 1,68, 95%-KI: 1,05–2,70).",
-    transfer:"China, aber Mechanismus und Risikogruppen-Prinzip relevant; absolute Temperaturschwellen nicht auf Deutschland übertragbar."
-  },
-  {
-    journal:"Front Public Health", year:"2026", pmid:"43115408",
-    author:"Wang C et al.", pubdate:"16.11.2026",
-    added:"01.12.2026",
-    title:"Luftverschmutzung und Schlafstörungen: Metaanalyse belegt Zusammenhang",
-    sum:"Systematische Übersichtsarbeit und Metaanalyse untersucht Assoziationen zwischen Luftschadstoffexposition und adversem Schlaf.",
-    result:"22 Studien mit 3,6 Mio. Teilnehmern eingeschlossen. PM₂.₅ zeigte OR 1,43 (95%-KI: 1,25–1,64) pro 10 µg/m³, aber nach Trim-and-Fill-Adjustment nicht signifikant (OR 1,12, 95%-KI: 0,89–1,42). PM₁₀, NO₂ und Black Carbon positiv assoziiert mit Schlafstörungen. Heterogenität substanziell (PM₂.₅ I²=96,4%).",
-    transfer:"Global, aber schlafhygienische Effekte von Luftqualität universell relevant für deutsche Public-Health-Praxis."
-  },
-  {
-    journal:"J Ethnobiol Ethnomed", year:"2026", pmid:"43114497",
-    author:"Vasconcelos CD et al.", pubdate:"08.09.2026",
-    added:"01.12.2026",
-    title:"Klimawandel und traditionelles Feuer: Wahrnehmungen am Rande eines Nationalparks",
-    sum:"Qualitative Interviewstudie dokumentiert lokale Wahrnehmungen von Feuer, Waldbrandrisiken und Klimawandelfolgen bei 50 Bewohnern eines Schutzgebiets in Brasilien.",
-    result:"90% nannten Umweltschäden durch Feuer (Vegetationsverlust, Tiertod, Wasserdegradation); 76% verbanden häufigere/intensivere Feuer mit heißeren, trockeneren, weniger vorhersehbaren Bedingungen; 36% berichteten, traditionelle Feuernutzung sei riskanter geworden; 60% betonten Prävention, 56% Umweltbildung, 24% Gesundheitsfolgen als Prioritäten.",
-    transfer:"Brasilien/Tropen, aber Adaptationsprinzipien und Klimawahrnehmung lokal wertvoll; für Deutschland ist Methodik (qualitative Risikowahrnehmung) übertragbar."
+    title:"Wie Risikogruppen auf Extremtemperatur-Schutzmaßnahmen reagieren",
+    sum:"Systematische qualitative Metareview (17 Studien) über Faktoren, die die Partizipation von Risikogruppen bei Hitze- und Kältewellen-Interventionen beeinflussen.",
+    result:"Wissen, Autonomie und Ressourcenzugang waren durchgängig zentrale Einflussfaktoren. Interventionen wurden in vier Kategorien eingeteilt: Alltagsaktivitäten, Wohnumfeld, Arbeitsschutz, Gesundheitskommunikation. Meiste Literatur behandelt Hitze; Erkenntnisse zu Kältewellen deutlich unterrepräsentiert, obwohl Kälteschäden häufiger auftreten.",
+    transfer:"Internationale Evidenz aus gemäßigten Zonen; Erkenntnisse zu Barrieren und Ermöglichern direkt auf deutsches Hitzeaktionsplanung anwendbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2504,7 +2504,7 @@ const RADAR_STAND = "03.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#klima-gesundheit";
 const RADAR_EIGENES = 1;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31", "2027-01-08"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-05-25", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-07", "2027-01-07", "2027-01-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-05-25", "2027-01-25", "2027-01-11", "2027-02-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14"], [], ["2027-01-11", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2518,9 +2518,9 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "03.12.2026";
+const NEWS_STAND = "04.12.2026";
 const NEWS = [
-  {titel:"Menschen zweifeln an der Handlungsfähigkeit des Staates im Klimaschutz", datum:"2026-11-10", url:"https://www.monitor-versorgungsforschung.de/news/menschen-zweifeln-an-der-handlungsfaehigkeit-des-staates-im-klimaschutz/"},
+  {titel:"Klimawandel verändert Hautkrankheiten: Studie aus 136 Ländern", datum:"2026-09-30", url:"https://www.monitor-versorgungsforschung.de/news/klimawandel-veraendert-hautkrankheiten-studie-aus-136-laendern/"},
   {titel:"Hitzeschutz-Erklärung für Europa: IKK classic unterzeichnet", datum:"2026-08-31", url:"https://www.monitor-versorgungsforschung.de/news/hitzeschutz-erklaerung-fuer-europa-ikk-classic-unterzeichnet/"},
 ];
 // === NEWS-BLOCK-ENDE ===
