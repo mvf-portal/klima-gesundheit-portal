@@ -1,11 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://klima.m-vf.de/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://klima.m-vf.de/studie/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://klima.m-vf.de/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://klima.m-vf.de/studie/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://klima.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://klima.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://klima.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://klima.m-vf.de/studie/43133533/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://klima.m-vf.de/studie/43132803/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://klima.m-vf.de/studie/43131030/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://klima.m-vf.de/studie/43130085/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://klima.m-vf.de/studie/43121077/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://klima.m-vf.de/studie/43073806/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://klima.m-vf.de/studie/42989190/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://klima.m-vf.de/studie/43129009/</loc><lastmod>2026-12-05</lastmod></url>
