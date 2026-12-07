@@ -2438,17 +2438,17 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "7. Dez. 2026, 05:00 Uhr";
+const SNAP_DATE = "7. Dez. 2026, 05:21 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Epidemiol Infect", year:"2026", pmid:"43121077",
-    author:"Chanda MM et al.", pubdate:"02.12.2026",
-    added:"02.12.2026",
-    title:"Vogelgrippe in Indien: Klimawandel und Landnutzung als Risikofaktoren",
-    sum:"Die Studie untersuchte mittels räumlicher Analyse, wie Klimavariablen und Landnutzungsänderungen (insbesondere Feuchtgebiet- und Seenflächenveränderungen) die Häufigkeit hochpathogener Aviärer Influenza (HPAI)-Ausbrüche in Indien bestimmen.",
-    result:"Änderungen in Feuchtgebieten und Seenflächenanteilen waren signifikant für die räumliche Variation der Erkrankung. Nichtlineare Assoziationen und starke Kohärenz bestanden zwischen HPAI und Temperaturvariablen einschließlich El-Niño-3-Meeresoberflächentemperatur. Risikokarten unter aktuellem Klima zeigen erhöhtes Risiko in Küstenbereichen Keralas, Teilen von Maharashtra und Gujarat sowie Westbengalen und Assam; zukünftige Szenarien prognostizieren erhöhtes Risiko in Karnataka, Maharashtra und Telangana.",
-    transfer:"Indien – tropisch/subtropisch; nur die Methode (Klima-Landnutzungs-Risikomodellierung) ist auf gemäßigte Zonen übertragbar"
+    journal:"BMC Res Notes", year:"2026", pmid:"43133533",
+    author:"Amato E et al.", pubdate:"14.09.2026",
+    added:"04.12.2026",
+    title:"Vibrio- und Shewanella-Infektionen in Norwegen: Klimasensitive Bakterien und Medienkommunikation",
+    sum:"Die Studie analysierte die Verbreitung von Informationen über temperaturabhängige, meeresgebundene Vibrionen- und Shewanella-Infektionen in Norwegen von 2018 bis 2023 mittels Infodemiology.",
+    result:"Die Fallzahlen verdoppelten sich während des außergewöhnlich warmen Sommers 2018. Medienberichte zeigten einen abnehmenden Trend von 2018 bis 2022, gefolgt von einem signifikanten Anstieg der Medienberichterstattung 2023, die mit öffentlichen Websuchen korrelierte, sich aber nicht in einer Zunahme der gemeldeten Fälle widerspiegelte. Dies unterstreicht, dass erhöhte Medienberichterstattung das öffentliche Interesse beeinflusst, aber nicht das tatsächliche Infektionsrisiko abbildet.",
+    transfer:"Norwegen, gemäßigte Klimazone, vergleichbare Versorgungsstruktur mit Deutschland"
   },
   {
     journal:"Nat Commun", year:"2026", pmid:"43132803",
@@ -2478,28 +2478,37 @@ const STUDIES = [
     transfer:"USA (Nordosten) – gemäßigte Klimazone, aber andere Versorgungsstruktur; Erkenntnisse zu Lücken sind methodisch übertragbar"
   },
   {
-    journal:"BMC Res Notes", year:"2026", pmid:"43133533",
-    author:"Amato E et al.", pubdate:"14.09.2026",
-    added:"04.12.2026",
-    title:"Vibrio- und Shewanella-Infektionen in Norwegen: Klimasensitive Bakterien und Medienkommunikation",
-    sum:"Die Studie analysierte die Verbreitung von Informationen über temperaturabhängige, meeresgebundene Vibrionen- und Shewanella-Infektionen in Norwegen von 2018 bis 2023 mittels Infodemiology.",
-    result:"Die Fallzahlen verdoppelten sich während des außergewöhnlich warmen Sommers 2018. Medienberichte zeigten einen abnehmenden Trend von 2018 bis 2022, gefolgt von einem signifikanten Anstieg der Medienberichterstattung 2023, die mit öffentlichen Websuchen korrelierte, sich aber nicht in einer Zunahme der gemeldeten Fälle widerspiegelte. Dies unterstreicht, dass erhöhte Medienberichterstattung das öffentliche Interesse beeinflusst, aber nicht das tatsächliche Infektionsrisiko abbildet.",
-    transfer:"Norwegen, gemäßigte Klimazone, vergleichbare Versorgungsstruktur mit Deutschland"
+    journal:"Epidemiol Infect", year:"2026", pmid:"43121077",
+    author:"Chanda MM et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Vogelgrippe in Indien: Klimawandel und Landnutzung als Risikofaktoren",
+    sum:"Die Studie untersuchte mittels räumlicher Analyse, wie Klimavariablen und Landnutzungsänderungen (insbesondere Feuchtgebiet- und Seenflächenveränderungen) die Häufigkeit hochpathogener Aviärer Influenza (HPAI)-Ausbrüche in Indien bestimmen.",
+    result:"Änderungen in Feuchtgebieten und Seenflächenanteilen waren signifikant für die räumliche Variation der Erkrankung. Nichtlineare Assoziationen und starke Kohärenz bestanden zwischen HPAI und Temperaturvariablen einschließlich El-Niño-3-Meeresoberflächentemperatur. Risikokarten unter aktuellem Klima zeigen erhöhtes Risiko in Küstenbereichen Keralas, Teilen von Maharashtra und Gujarat sowie Westbengalen und Assam; zukünftige Szenarien prognostizieren erhöhtes Risiko in Karnataka, Maharashtra und Telangana.",
+    transfer:"Indien – tropisch/subtropisch; nur die Methode (Klima-Landnutzungs-Risikomodellierung) ist auf gemäßigte Zonen übertragbar"
+  },
+  {
+    journal:"Environ Pollut", year:"2027", pmid:"43014607",
+    author:"Yoo EH et al.", pubdate:"01.01.2027",
+    added:"11.11.2026",
+    title:"Dynamische PM₂,₅-Exposition durch Mobilität: Unterschätzung in Wohngebieten",
+    sum:"Die Studie verglich wohnortbasierte mit mobilitätsgestützten PM₂,₅-Expositionsschätzungen unter Nutzung von Stundendaten für Seoul und zeigte, wie Bevölkerungsbewegung die wahre Belastung systematisch verfälscht.",
+    result:"Wohnortbasierte Schätzungen unterschätzten die Belastung in Aktivitätszentren während der Arbeitszeit erheblich; die Diskrepanzen waren auf Wochentagen 25–51 % größer als an Wochenenden und erreichten im Winter und Frühling ihre Spitzenwerte. Die Fehlklassifizierung war in hochmobilen urbanen Umgebungen systematisch.",
+    transfer:"Südkorea, vergleichbare Klimazone und Datenqualität; Methodik direkt auf deutsche Städte übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "03.12.2026";
+const RADAR_STAND = "07.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#klima-gesundheit";
 const RADAR_EIGENES = 1;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-05-25", "2027-01-25", "2027-01-11", "2027-02-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14"], [], ["2027-01-11", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-07", "2027-01-11", "2027-01-07"], [], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"], ["2027-01-26"], ["2027-01-20", "2027-01-11", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "06.12.2026";
+const ZUL_STAND = "07.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
