@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Rekrutierende Studien zu Klima und Gesundheit aus dem Deutschen Register Klinischer Studien, mit Ort, Zentren und Direktlink. Ein Angebot von Monitor Versorgungsforschung.">
+<title>Studienfinder Klima und Gesundheit — Monitor Versorgungsforschung</title>
+<link rel="icon" href="/logo/hub-icon.svg" type="image/svg+xml">
+<link rel="icon" href="/logo/hub-icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/logo/hub-icon-180.png">
+<meta name="theme-color" content="#0051A1">
+<link rel="canonical" href="https://klima.m-vf.de/studienfinder.html">
+<style>
+  @font-face{ font-family:"Lato"; font-style:normal; font-weight:400;
+    src:url("fonts/lato-400.woff2") format("woff2"); font-display:swap; }
+  @font-face{ font-family:"Lato"; font-style:normal; font-weight:700;
+    src:url("fonts/lato-700.woff2") format("woff2"); font-display:swap; }
+
+  :root{
+    --paper:#EDF2FA; --card:#FFFFFF; --card-2:#F7FAFD;
+    --ink:#111111; --ink-soft:#444A50; --ink-faint:#545C63;
+    --line:#D0D8E4; --line-soft:#E3EAF3;
+    --brand:#0051A1; --brand-deep:#003B77; --brand-tint:#E1EAF6;
+    --action:#BE9E53; --action-deep:#8A6E28; --on-action:#2A2207;
+    --ok:#1C6B3C; --ok-tint:#E6F4EC; --warn:#8A2D2D; --warn-tint:#FAEAEA;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --paper:#0A1120; --card:#111B2E; --card-2:#0E1728;
+      --ink:#E9EEF6; --ink-soft:#A9B7CA; --ink-faint:#8FA0B7;
+      --line:#22314A; --line-soft:#1A2639;
+      --brand:#6FA8E8; --brand-deep:#9CC6F4; --brand-tint:#152742;
+      --action:#D4B878; --action-deep:#D9BE82; --on-action:#221A08;
+      --ok:#7FD3A2; --ok-tint:#12271C; --warn:#F0A3A3; --warn-tint:#2A1414;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0A1120; --card:#111B2E; --card-2:#0E1728;
+    --ink:#E9EEF6; --ink-soft:#A9B7CA; --ink-faint:#8FA0B7;
+    --line:#22314A; --line-soft:#1A2639;
+    --brand:#6FA8E8; --brand-deep:#9CC6F4; --brand-tint:#152742;
+    --action:#D4B878; --action-deep:#D9BE82; --on-action:#221A08;
+    --ok:#7FD3A2; --ok-tint:#12271C; --warn:#F0A3A3; --warn-tint:#2A1414;
+  }
+
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Lato", system-ui, "Segoe UI", Arial, sans-serif;
+    font-size:16px; line-height:1.65; -webkit-font-smoothing:antialiased; }
+  .wrap{ max-width:980px; margin:0 auto; padding:0 22px; }
+  a{ color:var(--brand); }
+
+  header.kopf{ background:var(--card); border-bottom:1px solid var(--line);
+    padding:26px 0 20px; }
+  h1{ font-size:26px; line-height:1.25; margin:0 0 6px; }
+  .unter{ color:var(--ink-soft); margin:0; }
+  .stand{ color:var(--ink-faint); font-size:14px; margin:10px 0 0; }
+
+  .steuer{ background:var(--card-2); border-bottom:1px solid var(--line);
+    padding:16px 0; position:sticky; top:0; z-index:5; }
+  .suchzeile{ display:flex; gap:8px; flex-wrap:wrap; }
+  input[type=search], select{
+    font:inherit; color:var(--ink); background:var(--card);
+    border:1px solid var(--line); border-radius:6px; padding:9px 12px; }
+  input[type=search]{ flex:1 1 260px; }
+  .knopf{ font:inherit; font-weight:700; cursor:pointer;
+    background:var(--action); color:var(--on-action); border:0;
+    border-radius:6px; padding:9px 16px; }
+  .knopf.leise{ background:transparent; color:var(--brand);
+    border:1px solid var(--line); font-weight:400; }
+  .zahlen{ color:var(--ink-soft); font-size:15px; margin:12px 0 0; }
+  .zahlen b{ color:var(--ink); }
+
+  main{ padding:22px 0 40px; }
+  .karte{ background:var(--card); border:1px solid var(--line);
+    border-radius:6px; padding:16px 18px; margin:0 0 12px; }
+  .karte h2{ font-size:18px; line-height:1.35; margin:0 0 8px; }
+  .karte h2 a{ text-decoration:none; }
+  .karte h2 a:hover{ text-decoration:underline; }
+  .zeile{ color:var(--ink-soft); font-size:15px; margin:4px 0 0; }
+  .marke{ display:inline-block; font-size:13px; font-weight:700;
+    padding:2px 8px; border-radius:4px; background:var(--brand-tint);
+    color:var(--brand-deep); margin:0 6px 0 0; }
+  .marke.rek{ background:var(--ok-tint); color:var(--ok); }
+  .leer{ background:var(--warn-tint); color:var(--warn); border-radius:6px;
+    padding:14px 16px; }
+  .mehr{ display:block; width:100%; margin:14px 0 0; }
+  .quelle{ color:var(--ink-faint); font-size:14px; margin:26px 0 0;
+    border-top:1px solid var(--line-soft); padding-top:14px; }
+  @media (max-width:640px){ h1{ font-size:22px; } }
+</style>
+<!-- NETZLEISTE-START (wird von netzleiste_einsetzen.py gefuellt) -->
+<style>
+  .netz{ --nz-grund:#14202E; --nz-text:#D3DCE8; --nz-leise:#9FB0C4; --nz-gold:#BE9E53;
+         --nz-petrol:#0E6E71; --nz-blau:var(--brand,#0051A1);
+         --nz-karte:var(--card,#FFFFFF); --nz-ink:var(--ink,#111); --nz-soft:var(--ink-soft,#444A50);
+         --nz-linie:var(--line,#D0D8E4); --nz-tint:var(--brand-tint,#E1EAF6);
+         position:sticky; top:0; z-index:60; background:var(--nz-grund); color:var(--nz-text);
+         font-size:13px; line-height:1.3; transition:transform .22s ease; }
+  /* Schwarze und weisse Leiste verschwinden beim Herunterscrollen gemeinsam
+     und kommen beim Hochscrollen gemeinsam wieder (Rueckmeldung Mariann
+     Stegmaier, 09.10.2026: vorher kam nur die weisse zurueck). */
+  .netz.weg{ transform:translateY(-100%); }
+  @media (prefers-reduced-motion:reduce){ .netz{ transition:none; } }
+  /* Breite: einheitlich, auch auf Seiten, deren eigenes .wrap schmaler ist
+     (Newsletter, Ausschreibungsradar, Ueber den Hub: 820 px). */
+  .netz .wrap, .ortsleiste .wrap{ max-width:1180px; margin-left:auto; margin-right:auto;
+         padding-left:22px; padding-right:22px; box-sizing:border-box; }
+  @media (max-width:560px){ .netz .wrap, .ortsleiste .wrap{ padding-left:16px; padding-right:16px; } }
+  /* Unter 400 px zaehlt jeder Pixel - das sind die schmalsten Telefone, die
+     noch im Umlauf sind (iPhone SE der ersten Reihe: 320 px). */
+  @media (max-width:400px){ .netz .wrap, .ortsleiste .wrap{ padding-left:10px; padding-right:10px; } }
+  :root[data-theme="dark"] .netz{ --nz-petrol:#4FC2C4; }
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .netz{ --nz-petrol:#4FC2C4; } }
+  .netz *{ box-sizing:border-box; }
+  /* Breite und Seitenrand kommen von .wrap der jeweiligen Seite - Hubs und
+     Uebersicht setzen den Rand verschieden, die Leiste soll buendig mit dem
+     Inhalt darunter stehen. */
+  /* flex-wrap ist die Notbremse gegen seitliches Verschieben der ganzen Seite.
+     Gemessen am 12.11.2026 auf diabetes.m-vf.de bei 323 px Fensterbreite: Die
+     Leiste war 357 px breit (Wortmarke 167 + Knopf 116 + Darstellungsschalter
+     34 + Rand 32 + Abstaende 8), die Seite liess sich um 24 px zur Seite
+     schieben. Solange alles nebeneinander passt, aendert wrap nichts; passt es
+     nicht, rutscht der Darstellungsschalter in eine zweite Zeile, statt dass
+     die ganze Seite wandert. Bewusst kein display:none unter 400 px: Der
+     Schalter ist der einzige Weg zu Hell und Dunkel, im Handy-Menue steht er
+     nicht. */
+  .netz-innen{ display:flex; flex-wrap:wrap; align-items:center; gap:4px; min-height:44px; }
+  .netz a, .netz button{ font:inherit; color:inherit; }
+  .netz a:focus-visible, .netz button:focus-visible{ outline:2px solid var(--nz-gold); outline-offset:2px; border-radius:4px; }
+  .netz-marke{ display:flex; align-items:center; gap:9px; text-decoration:none; padding:8px 14px 8px 0;
+               margin-right:6px; border-right:1px solid #2E3D52; font-weight:700; letter-spacing:.02em; font-size:12.5px; color:#FFF; white-space:nowrap; }
+  .netz-marke img{ width:20px; height:20px; display:block; }
+  .netz-marke b{ color:var(--nz-gold); font-weight:700; }
+  .netz-knopf, .netz-link{ background:none; border:0; cursor:pointer; padding:13px 11px; text-decoration:none;
+               white-space:nowrap; font-weight:700; color:var(--nz-text); }
+  .netz-knopf:hover, .netz-link:hover{ color:#FFF; }
+  .netz-knopf[aria-expanded="true"]{ background:var(--nz-karte); color:var(--nz-ink); border-radius:6px 6px 0 0; }
+  .netz-knopf .pfeil{ display:inline-block; margin-left:5px; font-size:10px; transition:transform .15s; }
+  .netz-knopf[aria-expanded="true"] .pfeil{ transform:rotate(180deg); }
+  .netz-rechts{ margin-left:auto; display:flex; align-items:center; gap:14px; }
+  .netz-sprache{ display:flex; border:1px solid #3A4A60; border-radius:5px; overflow:hidden; font-size:11.5px; font-weight:700; }
+  .netz-sprache a, .netz-sprache span{ padding:3px 8px; text-decoration:none; }
+  .netz-sprache [aria-current]{ background:var(--nz-blau); color:#FFF; }
+  :root[data-theme="dark"] .netz-sprache [aria-current]{ background:#2C5C93; }
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .netz-sprache [aria-current]{ background:#2C5C93; } }
+  .netz-mvf{ color:var(--nz-leise); text-decoration:none; white-space:nowrap; font-size:12px; }
+  .netz-mvf b{ color:var(--nz-text); }
+  .netz-mvf:hover b{ color:#FFF; text-decoration:underline; }
+
+  /* Mega-Menue: eine Ebene, drei Gruppen. Oeffnet per Klick, nie per Hover. */
+  .netz-mega{ position:absolute; left:0; right:0; top:100%; }
+  .netz-mega[hidden]{ display:none; }
+  .netz-mega-karte{ background:var(--nz-karte); color:var(--nz-ink);
+               border:1px solid var(--nz-linie); border-radius:0 0 12px 12px;
+               box-shadow:0 22px 50px -18px rgba(10,20,40,.45); padding:22px 26px 0; }
+  .netz-spalten{ display:grid; grid-template-columns:1.25fr 1fr 1.15fr; gap:30px; }
+  .netz-gruppe h3{ margin:0 0 9px; font-size:11px; letter-spacing:.11em; text-transform:uppercase; color:var(--nz-soft); font-weight:700; }
+  .netz-gruppe ul{ list-style:none; margin:0; padding:0; }
+  .netz-gruppe li a{ display:flex; align-items:center; gap:9px; padding:5px 8px; margin:0 -8px; border-radius:6px;
+               text-decoration:none; color:var(--nz-ink); font-size:14px; line-height:1.3; }
+  .netz-gruppe li a::before{ content:""; flex:0 0 7px; height:7px; border-radius:50%; background:var(--nz-blau); opacity:.55; }
+  .netz-gruppe.krank li a::before{ background:var(--nz-petrol); }
+  .netz-gruppe li a:hover{ background:var(--nz-tint); }
+  .netz-gruppe li a[aria-current]{ background:var(--nz-tint); color:var(--nz-blau); font-weight:700; }
+  .netz-gruppe li a[aria-current]::before{ opacity:1; }
+  .netz-gruppe.krank li a[aria-current]{ color:var(--nz-petrol); }
+  .netz-angebote li a{ align-items:flex-start; padding:7px 8px; }
+  .netz-angebote li a::before{ display:none; }
+  .netz-angebote svg{ flex:0 0 22px; width:22px; height:22px; color:#8A6E28; margin-top:1px; }
+  :root[data-theme="dark"] .netz-angebote svg{ color:var(--nz-gold); }
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .netz-angebote svg{ color:var(--nz-gold); } }
+  .netz-angebote b{ display:block; font-size:14px; }
+  .netz-angebote small{ display:block; font-size:12.5px; color:var(--nz-soft); margin-top:2px; }
+  .netz-fuss{ display:flex; justify-content:space-between; gap:16px; margin-top:16px; padding:13px 0 15px;
+               border-top:1px solid var(--nz-linie); font-size:13.5px; font-weight:700; }
+  .netz-fuss a{ color:var(--nz-blau); text-decoration:none; }
+  .netz-fuss a:hover{ text-decoration:underline; }
+
+  /* Die weisse Leiste des Hubs (bzw. die Sprunglinks der Uebersicht).
+     Klebt oben, verschwindet beim Herunterscrollen und kommt beim
+     Hochscrollen wieder. */
+  .ortsleiste{ position:sticky; top:var(--netz-h,44px); z-index:50; background:var(--card,#fff);
+               border-bottom:1px solid var(--line,#D0D8E4); transition:transform .22s ease; }
+  .ortsleiste.weg{ transform:translateY(calc(-102% - var(--netz-h,44px))); }
+  @media (prefers-reduced-motion:reduce){ .ortsleiste{ transition:none; } }
+  .ortsleiste-innen{ display:flex; align-items:center; gap:6px; min-height:58px; }
+  .ort-name{ display:flex; align-items:center; gap:11px; text-decoration:none; color:var(--ink,#111); margin-right:18px; min-width:0; }
+  .ort-name img{ width:34px; height:34px; flex:0 0 34px; display:block; }
+  /* Sperrung von .12em auf .03em, weil „Knowledge-Hub" seit dem 12.11.2026
+     gemischt gesetzt ist - eine fuer Versalien gemachte Sperrung zerreisst
+     gemischten Satz. */
+  .ort-name small{ display:block; font-size:10.5px; letter-spacing:.03em; font-weight:700; color:var(--ink-soft,#444A50); }
+  .ort-name b{ display:block; font-size:14.5px; color:var(--brand,#0051A1); line-height:1.2; }
+  .ort-links{ display:flex; gap:2px; }
+  .ort-links a{ padding:18px 11px 17px; font-size:13.5px; font-weight:700; color:var(--ink-soft,#444A50);
+               text-decoration:none; border-bottom:2px solid transparent; white-space:nowrap; }
+  .ort-links a:hover, .ort-links a[aria-current]{ color:var(--brand,#0051A1); border-bottom-color:var(--brand,#0051A1); }
+  .ort-nl{ margin-left:auto; background:var(--action,#BE9E53); color:var(--on-action,#2A2207); font-weight:700;
+               font-size:13.5px; padding:9px 16px; border-radius:7px; text-decoration:none; white-space:nowrap; }
+  .ort-nl:hover{ background:var(--action-deep,#A5873F); }
+  .ort-menue{ display:none; margin-left:8px; align-items:center; gap:7px; background:none; cursor:pointer;
+               border:1px solid var(--line,#D0D8E4); border-radius:7px; padding:8px 12px;
+               font:inherit; font-size:13.5px; font-weight:700; color:var(--ink,#111); }
+  .ort-menue svg{ width:18px; height:18px; }
+  .netz a:focus-visible, .ortsleiste a:focus-visible, .ort-menue:focus-visible{ outline:2px solid var(--brand,#0051A1); outline-offset:2px; }
+
+  /* Smartphone-Menue: alles untereinander, nichts weiter aufzuklappen. */
+  .netz-handy{ --nz-petrol:#0E6E71; --nz-blau:var(--brand,#0051A1); --nz-ink:var(--ink,#111); --nz-soft:var(--ink-soft,#444A50);
+               --nz-tint:var(--brand-tint,#E1EAF6); --nz-gold:#BE9E53; }
+  :root[data-theme="dark"] .netz-handy{ --nz-petrol:#4FC2C4; }
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .netz-handy{ --nz-petrol:#4FC2C4; } }
+  /* Grund aus der Seitenfarbe: Mit festem Weiss stand im Dunkelmodus helle
+     Schrift auf weissem Grund (Rueckmeldung 09.10.2026). */
+  .netz-handy{ position:fixed; inset:0; z-index:90; background:var(--card,#fff); color:var(--ink,#111);
+               overflow-y:auto; padding:0 0 30px; }
+  .netz-handy[hidden]{ display:none; }
+  .netz-handy-kopf{ position:sticky; top:0; display:flex; justify-content:space-between; align-items:center;
+               padding:12px 18px; background:var(--card,#fff); border-bottom:1px solid var(--line,#D0D8E4); font-weight:700; }
+  .netz-handy-kopf button{ font:inherit; font-size:14px; font-weight:700; background:none; border:1px solid var(--line,#D0D8E4);
+               border-radius:7px; padding:7px 12px; cursor:pointer; color:inherit; }
+  .netz-handy section{ padding:14px 18px 6px; border-bottom:1px solid var(--line-soft,#E3EAF3); }
+  .netz-handy h3{ margin:0 0 6px; font-size:11px; letter-spacing:.11em; text-transform:uppercase; color:var(--ink-soft,#444A50); }
+  .netz-handy .netz-gruppe h3{ margin-top:10px; font-size:10.5px; }
+  .netz-handy ul{ list-style:none; margin:0; padding:0; }
+  .netz-handy li a, .netz-handy .handy-zeile{ display:flex; justify-content:space-between; align-items:center;
+               padding:10px 0; min-height:44px; text-decoration:none; color:var(--ink,#111); font-size:15px; }
+  /* Die Hubliste ist aus dem Mega-Menue geklont; dort stehen Punkt und Name
+     linksbuendig nebeneinander, nicht auf Abstand wie die Zeilen oben. */
+  .netz-handy .netz-gruppe li a{ margin:0; padding:9px 6px; justify-content:flex-start; gap:10px; min-height:42px; }
+  .netz-handy .netz-angebote li a{ align-items:flex-start; }
+  .netz-handy .netz-gruppe li a[aria-current]::after{ content:"✓"; margin-left:auto; color:var(--brand,#0051A1); }
+  .netz-handy .netz-sprache span[aria-current]{ background:var(--brand,#0051A1); color:#FFF; }
+  .netz-handy .netz-sprache a{ color:var(--ink,#111); }
+  .netz-handy .handy-nl{ display:block; text-align:center; margin:16px 18px; background:var(--action,#BE9E53);
+               color:var(--on-action,#2A2207); font-weight:700; padding:13px; border-radius:8px; text-decoration:none; }
+  .netz-handy .handy-unten{ display:flex; flex-wrap:wrap; gap:14px 22px; align-items:center; padding:16px 18px; font-size:13.5px; }
+  .netz-handy .handy-unten a{ color:var(--ink-soft,#444A50); }
+  .netz-handy .netz-sprache{ border-color:var(--line,#D0D8E4); }
+
+  /* Rechtsseiten: keine Sprunglinks, die Leiste traegt nur den Menueknopf
+     fuer schmale Bildschirme (startseite_neu.sprungleiste, links=False). */
+  .ortsleiste.nur-handy{ display:none; }
+  @media (max-width:980px){ .netz-mvf .lang{ display:none; } }
+  /* Seit dem 12.11.2026 traegt die Leiste zwei Eintraege mehr („Ueber uns",
+     „Kontakt") und den Radar. Gemessen auf einem 1024er Bildschirm: Die Teile
+     ergaben zusammen 1.032 px bei 1.009 px Platz, die Leiste wurde zweizeilig.
+     Als Erstes weicht deshalb der Absender rechts - er steht auf jeder Seite
+     noch einmal im Fuss, geht also nirgends verloren. DE/EN bleibt stehen:
+     Zwischen 860 und 1.120 px gaebe es sonst gar keinen Sprachwechsel, denn
+     im Handy-Menue erscheint er erst unter 860. */
+  @media (max-width:1120px){ .netz-mvf{ display:none; } }
+  @media (max-width:860px){
+    .netz-rechts, .netz-link{ display:none; }
+    .netz-spalten{ grid-template-columns:1fr 1fr; }
+    .netz-angebote{ grid-column:1 / -1; }
+    .ort-links, .ort-nl{ display:none; }
+    .ort-menue{ display:inline-flex; margin-left:auto; }
+    .ortsleiste.nur-handy{ display:block; }
+    .ortsleiste-innen{ min-height:56px; }
+  }
+  @media (max-width:560px){
+    .netz-mega-karte{ border-radius:0 0 10px 10px; padding:16px 16px 0; max-height:calc(100vh - 60px); overflow-y:auto; }
+    .netz-spalten{ grid-template-columns:1fr; gap:14px; }
+    .netz-marke{ border-right:0; padding-right:4px; letter-spacing:.06em; }
+    .ort-name b{ font-size:13.5px; }
+  }
+  /* Aktionsleiste: befristet, auf allen Seiten der Reihe (seit 09.10.2026,
+     vorher nur auf der Uebersicht). Schliessen gilt fuer diesen Aufruf -
+     bewusst nichts im Speicher des Browsers (keine Tracking-Cookies versprochen). */
+  .netz-aktion{ background:#F6EEDB; color:#111; border-bottom:1px solid #E3D3A8; font-size:13.5px; line-height:1.35; }
+  :root[data-theme="dark"] .netz-aktion{ background:#2A2414; color:#E9EEF6; border-bottom-color:#4A3E1E; }
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .netz-aktion{ background:#2A2414; color:#E9EEF6; border-bottom-color:#4A3E1E; } }
+  .netz-aktion .wrap{ display:flex; align-items:center; gap:14px; min-height:38px; max-width:1180px; margin:0 auto; padding:0 22px; box-sizing:border-box; }
+  .netz-aktion p{ margin:0; flex:1; max-width:none; }
+  .netz-aktion a{ color:inherit; font-weight:700; text-decoration:none; white-space:nowrap; }
+  .netz-aktion a:hover{ text-decoration:underline; }
+  .netz-aktion button{ background:none; border:0; font:inherit; font-size:18px; line-height:1; padding:6px 8px; cursor:pointer; color:inherit; border-radius:5px; }
+  @media (max-width:560px){ .netz-aktion .wrap{ padding:0 16px; font-size:13px; } }
+  @media print{ .netz, .ortsleiste, .netz-handy, .netz-aktion{ display:none !important; } }
+</style>
+
+<nav class="netz" aria-label="Alle Knowledge-Hubs" data-hier="klima.m-vf.de">
+  <div class="netz-innen wrap">
+    <a class="netz-marke" href="https://knowledge-hubs.m-vf.de/" title="Zur Übersicht aller Knowledge-Hubs">
+      <img src="logo/hub-icon.svg" alt="" width="20" height="20">
+      <!-- Gemischte Schreibweise seit 12.11.2026 auf Anweisung des
+           Herausgebers: Beim Innovationsfonds-Radar sind alle Versalien
+           abgeschafft worden, die Leiste zieht mit. Die Sperrung faellt dabei
+           von .09em auf .02em - sie war fuer Grossbuchstaben gesetzt und
+           zerreisst gemischten Satz. Nebenwirkung, gemessen: Die Wortmarke
+           wird auf dem Telefon von 167 auf 139 Pixel schmaler. -->
+      <span>Knowledge<b>-Hubs</b></span>
+    </a>
+    <button class="netz-knopf" type="button" id="netzKnopf" aria-expanded="false" aria-controls="netzMega">Alle Angebote<span class="pfeil" aria-hidden="true">▼</span></button>
+    <!-- „Ueber die Hubs" stand bis zum 12.11.2026 hier und ist in das Menue
+         „Alle Angebote" gewandert, Gruppe „Weitere Angebote" - Platz fuer
+         „Ueber uns" und „Kontakt", die laut Marianns Liste „Was noch fehlt"
+         (Teil 2, Punkt 9) in die Leiste jedes Angebots gehoeren.
+         ⚠ Der Bau des Innovationsfonds-Radars suchte seine Einfuegestelle
+         mit einem assert auf „Ueber die Hubs". Die Innofonds-Sitzung ist am
+         12.11.2026 vorgewarnt worden, bevor dieser Eintrag ging. Wer hier
+         wieder etwas herausnimmt, sagt dort vorher Bescheid. -->
+    <!-- Eigener Eintrag fuer das Innovationsfonds-Radar, auf Anweisung des
+         Herausgebers vom 12.11.2026. Es steht zwar schon unter „Alle
+         Angebote" an erster Stelle der Gruppe „Weitere Angebote" - sichtbar
+         genug war es dort nicht. Auf innofonds.m-vf.de entsteht die Leiste
+         aus einer eigenen Quelle (innovationsfonds/), die an dieser Stelle
+         die Navigation jener Seite traegt; dort ist also nichts abzufangen,
+         diese Datei erreicht sie gar nicht.
+         Unter 860 px verschwindet er mit .netz-link in das Handy-Menue, wo er
+         unter „Weitere Angebote" ohnehin steht - deshalb kostet er auf dem
+         Telefon keine Breite. -->
+    <a class="netz-link netz-radar" href="https://innofonds.m-vf.de/">Innovationsfonds-Radar</a>
+    <a class="netz-link" href="https://knowledge-hubs.m-vf.de/ueber-uns.html">Über uns</a>
+    <!-- Die Kontaktseite liegt bei der Innofonds-Sitzung und gilt ALLEN
+         Angeboten der Reihe, nicht nur dem Radar. Ohne Parameter erkennt sie
+         den Hub an der Herkunftsadresse, ein schlichter Link genuegt. -->
+    <a class="netz-link" href="https://innofonds.m-vf.de/kontakt/">Kontakt</a>
+    <!-- DARSTELLUNG-START ====================================================
+         Schalter „Darstellung" (hell / dunkel / wie mein Geraet), links neben
+         DE/EN. Entwurf Mariann Stegmaier, Canvas 2 (28.10.2026); gebaut von der
+         Innofonds-Sitzung (innovationsfonds/darstellung.html), seit 30.10.2026
+         hier in der gemeinsamen Leiste und damit auf allen Seiten der Reihe.
+
+         Vertrag: Cookie „mvf-theme" = light | dark, bei „Wie mein Geraet"
+         geloescht (Max-Age=0); Domain=.m-vf.de, Path=/, ein Jahr, SameSite=Lax,
+         Secure nur unter https. Kein localStorage - der gaelte nur je Subdomain.
+         Wirkung ueber <html data-theme>. Der Datenschutztext dazu steht in
+         recht_neu.py, Abschnitt 2, #darstellung - wer hier etwas am Cookie
+         aendert, aendert ihn dort mit.
+
+         Englisch: startseite_neu.NETZ_EN uebersetzt die Texte fuer /en/. -->
+    <style>
+      .dsw{ position:relative; margin-left:auto; display:flex; align-items:center; }
+      .dsw ~ .netz-rechts{ margin-left:14px; }  /* ~ statt +: dazwischen steht das <script> */
+      .dsw-knopf{ width:34px; height:27px; border:1px solid #3A4A60; border-radius:6px; background:transparent;
+                  display:flex; align-items:center; justify-content:center; cursor:pointer; padding:0; }
+      .dsw-knopf:hover, .dsw-knopf[aria-expanded="true"]{ background:#22324A; }
+      .dsw-knopf svg{ width:16px; height:16px; display:block; }
+      .dsw .mond{ display:none; }
+      :root[data-theme="dark"] .dsw .sonne{ display:none; }
+      :root[data-theme="dark"] .dsw .mond{ display:block; }
+      @media (prefers-color-scheme:dark){
+        :root:not([data-theme="light"]) .dsw .sonne{ display:none; }
+        :root:not([data-theme="light"]) .dsw .mond{ display:block; }
+      }
+      .dsw-menue{ position:absolute; top:36px; right:0; z-index:95; width:230px; background:#FFF; color:#14202E;
+                  border:1px solid #D8DFE9; border-radius:10px; box-shadow:0 14px 32px rgba(20,32,46,.28);
+                  padding:6px; display:flex; flex-direction:column; font-size:14px; font-weight:500; letter-spacing:0; }
+      .dsw-menue[hidden]{ display:none; }
+      .dsw-titel{ font-size:11px; font-weight:700; letter-spacing:.12em; color:#5A6577; padding:6px 10px 4px; }
+      .dsw-menue button{ display:flex; align-items:center; gap:10px; padding:8px 10px; border:0; border-radius:6px;
+                  background:transparent; color:#14202E; font:inherit; text-align:left; cursor:pointer; }
+      .dsw-menue button:hover{ background:#EEF1F5; }
+      .dsw-menue button[aria-checked="true"]{ background:#E3ECF7; }
+      .dsw-menue button span{ flex:1 1 auto; }
+      .dsw-menue button i{ font-style:normal; color:#00529F; font-weight:700; visibility:hidden; }
+      .dsw-menue button[aria-checked="true"] i{ visibility:visible; }
+      .dsw-menue svg{ width:16px; height:16px; flex:none; }
+      .dsw-fuss{ font-size:12px; line-height:1.4; color:#5A6577; padding:6px 10px 4px; border-top:1px solid #EEF1F5; margin-top:4px; }
+      @media print{ .dsw{ display:none !important; } }
+    </style>
+    <div class="dsw">
+      <button class="dsw-knopf" type="button" id="dswKnopf" aria-haspopup="menu" aria-expanded="false" aria-controls="dswMenue"
+              title="Darstellung" aria-label="Darstellung: hell, dunkel oder wie Ihr Gerät">
+        <svg class="sonne" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="#F2B84B" stroke-width="2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="#F2B84B" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="mond" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="#C9D6F2" stroke-width="2" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="dsw-menue" id="dswMenue" role="menu" aria-label="Darstellung" hidden>
+        <span class="dsw-titel">DARSTELLUNG</span>
+        <button type="button" role="menuitemradio" data-wahl="hell" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="#B7791F" stroke-width="2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="#B7791F" stroke-width="2" stroke-linecap="round"/></svg><span>Hell</span><i>✓</i></button>
+        <button type="button" role="menuitemradio" data-wahl="dunkel" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="#3A4658" stroke-width="2" stroke-linejoin="round"/></svg><span>Dunkel</span><i>✓</i></button>
+        <button type="button" role="menuitemradio" data-wahl="geraet" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2" fill="none" stroke="#3A4658" stroke-width="1.8"/><path d="M8 20h8M12 16v4" stroke="#3A4658" stroke-width="1.8" stroke-linecap="round"/></svg><span>Wie mein Gerät</span><i>✓</i></button>
+        <span class="dsw-fuss">Voreinstellung: wie Ihr Gerät. Die Wahl gilt für alle Angebote.</span>
+      </div>
+    </div>
+    <script>
+    (function () {
+      var knopf = document.getElementById("dswKnopf"), menue = document.getElementById("dswMenue");
+      if (!knopf || !menue) return;
+      function lesen() {
+        var m = document.cookie.match(/(?:^|;\s*)mvf-theme=(light|dark)/);
+        return m ? (m[1] === "light" ? "hell" : "dunkel") : "geraet";
+      }
+      function schreiben(w) {
+        var d = /(^|\.)m-vf\.de$/.test(location.hostname) ? "; Domain=.m-vf.de" : "";
+        var sicher = location.protocol === "https:" ? "; Secure" : "";
+        document.cookie = "mvf-theme=" + (w === "geraet" ? "; Max-Age=0" : (w === "hell" ? "light" : "dark") + "; Max-Age=31536000")
+          + "; Path=/; SameSite=Lax" + d + sicher;
+      }
+      function anwenden(w) {
+        var h = document.documentElement;
+        if (w === "hell") h.setAttribute("data-theme", "light");
+        else if (w === "dunkel") h.setAttribute("data-theme", "dark");
+        else h.removeAttribute("data-theme");
+        menue.querySelectorAll("[data-wahl]").forEach(function (b) {
+          b.setAttribute("aria-checked", b.getAttribute("data-wahl") === w ? "true" : "false");
+        });
+      }
+      function zu() { menue.hidden = true; knopf.setAttribute("aria-expanded", "false"); }
+      anwenden(lesen());
+      knopf.addEventListener("click", function (e) {
+        e.stopPropagation();
+        var auf = menue.hidden;
+        menue.hidden = !auf;
+        knopf.setAttribute("aria-expanded", auf ? "true" : "false");
+        if (auf) { var b = menue.querySelector('[aria-checked="true"]'); if (b) b.focus(); }
+      });
+      menue.addEventListener("click", function (e) {
+        var b = e.target.closest("[data-wahl]");
+        if (!b) return;
+        var w = b.getAttribute("data-wahl");
+        schreiben(w); anwenden(w); zu(); knopf.focus();
+      });
+      document.addEventListener("click", function (e) { if (!menue.hidden && !e.target.closest(".dsw")) zu(); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !menue.hidden) { zu(); knopf.focus(); } });
+    })();
+    </script>
+    <!-- DARSTELLUNG-ENDE -->
+    <div class="netz-rechts">
+      <div class="netz-sprache" role="group" aria-label="Sprache">
+        <span aria-current="true" lang="de" title="Deutsch" aria-label="Deutsch">DE</span>
+        <a href="https://knowledge-hubs.m-vf.de/en/" lang="en" hreflang="en" aria-label="English" title="English overview of all hubs">EN</a>
+      </div>
+      <a class="netz-mvf" href="https://www.monitor-versorgungsforschung.de/?utm_source=klima-hub&amp;utm_medium=referral&amp;utm_campaign=netzleiste" target="_blank" rel="noopener"><span class="lang">ein Angebot von </span><b>Monitor Versorgungsforschung</b> ↗</a>
+    </div>
+  </div>
+
+  <div class="netz-mega" id="netzMega" hidden>
+    <div class="wrap"><div class="netz-mega-karte">
+      <div class="netz-spalten">
+        <div class="netz-gruppe">
+          <h3>Versorgungsthemen · 12</h3>
+          <ul>
+            <li><a data-domain="wissen.m-vf.de" href="https://wissen.m-vf.de/">Versorgungsforschung</a></li>
+            <li><a data-domain="ki.m-vf.de" href="https://ki.m-vf.de/">Digitalisierung, KI &amp; Gesundheit</a></li>
+            <li><a data-domain="gender.m-vf.de" href="https://gender.m-vf.de/">Geschlechtersensible Medizin</a></li>
+            <li><a data-domain="longevity.m-vf.de" href="https://longevity.m-vf.de/">Gesundes Altern &amp; Longevity</a></li>
+            <li><a data-domain="healthliteracy.m-vf.de" href="https://healthliteracy.m-vf.de/">Gesundheitskompetenz</a></li>
+            <li><a data-domain="klima.m-vf.de" href="https://klima.m-vf.de/">Hitze, Klima &amp; Gesundheit</a></li>
+            <li><a data-domain="impfen.m-vf.de" href="https://impfen.m-vf.de/">Impfen &amp; Prävention</a></li>
+            <li><a data-domain="ncd.m-vf.de" href="https://ncd.m-vf.de/">NCD/Chronische Krankheiten</a></li>
+            <li><a data-domain="safety.m-vf.de" href="https://safety.m-vf.de/">Patientensicherheit</a></li>
+            <li><a data-domain="pflege.m-vf.de" href="https://pflege.m-vf.de/">Pflege &amp; Langzeitversorgung</a></li>
+            <li><a data-domain="mental.m-vf.de" href="https://mental.m-vf.de/">Psychische Gesundheit</a></li>
+            <li><a data-domain="schlaf.m-vf.de" href="https://schlaf.m-vf.de/">Schlafmedizin</a></li>
+          </ul>
+        </div>
+        <div class="netz-gruppe krank">
+          <h3>Krankheitsgebiete · 9</h3>
+          <ul>
+            <li><a data-domain="adipositas.m-vf.de" href="https://adipositas.m-vf.de/">Adipositas</a></li>
+            <li><a data-domain="auge.m-vf.de" href="https://auge.m-vf.de/">Augenheilkunde</a></li>
+            <li><a data-domain="diabetes.m-vf.de" href="https://diabetes.m-vf.de/">Diabetes</a></li>
+            <li><a data-domain="genom.m-vf.de" href="https://genom.m-vf.de/">Genommedizin &amp; Seltene Erkrankungen</a></li>
+            <li><a data-domain="kardio.m-vf.de" href="https://kardio.m-vf.de/">Kardiologie</a></li>
+            <li><a data-domain="kinder.m-vf.de" href="https://kinder.m-vf.de/">Kinder- &amp; Jugendmedizin</a></li>
+            <li><a data-domain="muskel.m-vf.de" href="https://muskel.m-vf.de/">Muskuloskelettale Erkrankungen</a></li>
+            <li><a data-domain="neuro.m-vf.de" href="https://neuro.m-vf.de/">Neurologie</a></li>
+            <li><a data-domain="onkologie.m-vf.de" href="https://onkologie.m-vf.de/">Onkologie</a></li>
+          </ul>
+        </div>
+        <div class="netz-gruppe netz-angebote">
+          <h3>Weitere Angebote</h3>
+          <ul>
+            <li><a href="https://innofonds.m-vf.de/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 19.4 7.5" stroke-width="2.2"/><circle cx="8.4" cy="8.8" r="1.2" fill="currentColor" stroke="none"/><circle cx="15.4" cy="15.2" r="1.2" fill="currentColor" stroke="none"/></svg>
+              <span><b>Innovationsfonds-Radar</b><small>Projekte und Beschlüsse des GBA-Innovationsfonds</small></span></a></li>
+            <li><a href="https://amnog.m-vf.de/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.6v16.4M7.5 20h9"/><path d="M4 8.6h16"/><path d="M4 8.6 1.6 14h4.8z"/><path d="M20 8.6 17.6 14h4.8z"/></svg>
+              <span><b>AMNOG-Radar</b><small>Nutzenbewertung und Erstattungsbeträge nach Paragraf 35a SGB V</small></span></a></li>
+            <li><a href="https://navigation.m-vf.de/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.6 8.4-2.1 5.1-5.1 2.1 2.1-5.1z"/></svg>
+              <span><b>Navigation im Gesundheitswesen</b><small>Entscheidungswege: wer worüber entscheidet, Schritt für Schritt nach dem Gesetz</small></span></a></li>
+            <li><a href="https://wissen.m-vf.de/ausschreibungen.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><path d="M12 12l6-6"/></svg>
+              <span><b>Ausschreibungsradar</b><small>Offene Förderausschreibungen, zweimal pro Woche aktualisiert</small></span></a></li>
+            <li><a href="https://knowledge-hubs.m-vf.de/curatiohub.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12.5" rx="2"/><path d="M9 7.5V5.5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5.5v2"/><path d="M3 13h18"/></svg>
+              <span><b>CuratioHub</b><small>Jobs in Versorgungsforschung, Public Health und Medizin</small></span></a></li>
+            <li><a href="https://wissen.m-vf.de/zulassungen.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.6" y="8.6" width="18.8" height="6.8" rx="3.4"/><path d="M12 8.6v6.8"/></svg>
+              <span><b>Zulassungs-/DiGA-Radar</b><small>Zugelassen, empfohlen, beantragt: EMA, FDA und die DiGA des BfArM</small></span></a></li>
+            <li><a href="https://einreichung.m-vf.de/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 17v-6M9.5 13.5 12 11l2.5 2.5"/></svg>
+              <span><b>Manuskript einreichen</b><small>Für Monitor Versorgungsforschung, mit doppelt verdecktem Peer Review</small></span></a></li>
+            <li><a href="https://www.monitor-versorgungsforschung.de/education/mvf-jahreskongresse/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><path d="M8 13a4 4 0 0 1 8 0"/><path d="M4 15h16l-1.5 6h-13z"/></svg>
+              <span><b>MVF-Fachkongress</b><small>Einmal im Jahr in Berlin</small></span></a></li>
+            <!-- Am 12.11.2026 aus der Leiste hierher gewandert, damit dort
+                 „Ueber uns" und „Kontakt" Platz haben. -->
+            <li><a href="https://knowledge-hubs.m-vf.de/ueber-die-hubs.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8.5v.01"/></svg>
+              <span><b>Über die Hubs</b><small>Wie die Hubs entstehen, woher die Studien kommen</small></span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="netz-fuss">
+        <a href="newsletter.html" data-netz-nl>Newsletter dieses Hubs ›</a>
+        <a href="https://knowledge-hubs.m-vf.de/#themen">Zur Übersicht aller Hubs →</a>
+      </div>
+    </div></div>
+  </div>
+</nav>
+<script>
+// Laeuft erst, wenn das Dokument steht: Die weisse Leiste und das
+// Smartphone-Menue folgen erst NACH diesem Baustein.
+(function (los) {
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', los);
+  else los();
+})(function () {
+  var netz = document.querySelector('.netz');
+  if (!netz) return;
+  var hier = netz.getAttribute('data-hier');
+  var knopf = document.getElementById('netzKnopf');
+  var mega = document.getElementById('netzMega');
+
+  // „Hier bin ich": der eigene Hub im Menue.
+  Array.prototype.forEach.call(netz.querySelectorAll('a[data-domain]'), function (a) {
+    if (a.getAttribute('data-domain') === hier) a.setAttribute('aria-current', 'page');
+  });
+
+  var aktion = document.getElementById('netzAktion');
+  if (aktion) {
+    if (new Date() > new Date(aktion.getAttribute('data-ende'))) aktion.remove();
+    else aktion.querySelector('button').addEventListener('click', function () { aktion.remove(); });
+  }
+
+  // Die eigene Seite in der weissen Leiste markieren (Newsletter, Themen &
+  // Quellen ...). Sprunglinks innerhalb der Seite bleiben unmarkiert.
+  Array.prototype.forEach.call(document.querySelectorAll('.ort-links a, .ort-nl'), function (a) {
+    if (!a.hash && a.pathname === location.pathname && a.host === location.host
+        && !/\/$/.test(a.pathname)) a.setAttribute('aria-current', 'page');
+  });
+
+  function zu(fokus) {
+    mega.hidden = true; knopf.setAttribute('aria-expanded', 'false');
+    if (fokus) knopf.focus();
+  }
+  knopf.addEventListener('click', function () {
+    var auf = knopf.getAttribute('aria-expanded') === 'true';
+    if (auf) { zu(false); return; }
+    mega.hidden = false; knopf.setAttribute('aria-expanded', 'true');
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !mega.hidden) zu(true);
+  });
+  document.addEventListener('click', function (e) {
+    if (!mega.hidden && !netz.contains(e.target)) zu(false);
+  });
+  // Ein Link im Menue schliesst es - sonst bliebe es bei einem Sprung
+  // innerhalb derselben Seite (Zur Uebersicht -> #themen) offen stehen.
+  mega.addEventListener('click', function (e) { if (e.target.closest('a')) zu(false); });
+
+  // Beide Leisten: weg beim Herunterscrollen, zurueck beim Hochscrollen.
+  // --netz-h haelt die weisse Leiste unter der schwarzen; --ort-h sagt der
+  // Sprungleiste der Hubs, wie viel Kopf gerade oben klebt.
+  var ort = document.querySelector('.ortsleiste');
+  var wurzel = document.documentElement;
+  var zuletzt = window.scrollY;
+  var setze = function (weg) {
+    var nh = netz.offsetHeight, oh = ort ? ort.offsetHeight : 0;
+    wurzel.style.setProperty('--netz-h', nh + 'px');
+    wurzel.style.setProperty('--ort-h', weg ? '0px' : (nh + oh) + 'px');
+    netz.classList.toggle('weg', weg);
+    if (ort) ort.classList.toggle('weg', weg);
+    if (weg && !mega.hidden) zu(false);
+  };
+  setze(false);
+  window.addEventListener('resize', function () { setze(netz.classList.contains('weg')); });
+  window.addEventListener('scroll', function () {
+    var y = window.scrollY;
+    if (Math.abs(y - zuletzt) < 6) return;
+    setze(y > zuletzt && y > 240);
+    zuletzt = y;
+  }, { passive: true });
+
+  // Smartphone: „Menue" oeffnet eine Seite mit allem. Die Hubliste wird aus
+  // dem Mega-Menue uebernommen, damit sie nur an einer Stelle steht.
+  var menueKnopf = document.getElementById('ortMenue');
+  var handy = document.getElementById('netzHandy');
+  if (menueKnopf && handy) {
+    var platz = handy.querySelector('[data-netz-hubs]');
+    if (platz) Array.prototype.forEach.call(mega.querySelectorAll('.netz-gruppe'), function (g) {
+      platz.appendChild(g.cloneNode(true));
+    });
+    var schliessen = handy.querySelector('[data-netz-zu]');
+    var oeffne = function () { handy.hidden = false; menueKnopf.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; schliessen.focus(); };
+    var schliesse = function () { handy.hidden = true; menueKnopf.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; menueKnopf.focus(); };
+    menueKnopf.addEventListener('click', oeffne);
+    schliessen.addEventListener('click', schliesse);
+    handy.addEventListener('click', function (e) { if (e.target.closest('a')) schliesse(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !handy.hidden) schliesse(); });
+  }
+});
+</script>
+<!-- NETZLEISTE-ENDE -->
+<!-- HUBLEISTE-START (wird von netzleiste_einsetzen.py gefuellt) -->
+<!-- Die weisse Leiste dieses Hubs. Hub-Zeichen und Name fuehren zum Anfang
+     des Hubs; die Wortmarke der Reihe steht nur einmal, in der schwarzen
+     Leiste darueber. Impressum und Datenschutz stehen im Fussbereich - im
+     Menue stehen nur Wege zu Inhalten. -->
+<nav class="ortsleiste" aria-label="Dieser Hub">
+  <div class="ortsleiste-innen wrap">
+    <a class="ort-name" href="./">
+      <img src="logo/hub-icon.svg" alt="" width="34" height="34">
+      <!-- Gemischte Schreibweise seit 12.11.2026, siehe netzleiste.html. -->
+      <span><small>Knowledge-Hub</small><b>Hitze, Klima &amp; Gesundheit</b></span>
+    </a>
+    <div class="ort-links">
+      <a href="./#suche">Suche</a>
+      <a href="./#main">Datenbanken</a>
+      <a href="neue-studien.html">Neue Studien</a>
+      <a href="studienfinder.html">Studienfinder</a>
+      <a href="ueber.html">Themen &amp; Quellen</a>
+    </div>
+    <a class="ort-nl" href="newsletter.html">Newsletter</a>
+    <button class="ort-menue" id="ortMenue" type="button" aria-expanded="false" aria-controls="netzHandy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menü</button>
+  </div>
+</nav>
+
+<div class="netz-handy" id="netzHandy" role="dialog" aria-modal="true" aria-label="Menü" hidden>
+  <div class="netz-handy-kopf"><span>Menü</span><button type="button" data-netz-zu>Schließen ✕</button></div>
+  <section>
+    <h3>Dieser Hub</h3>
+    <ul>
+      <li><a href="./#suche">Suche <span aria-hidden="true">›</span></a></li>
+      <li><a href="./#main">Datenbanken <span aria-hidden="true">›</span></a></li>
+      <li><a href="neue-studien.html">Neue Studien <span aria-hidden="true">›</span></a></li>
+      <li><a href="studienfinder.html">Studienfinder <span aria-hidden="true">›</span></a></li>
+      <li><a href="ueber.html">Themen &amp; Quellen <span aria-hidden="true">›</span></a></li>
+    </ul>
+  </section>
+  <section data-netz-hubs><h3>Alle Hubs</h3></section>
+  <section>
+    <h3>Knowledge-Hubs</h3>
+    <ul>
+      <li><a href="https://knowledge-hubs.m-vf.de/ueber-die-hubs.html">Über die Hubs <span aria-hidden="true">›</span></a></li>
+      <li><a href="https://knowledge-hubs.m-vf.de/">Zur Übersicht <span aria-hidden="true">›</span></a></li>
+    </ul>
+  </section>
+  <a class="handy-nl" href="newsletter.html">Newsletter dieses Hubs</a>
+  <div class="handy-unten">
+    <div class="netz-sprache" role="group" aria-label="Sprache"><span aria-current="true" lang="de" aria-label="Deutsch">DE</span><a href="https://knowledge-hubs.m-vf.de/en/" lang="en" hreflang="en" aria-label="English">EN</a></div>
+    <a href="https://www.monitor-versorgungsforschung.de/?utm_source=klima-hub&amp;utm_medium=referral&amp;utm_campaign=netzleiste" target="_blank" rel="noopener">ein Angebot von Monitor Versorgungsforschung ↗</a>
+    <a href="https://knowledge-hubs.m-vf.de/impressum.html">Impressum</a>
+    <a href="https://knowledge-hubs.m-vf.de/datenschutz.html">Datenschutz</a>
+  </div>
+</div>
+<!-- HUBLEISTE-ENDE -->
+
+<header class="kopf"><div class="wrap">
+  <h1>Studienfinder Klima und Gesundheit</h1>
+  <p class="unter">75 Studien im Deutschen Register Klinischer Studien suchen derzeit Teilnehmende zu diesem Thema. Suchen Sie nach Stichwort, Ort oder DRKS-Nummer, und nehmen Sie die Auswahl als Excel- oder Word-Datei mit.</p>
+  <p class="stand">Stand 2026-12-19. Quelle: Deutsches Register Klinischer
+     Studien beim BfArM. Aufgenommen sind Studien, die derzeit Teilnehmende
+     suchen.</p>
+</div></header>
+
+<div class="steuer"><div class="wrap">
+  <div class="suchzeile">
+    <input type="search" id="suche" placeholder="Stichwort, Ort oder DRKS-Nummer" aria-label="Suchen">
+    <select id="land" aria-label="Bundesland"><option value="">Alle Bundesländer</option></select>
+    <select id="zentren" aria-label="Zahl der Zentren">
+      <option value="">Zentren egal</option>
+      <option value="1">ein Zentrum</option>
+      <option value="2">zwei bis fünf</option>
+      <option value="6">sechs und mehr</option>
+    </select>
+    <button class="knopf" id="dlCsv" type="button">Auswahl als Excel</button>
+    <button class="knopf leise" id="dlDoc" type="button">Auswahl als Word</button>
+  </div>
+  <p class="zahlen" id="zahlen"></p>
+</div></div>
+
+<main><div class="wrap">
+  <div id="liste"></div>
+  <button class="knopf leise mehr" id="mehr" type="button" hidden>Weitere 50 anzeigen</button>
+  <p class="quelle">Die Angaben stammen unveraendert aus dem Deutschen
+     Register Klinischer Studien des BfArM, abgerufen am 2026-12-19. Sie werden
+     von den Studienverantwortlichen selbst eingetragen. Monitor
+     Versorgungsforschung prueft sie nicht nach und gibt keine Empfehlung ab.
+     Wer teilnehmen moechte, wendet sich an die im Register genannte
+     Studienleitung.</p>
+</div></main>
+
+<!-- FUSSLEISTE-START (wird von netzleiste_einsetzen.py gefuellt) -->
+<style>
+  /* Volle Breite auch dann, wenn der Fuss in einem schmalen Container steht
+     (Innofonds): die Flaeche reicht per Schatten bis an den Rand. */
+  footer.nf{ background:#14202E; color:#C3CFDD; box-shadow:0 0 0 100vmax #14202E; clip-path:inset(0 -100vmax);
+             border-top:0; margin-top:44px; font-size:14px; }
+  footer.nf > .wrap, footer.nf{ padding-top:26px; padding-bottom:30px; }
+  /* Breite wie die Leiste oben, auch wo die Seite selbst schmaler ist (820 px). */
+  footer.nf > .wrap{ max-width:1180px; margin-left:auto; margin-right:auto; padding-left:22px; padding-right:22px; box-sizing:border-box; }
+  footer.nf p, footer.nf .attrib, footer.nf .stand{ color:#C3CFDD; }
+  footer.nf a{ color:#9CC6F4; }
+  footer.nf strong, footer.nf b{ color:#FFFFFF; }
+  footer.nf details{ background:#1B2A3C; border:1px solid #2E3D52; border-radius:6px; margin-top:8px; }
+  footer.nf summary{ color:#E3EAF3; cursor:pointer; padding:10px 13px; font-weight:700; }
+  footer.nf .legal-body{ color:#C3CFDD; padding:6px 14px 12px; font-size:12.5px; line-height:1.55; }
+  footer.nf .legal-body h4{ color:#FFFFFF; }
+  .nf-kopf{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px 24px; margin-bottom:6px; }
+  .nf-absender{ display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; text-decoration:none !important; }
+  .nf-absender span{ font-size:12px; letter-spacing:.06em; color:#9FB0C4; }
+  .nf-absender img{ width:150px; height:auto; display:block; }
+  .nf-absender small{ color:#9FB0C4; font-size:13px; }
+  /* margin/padding/max-width zuruecksetzen: Innofonds stylt jedes <nav> pauschal. */
+  .nf-links{ display:flex; flex-wrap:wrap; gap:8px 20px; font-weight:700; margin:0; padding:0; max-width:none; }
+  footer.nf .nf-links a{ color:#E3EAF3; text-decoration:none; }
+  footer.nf .nf-links a:hover{ text-decoration:underline; }
+  footer.nf .nf-links .nf-mail{ font-weight:400; color:#C3CFDD; }
+  footer.nf .nf-links .nf-mail a{ color:#9CC6F4; font-weight:700; }
+</style>
+<footer class="nf">
+  <div class="wrap">
+<div class="nf-kopf">
+  <a class="nf-absender" href="https://www.monitor-versorgungsforschung.de/?utm_source=klima-hub&amp;utm_medium=referral&amp;utm_campaign=fuss" target="_blank" rel="noopener">
+    <span>Ein Angebot von</span>
+    <img src="logo/mvf-logo-negativ.png" width="1236" height="327" alt="Monitor Versorgungsforschung">
+    <small>· eRelation AG – Content in Health</small>
+  </a>
+  <nav class="nf-links" aria-label="Rechtliches">
+    <a href="https://knowledge-hubs.m-vf.de/impressum.html">Impressum</a>
+    <a href="https://knowledge-hubs.m-vf.de/datenschutz.html">Datenschutz</a>
+    <!-- Zwei Wege statt einem, auf Anweisung des Herausgebers vom 12.11.2026:
+         „Kontakt und email bitte trennen in Kontaktformular / eMail-senden".
+         Das Formular liegt bei der Innofonds-Sitzung unter
+         innofonds.m-vf.de/kontakt/ und ist fuer ALLE Angebote der Reihe
+         gedacht, nicht nur fuer das Radar; es erkennt den Hub an der
+         Herkunftsadresse, ein schlichter Link genuegt also.
+         Die Adresse bleibt daneben SICHTBAR stehen - siehe oben: Ein blosser
+         mailto-Link tut nichts, wenn kein Mailprogramm eingerichtet ist. -->
+    <a href="https://innofonds.m-vf.de/kontakt/">Kontaktformular</a>
+    <span class="nf-mail">E-Mail senden: <a href="mailto:info@m-vf.de">info@m-vf.de</a></span>
+  </nav>
+</div>
+  </div>
+</footer>
+<!-- FUSSLEISTE-ENDE -->
+
+<script>
+(function(){
+  var HUB = "klima", TITEL = "Klima und Gesundheit", STAND = "2026-12-19";
+  var alle = [], sicht = [], gezeigt = 0, SCHRITT = 50;
+  var eSuche = document.getElementById('suche');
+  var eLand = document.getElementById('land');
+  var eZentren = document.getElementById('zentren');
+  var eListe = document.getElementById('liste');
+  var eZahlen = document.getElementById('zahlen');
+  var eMehr = document.getElementById('mehr');
+
+  function schutz(t){
+    return String(t == null ? '' : t).replace(/[&<>"']/g, function(z){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[z];
+    });
+  }
+  function datum(iso){
+    if(!iso) return '';
+    var t = String(iso).split('-');
+    if(t.length < 3) return String(iso);
+    var m = ['Jan.','Feb.','März','Apr.','Mai','Juni','Juli','Aug.','Sept.',
+             'Okt.','Nov.','Dez.'];
+    return parseInt(t[2],10) + '. ' + m[parseInt(t[1],10)-1] + ' ' + t[0];
+  }
+  function zahl(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
+
+  function filtern(){
+    var q = eSuche.value.trim().toLowerCase();
+    var land = eLand.value, z = eZentren.value;
+    sicht = alle.filter(function(s){
+      if(land && s.l !== land) return false;
+      if(z === '1' && s.z > 1) return false;
+      if(z === '2' && (s.z < 2 || s.z > 5)) return false;
+      if(z === '6' && s.z < 6) return false;
+      if(q){
+        var heu = (s.t + ' ' + (s.a||'') + ' ' + s.id + ' ' + (s.o||'') + ' '
+                   + (s.i||'')).toLowerCase();
+        if(heu.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+    gezeigt = 0;
+    eListe.innerHTML = '';
+    zeichne();
+  }
+
+  function zeichne(){
+    if(!sicht.length){
+      eListe.innerHTML = '<p class="leer">Zu dieser Auswahl steht im Register '
+        + 'derzeit keine rekrutierende Studie. Setzen Sie die Filter zurück '
+        + 'oder suchen Sie mit einem anderen Stichwort.</p>';
+      eMehr.hidden = true;
+      zaehlen();
+      return;
+    }
+    var bis = Math.min(gezeigt + SCHRITT, sicht.length);
+    var teile = [];
+    for(var k = gezeigt; k < bis; k++){
+      var s = sicht[k];
+      var zeilen = [];
+      if(s.o) zeilen.push('<p class="zeile">Ort: ' + schutz(s.o) + '</p>');
+      var rechts = [];
+      if(s.z) rechts.push(s.z === 1 ? 'ein Zentrum' : zahl(s.z) + ' Zentren');
+      if(s.n) rechts.push(zahl(s.n) + ' Teilnehmende geplant');
+      if(s.b) rechts.push('Beginn ' + datum(s.b));
+      if(rechts.length) zeilen.push('<p class="zeile">' + schutz(rechts.join(' · ')) + '</p>');
+      if(s.i) zeilen.push('<p class="zeile">ICD-10: ' + schutz(s.i) + '</p>');
+      teile.push('<article class="karte">'
+        + '<h2><a href="https://drks.de/search/de/trial/' + schutz(s.id)
+        + '" target="_blank" rel="noopener">' + schutz(s.t) + '</a></h2>'
+        + '<p class="zeile"><span class="marke rek">rekrutiert</span>'
+        + '<span class="marke">' + schutz(s.id) + '</span>'
+        + (s.a ? '<span class="marke">' + schutz(s.a) + '</span>' : '') + '</p>'
+        + zeilen.join('') + '</article>');
+    }
+    eListe.insertAdjacentHTML('beforeend', teile.join(''));
+    gezeigt = bis;
+    eMehr.hidden = gezeigt >= sicht.length;
+    zaehlen();
+  }
+
+  function zaehlen(){
+    eZahlen.innerHTML = '<b>' + zahl(sicht.length) + '</b> von '
+      + zahl(alle.length) + ' rekrutierenden Studien'
+      + (sicht.length ? ', angezeigt ' + zahl(Math.min(gezeigt, sicht.length)) : '');
+  }
+
+  // Der Download liefert die AUSWAHL, nicht den Bestand.
+  function alsCsv(){
+    var kopf = ['DRKS-Nummer','Titel','Akronym','Ort','Bundesland','Zentren',
+                'Teilnehmende geplant','Beginn','ICD-10','Adresse'];
+    var zeilen = [kopf.join(';')];
+    sicht.forEach(function(s){
+      zeilen.push([s.id, s.t, s.a||'', s.o||'', s.l||'', s.z||'', s.n||'',
+                   s.b||'', s.i||'',
+                   'https://drks.de/search/de/trial/' + s.id]
+        .map(function(w){
+          w = String(w == null ? '' : w);
+          return /[;"\n]/.test(w) ? '"' + w.replace(/"/g, '""') + '"' : w;
+        }).join(';'));
+    });
+    lade('\ufeff' + zeilen.join('\r\n'),
+         'studienfinder-' + HUB + '-' + STAND + '.csv',
+         'text/csv;charset=utf-8');
+  }
+
+  function alsWord(){
+    var teile = ['<html xmlns:o="urn:schemas-microsoft-com:office:office" '
+      + 'xmlns:w="urn:schemas-microsoft-com:office:word" '
+      + 'xmlns="http://www.w3.org/TR/REC-html40"><head><meta charset="utf-8">'
+      + '<title>Studienfinder ' + schutz(TITEL) + '</title></head><body>'
+      + '<h1>Studienfinder ' + schutz(TITEL) + '</h1>'
+      + '<p>Auswahl vom ' + schutz(STAND) + ', ' + sicht.length
+      + ' von ' + alle.length + ' rekrutierenden Studien. Quelle: Deutsches '
+      + 'Register Klinischer Studien beim BfArM.</p>'];
+    sicht.forEach(function(s){
+      teile.push('<h2>' + schutz(s.t) + '</h2><p>'
+        + schutz(s.id) + (s.a ? ' · ' + schutz(s.a) : '')
+        + (s.o ? '<br>Ort: ' + schutz(s.o) : '')
+        + (s.z ? '<br>Zentren: ' + s.z : '')
+        + (s.n ? '<br>Teilnehmende geplant: ' + s.n : '')
+        + (s.b ? '<br>Beginn: ' + schutz(datum(s.b)) : '')
+        + (s.i ? '<br>ICD-10: ' + schutz(s.i) : '')
+        + '<br>https://drks.de/search/de/trial/' + schutz(s.id)
+        + '</p>');
+    });
+    teile.push('</body></html>');
+    lade(teile.join(''),
+         'studienfinder-' + HUB + '-' + STAND + '.doc',
+         'application/msword');
+  }
+
+  function lade(text, name, art){
+    var blob = new Blob([text], {type: art});
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 0);
+  }
+
+  fetch('studienfinder-klima.json').then(function(a){ return a.json(); })
+    .then(function(d){
+      alle = d.studien || [];
+      var laender = {};
+      alle.forEach(function(s){ if(s.l) laender[s.l] = (laender[s.l]||0) + 1; });
+      Object.keys(laender).sort().forEach(function(l){
+        var o = document.createElement('option');
+        o.value = l; o.textContent = l + ' (' + laender[l] + ')';
+        eLand.appendChild(o);
+      });
+      filtern();
+    })
+    .catch(function(){
+      eListe.innerHTML = '<p class="leer">Die Studienliste liess sich nicht '
+        + 'laden. Bitte laden Sie die Seite neu.</p>';
+    });
+
+  eSuche.addEventListener('input', filtern);
+  eLand.addEventListener('change', filtern);
+  eZentren.addEventListener('change', filtern);
+  eMehr.addEventListener('click', zeichne);
+  document.getElementById('dlCsv').addEventListener('click', alsCsv);
+  document.getElementById('dlDoc').addEventListener('click', alsWord);
+})();
+</script>
