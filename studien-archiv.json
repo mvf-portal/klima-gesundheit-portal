@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43207343",
+  "journal": "Int J Ment Health Nurs",
+  "year": "2026",
+  "author": "Villarino RT et al.",
+  "pubdate": "Dez. 2026",
+  "added": "18.12.2026",
+  "doi": "10.1111/inm.70420",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Tropen/Subtropen; nur konzeptionelle Rahmen und Screening-Ansätze übertragbar.",
+  "title": "Hitzeexposition und psychische Gesundheit in Schwangerschaft und Wochenbett",
+  "sum": "Systematischer Review zur Assoziation zwischen Hitzeexposition und psychischer Gesundheit bei schwangeren und postpartalen Frauen (15 Quellen).",
+  "result": "Erhöhte Temperatur war mit postnataler Depression und psychischer Morbidität assoziiert. Eine einzige Studie in Ländern mit niedrigem/mittlerem Einkommen zeigte gemischte Ergebnisse (Konfidenz niedrig bis sehr niedrig). Pfade: neuroendokrine/inflammatorische Funktion, gestörter Schlaf, Einsamkeit. Keine Primärdaten aus Südostasien verfügbar.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43206824",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Sakib MN et al.",
+  "pubdate": "08.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12889-026-29219-7",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südasiatische tropische Klimazone; nur Methodik zur Risikowahrnehmung bedingt übertragbar.",
+  "title": "Hitzekrankheit, Risikowahrnehmung und Anpassung in Bangladesch",
+  "sum": "Querschnittstudie in sechs urbanen Bezirken Dakars (2024) zur Assoziation zwischen wahrgenommenen Hitzerisiken, Anpassungsverhalten und selbstberichteter Hitzekrankheit (n=491).",
+  "result": "33% der Bevölkerung erlebte Hitzkrankheit. Höhere Risikowahrnehmung war mit 7,77-fach erhöhter Hitzekrankheit assoziiert (aOR 7,77; 95% KI). Ältere Erwachsene, Männer und Personen mit niedrigem Einkommen zeigten höhere Anfälligkeit. Fast alle (99,8%) nutzen mindestens eine Anpassungsstrategie.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43201970",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Gaskin J et al.",
+  "pubdate": "02.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.3389/fpubh.2026.2016801",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nordamerika, gemäßigte Klimazone, Einzelfallaussagen; Technologien auf Deutschland übertragbar, nicht absolute Werte.",
+  "title": "Energieeffizienzmaßnahmen und Radonkonzentration in Wohnhäusern",
+  "sum": "Feldexperiment an 32 kanadischen Reihenhäusern zur Auswirkung von Tiefensanierungen (Dämmung, Fenster, Wärmepumpe, Lüftung) auf Innenraumradon.",
+  "result": "Luftdichtheit stieg (Luftwechsel von 3,6 auf 1,2 pro Stunde bei 50 Pa, Median). Mediane Radonkonzentration sank leicht von 84 auf 66 Bq/m³, aber kein einheitlicher Trend: in 11 Häusern sank Radon, in 4 blieb es gleich, in 9 stieg es. Systeme mit Wärmerückgewinnung erhielten oder senkten Radon, auch ohne Trend.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43201431",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Pang R et al.",
+  "pubdate": "02.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.3389/fpubh.2026.1958416",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Chinesische Daten, aber Mechanismen und Warnsystem-Ansätze übertragbar; Klimazone nicht vergleichbar.",
+  "title": "Temperatur und Luftverschmutzung bei Herzinfarkt und Schlaganfall",
+  "sum": "Zeitreihenanalyse der Wechselwirkung zwischen Temperaturexposition und Luftverschmutzung bei kardiovaskulärer Mortalität in einer chinesischen Stadt (2015–2021).",
+  "result": "Hitzeeffekte traten unmittelbar auf (Lag 0): Bei extremer Hitze erhöhte sich das Sterberisiko für ischämische Herzkrankheit um 25,0% (RR 1,250; 95% KI 1,122–1,394) und für Schlaganfall um 18,6% (RR 1,186; 95% KI 1,068–1,316). Kälteeffekte zeigten verzögerte Reaktionen (Lag 2–5 Tage). Signifikante Wechselwirkungen zwischen Temperatur und PM₂,₅ bzw. SO₂ für Schlaganfallmortalität wurden nachgewiesen.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43194084",
+  "journal": "Environ Health",
+  "year": "2026",
+  "author": "Ma X et al.",
+  "pubdate": "11.11.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12940-026-01352-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Mechanismus (Feuchte, Innenraumluftqualität) auf gemäßigte Zonen übertragbar.",
+  "title": "Schimmelgeruch in Wohnungen und Sterblichkeit älterer Erwachsener",
+  "sum": "Prospektive Kohorte von 5961 älteren Chinesen (2011–2018) zum Zusammenhang zwischen selbstberichtetem Schimmelgeruch und Gesamtsterblichkeit.",
+  "result": "Bei 32.655 Personenjahren Nachbeobachtung traten 3.731 Todesfälle auf. Schimmelgeruchexposition war mit erhöhtem Sterberisiko assoziiert (HR 1,13; 95% KI 1,02–1,25; P<0,05; PAF 2,52%). Assoziation war in ländlichen Gebieten stärker (HR 1,22; 95% KI 1,06–1,41). E-Wert 1,51 deutet auf robuste Assoziation hin.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43190231",
+  "journal": "Respir Res Clin Pract",
+  "year": "2026",
+  "author": "Bedin DCC et al.",
+  "pubdate": "10.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.36416/1806-3756/e20250489",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Mechanismen und Risikogruppen-Konzepte universell anwendbar; Hitzefolgen für deutsche Versorgung relevant.",
+  "title": "Klimawandel und Gesundheitsfolgen: Hitze, Herz, Lunge, Psyche",
+  "sum": "Narrativer Review zur Synthese aktueller Evidenz über Auswirkungen von Hitzewellen auf Morbidität und Mortalität (kardiovaskulär, respiratorisch, renal, psychisch).",
+  "result": "Hitzeexposition assoziiert mit erhöhter kardiovaskulärer, renaler und respiratorischer Mortalität sowie psychischer Belastung. Hitzewellen verschärfen Asthma und COPD; Wildfeuer und Luftverschmutzung verstärken Atemwegsent zündung. Niedriger sozioökonomischer Status ist mit höherer Hitzekrankheitslast verbunden. Metered-Dose-Inhalatoren haben höhere Kohlenstoff-Fußabdrücke als trockenpulver-basierte Alternativen.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43206155",
   "journal": "Rech Soins Infirm",
   "year": "2026",
