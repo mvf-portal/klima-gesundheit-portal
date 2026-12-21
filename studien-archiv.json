@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43200147",
+  "journal": "J Health Popul Nutr",
+  "year": "2026",
+  "author": "Yilma AN et al.",
+  "pubdate": "09.08.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s41043-026-01404-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Ostafrika, Einkommenslage und Brennstoffnutzung; Mechanismus der Innenraumluft ist für Deutschland nicht direkt übertragbar.",
+  "title": "Kochenergieträger und Atemwegssymptome bei Kleinkindern in Ostafrika",
+  "sum": "Gepoolte DHS-Daten von 38.849 Mutter-Kind-Paaren aus 10 ostafrikanischen Ländern; untersucht Assoziation zwischen Kochbrennstoff-Urbanitäts-Kategorie und respiratorischen Symptomen bei Kindern <2 Jahren.",
+  "result": "Husten-Prävalenz 13–44%, Dyspnoe 3–21%; Kinder in Haushalten mit unreinem Brennstoff (urban: aOR 1,36; 95% CI 1,06–1,74; rural: aOR 1,40; 95% CI 1,09–1,81) und Dyspnoe (urban: aOR 2,21; 95% CI 1,46–3,74; rural: aOR 3,08; 95% CI 1,89–5,01) höher als bei sauberen Brennstoffen.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43194042",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Roy D et al.",
+  "pubdate": "26.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12889-026-29702-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Bangladesch, Klimavariabilität; Vulnerabilität-Morbidität-Mechanismen sind für Südasien übertragbar.",
+  "title": "Klimavulnerabilität und Kinderkrankheiten in Bangladesch",
+  "sum": "Studie untersuchte bei 8.573 Kindern unter fünf Jahren, wie die Klimavulnerabilität auf Bezirksebene mit akuten Erkrankungen (Fieber, Atemwegssymptome, Durchfall) assoziiert ist.",
+  "result": "33% der Kinder hatten kürzlich Morbidität; Kinder in Gebieten mit hoher Klimavulnerabilität zeigten signifikant höhere Erkrankungswahrscheinlichkeit (aOR = 1,20; 95% CI: 1,07–1,35) gegenüber Gebieten mit niedriger Vulnerabilität.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43193991",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Yin T et al.",
+  "pubdate": "25.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12889-026-29558-5",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Luftschadstoffe und reproduktive Gesundheit sind klimabezogen, aber Dosis-Schwellenwerte sind regional unterschiedlich.",
+  "title": "Luftverschmutzung und Erfolg bei künstlicher Befruchtung",
+  "sum": "Retrospektive Kohortenstudie mit 1.012 Frauen, die Reproduktionsmedizin erhielten; untersuchte Langzeit- und Kurzzeit-Exposition gegenüber 6 Luftschadstoffen und deren Assoziation mit IVF-Ergebnissen.",
+  "result": "Langzeit-Ozonexposition war negativ mit Metaphase-II-Rate (β = –0,29; 95% CI: –0,50 bis –0,08), Befruchtungsrate (β = –0,35; 95% CI: –0,56 bis –0,13) und hochqualitativer Blastozystenrate (β = –0,40; 95% CI: –0,69 bis –0,10) assoziiert; Remnant-Cholesterol vermittelte 8,2% der O₃–Befruchtungs-Assoziation.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43189366",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Zhou L et al.",
+  "pubdate": "30.11.2026",
+  "added": "15.12.2026",
+  "doi": "10.3389/fpubh.2026.2001072",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Luftschadstoff-Dosis-Schwellen unterscheiden sich von europäischen Regionen.",
+  "title": "Luftqualität und Osteoporose bei älteren Erwachsenen",
+  "sum": "Querschnittsstudie mit 1.033 Männern ≥50 Jahren und postmenopausalen Frauen; untersucht 5-Jahres-Luftqualitätsindizes und ihre Assoziation mit Osteoporose-Prävalenz.",
+  "result": "Osteoporose-Prävalenz 25,8%; nichtlineare Assoziation zwischen AQI und Osteoporose (aOR Q4 vs. Q1 = 5,46; 95% CI 3,33–8,97); PM₂.₅, PM₁₀ und SO₂ waren signifikant mit erhöhter Prävalenz assoziiert; bei Männern stärker (Interaktion p <0,001).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43185951",
+  "journal": "Schizophr Bull",
+  "year": "2026",
+  "author": "Zhao H et al.",
+  "pubdate": "27.10.2026",
+  "added": "14.12.2026",
+  "doi": "10.1093/schbul/sbag078",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK Biobank; Luftschadstoffe und mentale Gesundheit relevant für Deutschland, aber Schwellenwerte regional unterschiedlich.",
+  "title": "Luftverschmutzung, Lebensstil und psychiatrische Erkrankungen",
+  "sum": "Prospektive Kohortenstudie mit 442.221 Teilnehmern ohne SSD zu Baseline; untersucht Assoziation zwischen zusammengesetztem Luftverschmutzungs-Expositions-Score und Schizophrenie-Spektrum-Störungen unter Berücksichtigung von Lebensstil und genetischem Risiko.",
+  "result": "Erhöhter APES korreliert mit erhöhtem SSD-Risiko (HR 1,242; 95% CI 1,171–1,317); günstiger Lebensstil senkt Risiko um 51,6%; höchstes Risiko bei hohem APES + ungünstiger Lebensstil (HR 2,639; 95% CI 1,916–3,635) oder hohem genetischem Risiko (HR 3,615; 95% CI 2,607–5,013).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43182149",
+  "journal": "Pediatr Pulmonol",
+  "year": "2026",
+  "author": "Kelchtermans J et al.",
+  "pubdate": "Dez. 2026",
+  "added": "14.12.2026",
+  "doi": "10.1002/ppul.71963",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, gemäßigte Klimazone; Ozon als Modifikator für Asthmaschwere bei Kindern.",
+  "title": "Luftverschmutzung verschärft akute Asthmaanfälle bei Kindern",
+  "sum": "Prospektive Kohortenstudie bei 211 Kindern (4–18 Jahre) in US-Notfallambulanzen prüfte, ob kurzfristige Ozonexposition vor der Präsentation mit Schwere und Therapieansprechen bei Asthmaexazerbation assoziiert ist.",
+  "result": "Erhöhte Ozonexposition in den 3 Tagen vor Besuch war mit moderaten/schweren Exazerbationen assoziiert (OR 1,53; 95% CI 1,07–2,24); keine signifikanten Effekte für AQI oder PM₂.₅ auf Exazerbationsschwere oder Therapieansprechen.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43207343",
   "journal": "Int J Ment Health Nurs",
   "year": "2026",
