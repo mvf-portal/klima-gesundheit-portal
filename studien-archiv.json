@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43217503",
+  "journal": "Vasc Health Risk Manag",
+  "year": "2026",
+  "author": "Yessergeneva R et al.",
+  "pubdate": "15.12.2026",
+  "added": "20.12.2026",
+  "doi": "10.2147/VHRM.S646896",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Zentralasien, gemäßigte bis kontinentale Klimazone; Temperaturschwellen nicht auf Deutschland übertragbar, Methodik (DLNM) verwertbar.",
+  "title": "Temperatur und Herz-Kreislauf-Sterblichkeit: Nichtlineare Muster in Zentralasien",
+  "sum": "Retrospektive Zeitreihenanalyse von 11 Jahren täglicher Herzinfarkt-bedingter Todesfälle (n=21.274) und Temperaturdaten in Almaty mit DLNM-Modellen.",
+  "result": "Mittlere Tagessterblichkeit 5,29±3,33 Todesfälle. Geschätzte minimale Mortalitätstemperatur 29,1°C. Bei –7,2°C relatives Risiko 1,107 (95%-KI 0,589–2,082), bei 11,4°C 1,587 (95%-KI 0,973–2,588), bei 26,6°C 1,026 (95%-KI 0,879–1,197) – keine statistisch signifikanten Assoziationen. Modell zeigt Grenzeffekte und Sensitivität.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43216919",
+  "journal": "Endocrine",
+  "year": "2026",
+  "author": "Ma Y et al.",
+  "pubdate": "19.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1007/s12020-026-04926-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Globale Daten mit Differenzierung nach Entwicklungsstand; Schwellenwerte klimazonen- und ressourcenabhängig, Trend-Methodik verwertbar.",
+  "title": "Hitze und Kälte erhöhen Belastung bei Typ-1-Diabetes weltweit",
+  "sum": "Analyse der GBD-2021-Daten zu Sterblichkeit und Behinderungsgewicht (DALYs) bei Typ-1-Diabetes, bedingt durch Temperaturextrema, stratifiziert nach Region und SDI-Index 1990–2021.",
+  "result": "2021: Regionen mit hohem SDI zeigten höchste Belastung bei Kälteexposition (altersstandardisierte Sterblichkeitsrate 0,03 pro 100.000; DALYs 1,36 pro 100.000). Regionen mit niedrigem-mittlerem SDI hatten höhere Hitzesterblichkeit (0,04 pro 100.000; DALYs 1,69). Modellprognosen: Kältebelastung bis 2045 rückläufig, Hitzebelastung stabil oder leicht steigend. Bevölkerungswachstum größter Treiber.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43214731",
+  "journal": "Ann Glob Health",
+  "year": "2026",
+  "author": "Irie WC et al.",
+  "pubdate": "17.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.5334/aogh.5640",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nordamerika/Europa, strategisch für deutsche Hitzeadaptation auf Kommunal- und Versorgungsebene.",
+  "title": "Implementierungswissenschaft für Hitzeaktionspläne und Frühwarnsysteme",
+  "sum": "Perspektivartikel zu unternutzter Rolle der Implementierungswissenschaft bei Klimaadaptation, mit Fallbeispielen zu Heat Action Plans und Early-Warning-Systemen.",
+  "result": "Kernproblem: Effektive Interventionen werden nicht angenommen oder skaliert (z. B. Hitzeaktionspläne während Rekordhitze nicht genutzt, Frühwarnsysteme triggern keine Aktion, Programme enden mit Pilotfinanzierung). Implementierungswissenschaft kann Kontext-spezifische Barrieren identifizieren, Strategien zuordnen, betroffene Gemeinschaften einbeziehen, Reichweite messen. Grenzen: kann finanzielle/personelle/politische Lücken nicht füllen. Empfehlungen für Forscher, Förderer, Journale, Ausbildung.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43213834",
+  "journal": "Int J Public Health",
+  "year": "2026",
+  "author": "Görig T et al.",
+  "pubdate": "04.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.3389/ijph.2026.1610264",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, bevölkerungsbasierte Befragung, direkt anwendbar auf deutsche Kommunikationsstrategien.",
+  "title": "Klimawandel und UV-Strahlung: Bewusstsein für Hautgesundheitsrisiken in Deutschland",
+  "sum": "Online-Befragung von 4.304 deutschen Teilnehmern (16–65 Jahre) zu Kenntnissen über klimawandelbedingte Auswirkungen auf UV-Strahlung und Hautgesundheit.",
+  "result": "50–61% waren sich potenzieller Auswirkungen des Klimawandels auf die Hautgesundheit bewusst (z. B. Hautkrebsrisiko). 46,9% fühlten sich persönlich betroffen von UV-Effekten, 42,7% äußerten Bedenken. Höheres Bewusstsein bei Frauen, höherem Schulabschluss und bei Personen mit dermato-onkologischen Risikofaktoren. Deutlicher Bedarf für risikokommunikative Maßnahmen.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43196372",
+  "journal": "Ann Med",
+  "year": "2026",
+  "author": "Liu X et al.",
+  "pubdate": "05.11.2026",
+  "added": "16.12.2026",
+  "doi": "10.1080/07853890.2026.2757496",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Epidemiologische Evidenz bevölkerungsübergreifend, Mechanismen tierexperimentell validiert; Klimazone-übergreifend relevant für Prävention.",
+  "title": "Hitze und Luftverschmutzung schädigen weibliche Fortpflanzungsfunktion",
+  "sum": "Narrative Übersichtsarbeit über epidemiologische, pathophysiologische und molekulare Effekte von Hitze und Luftverschmutzung auf weibliche Reproduktion.",
+  "result": "Epidemiologisch: verminderte ovarielle Reserve, reduzierte Implantation, erhöhte Fehlgeburten, Frühgeburten und Gestationshypertonie. Pathologisch: beeinträchtigte Follikelentwicklung, defekte plazentare Gefäßumbildung, reduzierte Endometriumrezeptivität. Mechanistisch: oxidativer Stress und Inflammation als auslösende Faktoren; epigenetische Reprogrammierung und dysregulierte Apoptose/Autophagie als Mediatoren. Konvergente Evidenz unterstützt Kausalplausibilität.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43113748",
+  "journal": "Nat Med",
+  "year": "2026",
+  "author": "Rocklöv J et al.",
+  "pubdate": "30.11.2026",
+  "added": "30.11.2026",
+  "doi": "10.1038/s41591-026-04773-0",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Konzeptionell global, europäische und deutsche Rollen zentral; methodisches Framework für Versorgungsstrukturen anwendbar.",
+  "title": "Neue Technologien für integrierte One-Health-Überwachung von Vektor- und Zoonosen",
+  "sum": "Konzeptionelles Rahmenwerk für nächste Generation von One-Health-Surveillance, das Sensor-Technologien, KI und Vorhersagemodelle integriert zur frühen Erkennung von Vektor- und Zoonose-Risiken unter Klimawandel.",
+  "result": "Rahmenwerk verbindet Umwelt-, Tier- und Menschengesundheitsdaten auf räumlich-zeitlich feiner Auflösung. Ziel: Verschiebung von Pathogen-Monitoring auf Vorhersage ökologischer Veränderungen. Implementierungs-Herausforderungen: Interoperabilität, Skalierbarkeit, Ethik, Datenschutz, Nachhaltigkeit. Kritisch für sich beschleunigende planetare Veränderungen.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
   "pmid": "43200147",
   "journal": "J Health Popul Nutr",
   "year": "2026",
