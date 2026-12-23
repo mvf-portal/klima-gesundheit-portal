@@ -1,5 +1,132 @@
 [
  {
+  "pmid": "43226583",
+  "journal": "Influenza Other Respir Viruses",
+  "year": "2026",
+  "author": "Plano J et al.",
+  "pubdate": "Dez. 2026",
+  "added": "22.12.2026",
+  "doi": "10.1111/irv.70383",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, gemäßigte Zone; Methodik übertragbar, aber Schwellen und Population unterscheiden sich",
+  "title": "Feinstaub erhöht ICU-Aufnahmen bei respiratorischen Virusinfektionen moderat",
+  "sum": "Retrospektive Kohortenstudie zu Assoziationen zwischen kurzfristiger PM₂,₅-Exposition und schweren Outcomes (Tod, ICU-Aufnahme) bei hospitalisierten Patienten mit Influenza, RSV und COVID-19.",
+  "result": "PM₂,₅ war nicht signifikant mit Mortalität oder ICU-Aufnahme bei RSV oder Influenza assoziiert. Bei COVID-19 zeigte sich eine bescheidene Erhöhung der ICU-Aufnahme bei PM₂,₅ >9 μg/m³; keine Assoziation mit Komorbiditäten.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43224294",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Zhao X et al.",
+  "pubdate": "02.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s12889-026-29227-7",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK Biobank; gemäßigte Klimazone; Belastung durch Punktquellen auch in Europa relevant",
+  "title": "Nähe zu Chemiefabriken erhöht diabetische Komplikationen unabhängig von Luft",
+  "sum": "Prospektive Kohortenstudie zu Assoziationen zwischen Wohnortnähe zu Chemiefabriken und Risiko für diabetische mikrovaskuläre Komplikationen, bereinigt um konventionelle Luftschadstoffe.",
+  "result": "Personen <10 km entfernt vs. ≥20 km zeigten erhöhtes Risiko für diabetische Retinopathie (HR 1,27; 95%-KI 1,10–1,46), Nephropathie (HR 1,23; 95%-KI 1,06–1,42) und Neuropathie (HR 1,33; 95%-KI 1,03–1,72). Pro 1-SD Distanzabnahme: HR 1,07 (95%-KI 1,01–1,13).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43218440",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Renard M et al.",
+  "pubdate": "30.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12889-026-29597-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Tropische Hitze und Methodik; Temperatur-Schwellen nicht auf Deutschland übertragbar",
+  "title": "Hitze im Schlafzimmer: Monitoring von Temperatur und Schlafqualität",
+  "sum": "Studienprotokoll für longitudinale Feldüberwachung von Wohnzimmertemperatur, Luftqualität, Schlaf und körperlicher Aktivität bei erwachsenen Bewohnern Singapurs mithilfe tragbarer Sensoren und Smartwatches.",
+  "result": "Geplante Studie mit bis zu 150 Erwachsenen, Erfassung von Schlaflatenz (TST), Wachphasen nach Schlafbeginn (WASO), kardiovaskulären Parametern und Verhalten bei Hitzesetting (tropisch, persistent erhöhte Nacht- und Tagtemperaturen).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43218106",
+  "journal": "Environ Health Prev Med",
+  "year": "2026",
+  "author": "Kim M et al.",
+  "pubdate": "2026",
+  "added": "20.12.2026",
+  "doi": "10.1265/ehpm.26-00216",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Globale Daten, aber Trends zeigen Verschiebung von Haushalts- zu Außenluftverschmutzung",
+  "title": "Luftverschmutzung führt weltweit Demenzlast an",
+  "sum": "Globale Analyse der Krankheitslast durch verschiedene Risikofaktoren für Demenz, darunter Luftverschmutzung, Bluthochdruck und hohe Blutzucker in 204 Ländern 1990–2023.",
+  "result": "Luftverschmutzung war in 165 von 204 Ländern (89,4% der Weltbevölkerung ≥40 Jahre) der führende Risikofaktor; ihr Anteil an der Demenz-DALYs sank von 34,4% (1990) auf 29,2% (2023), während der Anteil der Außenluftverschmutzung von 20,7% auf 23,8% stieg.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43199944",
+  "journal": "BMC Pulm Med",
+  "year": "2026",
+  "author": "Fu H et al.",
+  "pubdate": "10.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1186/s12890-026-05126-w",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Methodik übertragbar; höhere Temperaturen und andere Schwellen als in Deutschland",
+  "title": "Luftschadstoffe und Wetter verschärfen COPD-Exazerbationen",
+  "sum": "Untersuchung von Assoziationen zwischen kurzfristiger Luftschadstoffexposition und stationären COPD-Exazerbationen sowie deren Modifikation durch Windgeschwindigkeit und Niederschlag in China.",
+  "result": "NO₂ zeigte sofortige Assoziation (RR 1,020; 95%-KI 1,001–1,038); PM₂,₅ verzögerte Spitze bei Lag 7 (RR 1,010; 95%-KI 1,002–1,018). Kumulative Effekte: PM₂,₅ RR 1,028 (95%-KI 1,008–1,049), SO₂ RR 1,044 (95%-KI 1,015–1,075). Hohe Windgeschwindigkeit verstärkte PM-Effekte; Regen schwächte NO₂-Assoziation ab.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43196499",
+  "journal": "J Am Heart Assoc",
+  "year": "2026",
+  "author": "Beveridge E et al.",
+  "pubdate": "18.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1161/JAHA.125.047038",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Rahmenwerk für Deutschland anwendbar; konzeptionelle Grundlage für Prävention",
+  "title": "Klimawandel und Umwelt gefährden kardiovaskuläre Gesundheit",
+  "sum": "Narratives Review zur Rolle von Umwelt-, Gesellschafts- und Politikfaktoren auf kardiovaskuläre Gesundheit, einschließlich Hitzewellen, Luftverschmutzung und Klimawandel.",
+  "result": "Das Review präsentiert ein bio-sozial-ökologisch-infrastrukturelles Rahmenwerk, das zeigt, wie gesellschaftliche Determinanten, Hitze, Luftverschmutzung und klimatische Faktoren kardiovaskuläre Risikofaktoren (Hypertonie, Dyslipidämie, Adipositas) fördern und Morbiditätsrisiko erhöhen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43070622",
+  "journal": "Pol Arch Intern Med",
+  "year": "2026",
+  "author": "Kuźma Ł et al.",
+  "pubdate": "22.12.2026",
+  "added": "23.11.2026",
+  "doi": "10.20452/pamw.17454",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Mitteleuropa, gemäßigte Klimazone, Daten von 8 Mio. Erwachsenen",
+  "title": "Ozon und Hitze erhöhen kardiovaskuläre Notfälle in Polen",
+  "sum": "Die Studie untersuchte die Assoziationen zwischen Sommerozoneexposition und kardiovaskulären Todesfällen, Herzinfarkten und deren Verstärkung durch Hitzewellen in einer ostpolnischen Population.",
+  "result": "Ozonexposition war mit erhöhter Sterblichkeit (RR 1,036; 95%-KI 1,026–1,046) und STEMI-Fällen (RR 1,035; 95%-KI 1,011–1,060) assoziiert. Während Hitzewellen war die Assoziation mit Sterblichkeit stärker (Ratio der RR 1,035; 95%-KI 1,009–1,063).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43217503",
   "journal": "Vasc Health Risk Manag",
   "year": "2026",

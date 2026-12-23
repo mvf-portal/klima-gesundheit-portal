@@ -2443,83 +2443,93 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "22. Dez. 2026, 05:21 Uhr";
+const SNAP_DATE = "23. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Endocrine", year:"2026", pmid:"43216919",
-    author:"Ma Y et al.", pubdate:"19.12.2026",
-    added:"19.12.2026", doi:"10.1007/s12020-026-04926-8",
-    pubtype:["Journal Article"], errata:[],
-    title:"Hitze und Kälte erhöhen Belastung bei Typ-1-Diabetes weltweit",
-    sum:"Analyse der GBD-2021-Daten zu Sterblichkeit und Behinderungsgewicht (DALYs) bei Typ-1-Diabetes, bedingt durch Temperaturextrema, stratifiziert nach Region und SDI-Index 1990–2021.",
-    result:"2021: Regionen mit hohem SDI zeigten höchste Belastung bei Kälteexposition (altersstandardisierte Sterblichkeitsrate 0,03 pro 100.000; DALYs 1,36 pro 100.000). Regionen mit niedrigem-mittlerem SDI hatten höhere Hitzesterblichkeit (0,04 pro 100.000; DALYs 1,69). Modellprognosen: Kältebelastung bis 2045 rückläufig, Hitzebelastung stabil oder leicht steigend. Bevölkerungswachstum größter Treiber.",
-    transfer:"Globale Daten mit Differenzierung nach Entwicklungsstand; Schwellenwerte klimazonen- und ressourcenabhängig, Trend-Methodik verwertbar."
-  },
-  {
-    journal:"Ann Glob Health", year:"2026", pmid:"43214731",
-    author:"Irie WC et al.", pubdate:"17.12.2026",
-    added:"19.12.2026", doi:"10.5334/aogh.5640",
-    pubtype:["Journal Article"], errata:[],
-    title:"Implementierungswissenschaft für Hitzeaktionspläne und Frühwarnsysteme",
-    sum:"Perspektivartikel zu unternutzter Rolle der Implementierungswissenschaft bei Klimaadaptation, mit Fallbeispielen zu Heat Action Plans und Early-Warning-Systemen.",
-    result:"Kernproblem: Effektive Interventionen werden nicht angenommen oder skaliert (z. B. Hitzeaktionspläne während Rekordhitze nicht genutzt, Frühwarnsysteme triggern keine Aktion, Programme enden mit Pilotfinanzierung). Implementierungswissenschaft kann Kontext-spezifische Barrieren identifizieren, Strategien zuordnen, betroffene Gemeinschaften einbeziehen, Reichweite messen. Grenzen: kann finanzielle/personelle/politische Lücken nicht füllen. Empfehlungen für Forscher, Förderer, Journale, Ausbildung.",
-    transfer:"Nordamerika/Europa, strategisch für deutsche Hitzeadaptation auf Kommunal- und Versorgungsebene."
-  },
-  {
-    journal:"Vasc Health Risk Manag", year:"2026", pmid:"43217503",
-    author:"Yessergeneva R et al.", pubdate:"15.12.2026",
-    added:"20.12.2026", doi:"10.2147/VHRM.S646896",
-    pubtype:["Journal Article"], errata:[],
-    title:"Temperatur und Herz-Kreislauf-Sterblichkeit: Nichtlineare Muster in Zentralasien",
-    sum:"Retrospektive Zeitreihenanalyse von 11 Jahren täglicher Herzinfarkt-bedingter Todesfälle (n=21.274) und Temperaturdaten in Almaty mit DLNM-Modellen.",
-    result:"Mittlere Tagessterblichkeit 5,29±3,33 Todesfälle. Geschätzte minimale Mortalitätstemperatur 29,1°C. Bei –7,2°C relatives Risiko 1,107 (95%-KI 0,589–2,082), bei 11,4°C 1,587 (95%-KI 0,973–2,588), bei 26,6°C 1,026 (95%-KI 0,879–1,197) – keine statistisch signifikanten Assoziationen. Modell zeigt Grenzeffekte und Sensitivität.",
-    transfer:"Zentralasien, gemäßigte bis kontinentale Klimazone; Temperaturschwellen nicht auf Deutschland übertragbar, Methodik (DLNM) verwertbar."
-  },
-  {
-    journal:"Int J Public Health", year:"2026", pmid:"43213834",
-    author:"Görig T et al.", pubdate:"04.12.2026",
-    added:"19.12.2026", doi:"10.3389/ijph.2026.1610264",
-    pubtype:["Journal Article"], errata:[],
-    title:"Klimawandel und UV-Strahlung: Bewusstsein für Hautgesundheitsrisiken in Deutschland",
-    sum:"Online-Befragung von 4.304 deutschen Teilnehmern (16–65 Jahre) zu Kenntnissen über klimawandelbedingte Auswirkungen auf UV-Strahlung und Hautgesundheit.",
-    result:"50–61% waren sich potenzieller Auswirkungen des Klimawandels auf die Hautgesundheit bewusst (z. B. Hautkrebsrisiko). 46,9% fühlten sich persönlich betroffen von UV-Effekten, 42,7% äußerten Bedenken. Höheres Bewusstsein bei Frauen, höherem Schulabschluss und bei Personen mit dermato-onkologischen Risikofaktoren. Deutlicher Bedarf für risikokommunikative Maßnahmen.",
-    transfer:"Deutschland, bevölkerungsbasierte Befragung, direkt anwendbar auf deutsche Kommunikationsstrategien."
-  },
-  {
-    journal:"Nat Med", year:"2026", pmid:"43113748",
-    author:"Rocklöv J et al.", pubdate:"30.11.2026",
-    added:"30.11.2026", doi:"10.1038/s41591-026-04773-0",
+    journal:"J Am Heart Assoc", year:"2026", pmid:"43196499",
+    author:"Beveridge E et al.", pubdate:"18.12.2026",
+    added:"16.12.2026", doi:"10.1161/JAHA.125.047038",
     pubtype:["Journal Article", "Review"], errata:[],
-    title:"Neue Technologien für integrierte One-Health-Überwachung von Vektor- und Zoonosen",
-    sum:"Konzeptionelles Rahmenwerk für nächste Generation von One-Health-Surveillance, das Sensor-Technologien, KI und Vorhersagemodelle integriert zur frühen Erkennung von Vektor- und Zoonose-Risiken unter Klimawandel.",
-    result:"Rahmenwerk verbindet Umwelt-, Tier- und Menschengesundheitsdaten auf räumlich-zeitlich feiner Auflösung. Ziel: Verschiebung von Pathogen-Monitoring auf Vorhersage ökologischer Veränderungen. Implementierungs-Herausforderungen: Interoperabilität, Skalierbarkeit, Ethik, Datenschutz, Nachhaltigkeit. Kritisch für sich beschleunigende planetare Veränderungen.",
-    transfer:"Konzeptionell global, europäische und deutsche Rollen zentral; methodisches Framework für Versorgungsstrukturen anwendbar."
+    title:"Klimawandel und Umwelt gefährden kardiovaskuläre Gesundheit",
+    sum:"Narratives Review zur Rolle von Umwelt-, Gesellschafts- und Politikfaktoren auf kardiovaskuläre Gesundheit, einschließlich Hitzewellen, Luftverschmutzung und Klimawandel.",
+    result:"Das Review präsentiert ein bio-sozial-ökologisch-infrastrukturelles Rahmenwerk, das zeigt, wie gesellschaftliche Determinanten, Hitze, Luftverschmutzung und klimatische Faktoren kardiovaskuläre Risikofaktoren (Hypertonie, Dyslipidämie, Adipositas) fördern und Morbiditätsrisiko erhöhen.",
+    transfer:"Rahmenwerk für Deutschland anwendbar; konzeptionelle Grundlage für Prävention"
   },
   {
-    journal:"Ann Med", year:"2026", pmid:"43196372",
-    author:"Liu X et al.", pubdate:"05.11.2026",
-    added:"16.12.2026", doi:"10.1080/07853890.2026.2757496",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Hitze und Luftverschmutzung schädigen weibliche Fortpflanzungsfunktion",
-    sum:"Narrative Übersichtsarbeit über epidemiologische, pathophysiologische und molekulare Effekte von Hitze und Luftverschmutzung auf weibliche Reproduktion.",
-    result:"Epidemiologisch: verminderte ovarielle Reserve, reduzierte Implantation, erhöhte Fehlgeburten, Frühgeburten und Gestationshypertonie. Pathologisch: beeinträchtigte Follikelentwicklung, defekte plazentare Gefäßumbildung, reduzierte Endometriumrezeptivität. Mechanistisch: oxidativer Stress und Inflammation als auslösende Faktoren; epigenetische Reprogrammierung und dysregulierte Apoptose/Autophagie als Mediatoren. Konvergente Evidenz unterstützt Kausalplausibilität.",
-    transfer:"Epidemiologische Evidenz bevölkerungsübergreifend, Mechanismen tierexperimentell validiert; Klimazone-übergreifend relevant für Prävention."
+    journal:"BMC Pulm Med", year:"2026", pmid:"43199944",
+    author:"Fu H et al.", pubdate:"10.12.2026",
+    added:"16.12.2026", doi:"10.1186/s12890-026-05126-w",
+    pubtype:["Journal Article"], errata:[],
+    title:"Luftschadstoffe und Wetter verschärfen COPD-Exazerbationen",
+    sum:"Untersuchung von Assoziationen zwischen kurzfristiger Luftschadstoffexposition und stationären COPD-Exazerbationen sowie deren Modifikation durch Windgeschwindigkeit und Niederschlag in China.",
+    result:"NO₂ zeigte sofortige Assoziation (RR 1,020; 95%-KI 1,001–1,038); PM₂,₅ verzögerte Spitze bei Lag 7 (RR 1,010; 95%-KI 1,002–1,018). Kumulative Effekte: PM₂,₅ RR 1,028 (95%-KI 1,008–1,049), SO₂ RR 1,044 (95%-KI 1,015–1,075). Hohe Windgeschwindigkeit verstärkte PM-Effekte; Regen schwächte NO₂-Assoziation ab.",
+    transfer:"Methodik übertragbar; höhere Temperaturen und andere Schwellen als in Deutschland"
+  },
+  {
+    journal:"Influenza Other Respir Viruses", year:"2026", pmid:"43226583",
+    author:"Plano J et al.", pubdate:"Dez. 2026",
+    added:"22.12.2026", doi:"10.1111/irv.70383",
+    pubtype:["Journal Article"], errata:[],
+    title:"Feinstaub erhöht ICU-Aufnahmen bei respiratorischen Virusinfektionen moderat",
+    sum:"Retrospektive Kohortenstudie zu Assoziationen zwischen kurzfristiger PM₂,₅-Exposition und schweren Outcomes (Tod, ICU-Aufnahme) bei hospitalisierten Patienten mit Influenza, RSV und COVID-19.",
+    result:"PM₂,₅ war nicht signifikant mit Mortalität oder ICU-Aufnahme bei RSV oder Influenza assoziiert. Bei COVID-19 zeigte sich eine bescheidene Erhöhung der ICU-Aufnahme bei PM₂,₅ &gt;9 μg/m³; keine Assoziation mit Komorbiditäten.",
+    transfer:"USA, gemäßigte Zone; Methodik übertragbar, aber Schwellen und Population unterscheiden sich"
+  },
+  {
+    journal:"Pol Arch Intern Med", year:"2026", pmid:"43070622",
+    author:"Kuźma Ł et al.", pubdate:"22.12.2026",
+    added:"23.11.2026", doi:"10.20452/pamw.17454",
+    pubtype:["Journal Article"], errata:[],
+    title:"Ozon und Hitze erhöhen kardiovaskuläre Notfälle in Polen",
+    sum:"Die Studie untersuchte die Assoziationen zwischen Sommerozoneexposition und kardiovaskulären Todesfällen, Herzinfarkten und deren Verstärkung durch Hitzewellen in einer ostpolnischen Population.",
+    result:"Ozonexposition war mit erhöhter Sterblichkeit (RR 1,036; 95%-KI 1,026–1,046) und STEMI-Fällen (RR 1,035; 95%-KI 1,011–1,060) assoziiert. Während Hitzewellen war die Assoziation mit Sterblichkeit stärker (Ratio der RR 1,035; 95%-KI 1,009–1,063).",
+    transfer:"Mitteleuropa, gemäßigte Klimazone, Daten von 8 Mio. Erwachsenen"
+  },
+  {
+    journal:"BMC Public Health", year:"2026", pmid:"43224294",
+    author:"Zhao X et al.", pubdate:"02.10.2026",
+    added:"21.12.2026", doi:"10.1186/s12889-026-29227-7",
+    pubtype:["Journal Article"], errata:[],
+    title:"Nähe zu Chemiefabriken erhöht diabetische Komplikationen unabhängig von Luft",
+    sum:"Prospektive Kohortenstudie zu Assoziationen zwischen Wohnortnähe zu Chemiefabriken und Risiko für diabetische mikrovaskuläre Komplikationen, bereinigt um konventionelle Luftschadstoffe.",
+    result:"Personen &lt;10 km entfernt vs. ≥20 km zeigten erhöhtes Risiko für diabetische Retinopathie (HR 1,27; 95%-KI 1,10–1,46), Nephropathie (HR 1,23; 95%-KI 1,06–1,42) und Neuropathie (HR 1,33; 95%-KI 1,03–1,72). Pro 1-SD Distanzabnahme: HR 1,07 (95%-KI 1,01–1,13).",
+    transfer:"UK Biobank; gemäßigte Klimazone; Belastung durch Punktquellen auch in Europa relevant"
+  },
+  {
+    journal:"BMC Public Health", year:"2026", pmid:"43218440",
+    author:"Renard M et al.", pubdate:"30.09.2026",
+    added:"20.12.2026", doi:"10.1186/s12889-026-29597-y",
+    pubtype:["Journal Article"], errata:[],
+    title:"Hitze im Schlafzimmer: Monitoring von Temperatur und Schlafqualität",
+    sum:"Studienprotokoll für longitudinale Feldüberwachung von Wohnzimmertemperatur, Luftqualität, Schlaf und körperlicher Aktivität bei erwachsenen Bewohnern Singapurs mithilfe tragbarer Sensoren und Smartwatches.",
+    result:"Geplante Studie mit bis zu 150 Erwachsenen, Erfassung von Schlaflatenz (TST), Wachphasen nach Schlafbeginn (WASO), kardiovaskulären Parametern und Verhalten bei Hitzesetting (tropisch, persistent erhöhte Nacht- und Tagtemperaturen).",
+    transfer:"Tropische Hitze und Methodik; Temperatur-Schwellen nicht auf Deutschland übertragbar"
+  },
+  {
+    journal:"Environ Health Prev Med", year:"2026", pmid:"43218106",
+    author:"Kim M et al.", pubdate:"2026",
+    added:"20.12.2026", doi:"10.1265/ehpm.26-00216",
+    pubtype:["Journal Article"], errata:[],
+    title:"Luftverschmutzung führt weltweit Demenzlast an",
+    sum:"Globale Analyse der Krankheitslast durch verschiedene Risikofaktoren für Demenz, darunter Luftverschmutzung, Bluthochdruck und hohe Blutzucker in 204 Ländern 1990–2023.",
+    result:"Luftverschmutzung war in 165 von 204 Ländern (89,4% der Weltbevölkerung ≥40 Jahre) der führende Risikofaktor; ihr Anteil an der Demenz-DALYs sank von 34,4% (1990) auf 29,2% (2023), während der Anteil der Außenluftverschmutzung von 20,7% auf 23,8% stieg.",
+    transfer:"Globale Daten, aber Trends zeigen Verschiebung von Haushalts- zu Außenluftverschmutzung"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "21.12.2026";
+const RADAR_STAND = "22.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#klima-gesundheit";
 const RADAR_EIGENES = 1;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-03-05", "2027-02-10", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "21.12.2026";
+const ZUL_STAND = "22.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
@@ -2529,7 +2539,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "22.12.2026";
+const NEWS_STAND = "23.12.2026";
 const NEWS = [
   {titel:"Klimawandel verändert Hautkrankheiten: Studie aus 136 Ländern", datum:"2026-09-30", url:"https://www.monitor-versorgungsforschung.de/news/klimawandel-veraendert-hautkrankheiten-studie-aus-136-laendern/"},
   {titel:"Hitzeschutz-Erklärung für Europa: IKK classic unterzeichnet", datum:"2026-08-31", url:"https://www.monitor-versorgungsforschung.de/news/hitzeschutz-erklaerung-fuer-europa-ikk-classic-unterzeichnet/"},
