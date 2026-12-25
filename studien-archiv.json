@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43239427",
+  "journal": "Toxins (Basel)",
+  "year": "2026",
+  "author": "Abia WA et al.",
+  "pubdate": "28.11.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/toxins18120515",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Globales Gesundheitsproblem, Mechanismen klimaunabhängig; Klimawandel relevant für Prävalenz",
+  "title": "Mykotoxine in kritischen Phasen der Gehirnentwicklung gefährlich",
+  "sum": "Systematische Evidenzmapping zu Mykotoxin-Exposition (Aflatoxine, Fumonisin, Ochratoxin A, DON, Zearalenon, T-2) in Schwangerschaft und Früh-Kindheit mit Neurentwicklungs-Folgen.",
+  "result": "Aflatoxine zeigen stärkste Humanevidenz: beeinträchtigte Wachstum und in begrenzten Studien schlechtere kognitive/Sprachentwicklung. Fumonisin: kohärente mechanistische Verbindung (Sphingolipid-Störung, Folat-Nutzung, Neuralrohrdefekte). Tiermodelle implizieren oxidativen Stress, Mitochondrien-Dysfunktion, Neuroinflammation, Blut-Hirn-Schranken-Störung. Humanevidenz unzureichend für sichere Kausalschlüsse; Mykotoxin-Exposition wird mit Klimawandel steigen, besonders Afrika.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43224578",
+  "journal": "BMC Psychol",
+  "year": "2026",
+  "author": "Smrke U et al.",
+  "pubdate": "01.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s40359-026-05700-1",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Mitteleuropa (Slowenien), gemäßigte Klimazone, Risikogruppe junger Menschen",
+  "title": "Rumination verstärkt Klimaangst bei jungen Erwachsenen",
+  "sum": "Zwei Studien unter slowenischen jungen Erwachsenen (18–24 J.) zu Emotions-Regulationsstrategien, Klimaangst und klimafreundlichem Verhalten.",
+  "result": "Studie 1 (n=442): Rumination stärkste Korrelat von Klimaangst; refocus on planning stärkste Korrelat von klimafreundlichem Verhalten. Studie 2 (RCT, n=89): Weder expressive writing noch expressive writing plus planning reduzierten Rumination, Klimaangst/Sorge oder erhöhten klimafreundliches Verhalten; beide Interventionen führten kurzfristig zu erhöhter Klimasorge.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43222729",
+  "journal": "Bol Med Hosp Infant Mex",
+  "year": "2026",
+  "author": "Avilés-Martínez KI et al.",
+  "pubdate": "2026",
+  "added": "21.12.2026",
+  "doi": "10.24875/BMHIM.25000149",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Lateinamerika, tropische Zone; Methodik und Konvergenz-Analyse klimarelevant",
+  "title": "Dengue-Epidemien in Mexiko verschärft sich mit Klima und Urbanisierung",
+  "sum": "Deskriptive Querschnittsstudie zum Vergleich von Dengue-Epidemien 2009, 2019, 2024 in pädiatrischer Notaufnahme eines öffentlichen Tertiärkrankenhauses in Jalisco, Mexiko.",
+  "result": "Zeitliche Ausweitung von 19 auf 50 Wochen. Dengue: 4,5–6,3% aller Besuche. Hospitalisierung stieg von 3,1% (2009) auf 11,1% (2024); ICU-Aufnahme von 0,05% (n=1) auf 0,42% (n=5), +740% relativ. Notaufnahme-Bettenbelegung +166% (5,6% auf 14,9%), Rehydrationstherapie +61,2%. Jede Epidemie koinkidierte mit El Niño/La Niña, H1N1/COVID-19 und Migrationskrisen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43132376",
+  "journal": "Environ Res",
+  "year": "2027",
+  "author": "Hendrickx DM et al.",
+  "pubdate": "01.02.2027",
+  "added": "03.12.2026",
+  "doi": "10.1016/j.envres.2026.126321",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbares Klima und Gesundheitssystem wie Deutschland",
+  "title": "Langzeit-Luftverschmutzung mindert Lungenfunktion im jungen Erwachsenenalter",
+  "sum": "Niederländische Geburtskohortenstudie zu Lebens-Exposition gegenüber NO₂, PM₂.₅ und Ultrafeinpartikeln und Lungenfunktion mit 25,7 Jahren.",
+  "result": "Höchste vs. niedrigste NO₂-Expositionstrajektorie: FVC prä-BD β = -0,203, FEV₁ -0,102; PM₂.₅: FVC -0,335, FEV₁ -0,260. Aktuelle UFP-Exposition negativ mit FEV₁ assoziiert (β = -0,078). Effekte in Zwei-Schadstoff-Modellen mit UFP attenuiert.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43126301",
+  "journal": "Environ Res",
+  "year": "2027",
+  "author": "Telkmann K et al.",
+  "pubdate": "01.02.2027",
+  "added": "02.12.2026",
+  "doi": "10.1016/j.envres.2026.126320",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Deutsche National-Kohorte, 203.124 Teilnehmer, direkt auf Bundes- und Landesebene anwendbar",
+  "title": "Soziale Ungleichheit bei Umweltexposition in Deutschland regional verankert",
+  "sum": "Multizentrische Querschnittsstudie der German National Cohort zu sozialen Unterschieden in Luft-, Lärm- und Grünflächenexposition in 16 Regionen.",
+  "result": "Komplexe Muster sozialer Ungleichheit nach Bildung, Einkommen, Migration. Junge, niedrigeinkommen, Alleinstehende und Migranten: höhere Luft- und Lärmexposition, weniger Grünflächen. Höchstes Einkommen, Homeowner, multi-person Haushalte ohne Migrationsgeschichte: niedrigste Exposition.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43119197",
+  "journal": "Environ Res",
+  "year": "2027",
+  "author": "Rackow B et al.",
+  "pubdate": "01.02.2027",
+  "added": "01.12.2026",
+  "doi": "10.1016/j.envres.2026.126336",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Routinedaten, gemäßigte Klimazone, regionale Unterschiede direkt anwendbar",
+  "title": "Hitze und Kälte erhöhen Notaufnahmen in Deutschland unterschiedlich",
+  "sum": "Zeitreihenstudie zu extremen Temperaturen und Notaufnahmen in deutschen Landkreisen 2013-2022 mit regionalen Risikofaktoren.",
+  "result": "Kälte-Risiko höher als Hitze-Risiko (RR 1,08 vs. 1,06). Hitze verursachte höhere Risiken in wärmeren Landkreisen (1,09) und städtischen Gebieten, bei älteren Menschen. Kälte-Risiken höher in ländlichen Gebieten (1,10 vs. 1,05 urban). Bessere Ressourcen (Gesundheitswesen, Grünflächen) tendenziell protektiv bei Hitze.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43229209",
   "journal": "Environ Health",
   "year": "2026",
