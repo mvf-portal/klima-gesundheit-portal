@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43235331",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Bhatta BR et al.",
+  "pubdate": "17.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12889-026-30565-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Dezentralisierte Gesundheitssysteme; Governance-Lücke relevant auch für deutsche Föderalstruktur.",
+  "title": "Klimapolitik und Gesundheit: Umsetzungslücke zwischen National und Kommune",
+  "sum": "Qualitative Politikanalyse und 35 Leitfadeninterviews mit Stakeholdern (Gesundheit, Umwelt, Disaster) auf föderaler, Provinz- und Lokalebene in Nepal zur Umsetzung nationaler Klima-Gesundheits-Verpflichtungen.",
+  "result": "Nationale Klimapolitik ist entwickelt; auf lokaler Ebene zeigte sich jedoch begrenzte Umsetzung: Gesundheitssysteme hatten Schwierigkeiten, klimabezogene Gesundheitsrisiken zu identifizieren. Mittlere urbane Gemeinde zeigte stärkere Instrumente als semi-urbane und ländliche. Klimaspezifisches Training und dedicated Finanzierung waren minimal; reaktive statt proaktive Anpassung dominierte.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235319",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Kalyanasundaram M et al.",
+  "pubdate": "21.09.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12889-026-29514-3",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Erste systematische Übersicht; Validierungslücke auch für LMIC-Einrichtungen evident.",
+  "title": "Instrumente zur Klimaresilienz von Gesundheitssystemen: Systematische Übersicht",
+  "sum": "Scoping Review von 41 Artikeln zur Verfügbarkeit und Charakteristika von Instrumenten, Rahmenwerken und Strategien zur Bewertung der Vorbereitetheit von Gesundheitssystemen auf Klimafolgen und Extremwetterereignisse.",
+  "result": "Nur 7 validierte Instrumente identifiziert, alle als Checklisten, 2 mit mehrsprachiger Unterstützung. 46 % der Artikel aus Ländern mit hohem Einkommen. 56 % adressierten multiple klimasensible Erkrankungen. Risikobewertung und -management in 44 % der Artikel als häufigste adressierte Domäne. Kein Instrument war validiert; 3 waren länder­spezifisch.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235317",
+  "journal": "BMC Pulm Med",
+  "year": "2026",
+  "author": "Gökçe EÜ et al.",
+  "pubdate": "19.11.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12890-026-04938-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkei - klinisches Konzept übertragbar; Klimawandel-Angst als eigenständiger Faktor bei chronischen Erkrankungen.",
+  "title": "Eco-Angst und Atemwegserkrankung: Psychische Belastung verschärft COPD-Symptome",
+  "sum": "Querschnittsstudie an 230 COPD-Patienten zur Assoziation zwischen Dyspnoe, Eco-Angst und COPD-spezifischer Lebensqualität.",
+  "result": "Dyspnoe und Eco-Angst waren unabhängig voneinander mit schlechterer Lebensqualität assoziiert (VQ11-Scores). Das finale Regressionsmodell erklärte 72,3 % der Varianz. Dyspnoe zeigte die stärkste Assoziation (β = 0,770, p < 0,001), Eco-Angst trug zusätzlich 2,1 % erklärte Varianz bei (β = 0,181, p < 0,001).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43227969",
+  "journal": "J Korean Med Sci",
+  "year": "2026",
+  "author": "Shin S et al.",
+  "pubdate": "21.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.3346/jkms.2026.41.e319",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Gemäßigte Klimazone Ostasien - biologisches Konzept des Temperatur-Expositions-Outcomes übertragbar.",
+  "title": "Globale Erwärmung und Schwermetallkonzentrationen im Blut",
+  "sum": "Querschnittsstudie an 13.768 koreanischen Teilnehmern zur Assoziation zwischen Umgebungstemperatur und Blutkonzentrationen von Cadmium, Quecksilber und Blei.",
+  "result": "Kurzfristig (0–14 Tage) war eine 1°C-Temperaturzunahme mit Rückgang der Cd-Konzentration um -0,39 % (95%-KI -0,51 bis -0,26), Hg um -0,27 % und Pb um -0,18 % assoziiert. Langfristig (1-Jahres-Mittel) war Temperatur positiv assoziiert mit Cd (+3,04 %, 95%-KI 1,35–4,76) und Hg (+5,50 %, 95%-KI 3,61–7,42).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43225945",
+  "journal": "Disaster Med Public Health Prep",
+  "year": "2026",
+  "author": "Abdulsalam AJ et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1017/dmp.2026.10526",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Militär- und Katastrophenmedizin relevant; Framework für Deutschland in Hitzeaktionspläne integrierbar.",
+  "title": "Wasser als Medikament: Notfall-Vorbereitung für Rehabilitationspatienten bei Hitze und Konflikt",
+  "sum": "Qualitative Literaturanalyse und Humanitarian Reports zur Abhängigkeit von Rehabilitationspatienten von kontinuierlichem Zugang zu sauberem Wasser und Konsequenzen von Unterbrechungen bei Konflikten und Extremhitze.",
+  "result": "Patienten mit Querschnittslähmung, traumatischen Hirnverletzungen und Schlaganfall benötigen Wasser für Blasen-/Darmmanagement, Wundbehandlung und Hämodialyse; bei Extremhitze ist Wasser Hauptmaßnahme bei Thermoregelationsstörung. Rahmenwerk mit 4 Tiers geschätzter Zeitfenster bis zu Schaden (Stunden bis Wochen); Wiederherstellung in dokumentierten Fällen erforderte Monate. Dialyse-Patientenregister und Kühlprotokolle vorgeschlagen.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43206554",
+  "journal": "Nat Food",
+  "year": "2026",
+  "author": "Lord S et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1038/s43016-026-01466-2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK/USA-Lebensmittelsystem; Prinzip der Rebound-Effekte in Public Health relevant.",
+  "title": "GLP-1-Rezeptoragonisten: Klimafußabdruck hängt von Ernährungsumstellung ab",
+  "sum": "Modellierungsstudie der Universität Oxford zu den Treibhausgasemissionen von GLP-1-Rezeptoragonisten im UK und USA je nach Ernährungsmuster und Lebensmittelverschwendung.",
+  "result": "Treibhausgasfußabdruck könnte bei GLP-1-Nutzung um bis zu 2 % steigen (wenn Kalorienreduktion auf fett-, salz- und zuckerhaltige Snacks konzentriert) oder um bis zu 17 % sinken (bei Umstieg aller Nutzer auf empfohlene gesunde Ernährung). Outcome hängig von Interaktion Medikation × Ernährungsmuster × Lebensmittelabfallverhalten.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43239427",
   "journal": "Toxins (Basel)",
   "year": "2026",
