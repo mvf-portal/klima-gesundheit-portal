@@ -1,5 +1,118 @@
 [
  {
+  "pmid": "43242424",
+  "journal": "Eur J Pain",
+  "year": "2027",
+  "author": "Roman-Juan J et al.",
+  "pubdate": "Jan. 2027",
+  "added": "26.12.2026",
+  "doi": "10.1002/ejp.70482",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Daten, 30 Länder, ökologische Expositionsindikatoren; Kausalität unklar.",
+  "title": "Luftverschmutzung in der Kindheit und chronische Schmerzen im Jugendalter in Europa",
+  "sum": "30-Länder-Querschnittstudie untersuchte, ob nationale Luftschadstoff-Emissionen in bestimmten Kindheitsfenstern mit chronischen Schmerzen bei 11–15-Jährigen assoziiert sind.",
+  "result": "Bei konstanter Lebenszeitexposition waren höhere PM10-Emissionen in den Altersfenstern 2–4 und 5–7 Jahren sowie höhere SO2-Emissionen in den Altersfenstern 5–7 und 8–10 Jahren mit erhöhten Odds Ratios für chronische Schmerzen assoziiert (OR 1,02–1,06 pro SD; p ≤ 0,022). Die stärksten Effekte zeigten sich im Alter von 5–7 Jahren.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43241004",
+  "journal": "J Environ Sci (China)",
+  "year": "2027",
+  "author": "Vivanco MG et al.",
+  "pubdate": "25.01.2027",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.jes.2026.04.005",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Europäische Modelle, Mitteleuropa eingeschlossen; hohe Modellunterschiede begrenzen Aussagekraft.",
+  "title": "Modellvergleich von Benzo(a)pyren-Belastung in Europa und zurechenbare Lungenkrebsfälle",
+  "sum": "Vier chemische Transportmodelle schätzten Benzo(a)pyren-Konzentrationen in Europa für 2018 und berechneten assoziierte Gesundheitsfolgen.",
+  "result": "Höchste Konzentrationen in Mitteleuropa, Norditalien und Teilen Osteuropas. Je nach Modell und Unsicherheitsparameter wurden 152–825 zurechenbare Lungenkrebsfälle geschätzt mit assoziierten Kosten zwischen 320 Mio. und 1,7 Mrd. Euro. Polen zeigte die höchste gesundheitliche und wirtschaftliche Belastung.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43235298",
+  "journal": "BMC Geriatr",
+  "year": "2026",
+  "author": "Guo Y et al.",
+  "pubdate": "01.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12877-026-08329-2",
+  "pubtype": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Studien, überwiegend Brennstoffnutzung als Proxy; Kausalität nicht demonstriert.",
+  "title": "Innenraumluftqualität und Kognition bei älteren Erwachsenen: Metaanalyse",
+  "sum": "Metaanalyse von 21 Studien mit 249.982 älteren Teilnehmern untersuchte Assoziationen zwischen Innenraumluftverunreinigung und kognitiven Outcomes.",
+  "result": "Brennstoffnutzung als Expositionsproxy war mit schlechterer globaler kognitiver Funktion assoziiert (β = −0,13, 95%-KI −0,16 bis −0,09). Erhöhte Hazard Ratios für kognitiven Rückgang (HR 1,22, 95%-KI 1,14–1,31) und kognitive Beeinträchtigung/leichte kognitive Störung (HR 1,24, 95%-KI 1,11–1,37) wurden beobachtet. Subdomänen-Analysen zeigten Beeinträchtigungen in Gedächtnis, exekutiver Funktion und mentalem Status.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43194805",
+  "journal": "Health Promot J Austr",
+  "year": "2027",
+  "author": "Chisholm E et al.",
+  "pubdate": "Jan. 2027",
+  "added": "16.12.2026",
+  "doi": "10.1002/hpja.70298",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Neuseeland, gemäßigte Klimazone, qualitative Erkenntnisse; Barrieren durch Energiearmut und Wohnqualität.",
+  "title": "Innenraumluft-Monitore und Verhaltensänderung in feuchten Wohnungen: Pilotstudie",
+  "sum": "Pilotstudie (n=20) testete, ob Raumluftqualitäts-Monitore (Temperatur, Feuchte, CO2) mit Live-Feedback Verhaltensänderungen in feuchten Wohnungen in Neuseeland auslösen können.",
+  "result": "17 Nachfolge-Interviews zeigten, dass Teilnehmer auf Warnungen zum Lüften reagierten, Heizwarnungen aber ignorierten. Die Monitordaten deuteten darauf hin, dass während der Feedback-Phase die Zeit in Richtlinien-Zonen für die meisten Haushalte zunahm, aber die Studie war nicht ausreichend gepowert für statistische Signifikanz. Erkenntnisse waren qualitativ: Monitor validierte bekannte Probleme oder beruhigte bezüglich besserer Bedingungen als gefürchtet.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43033955",
+  "journal": "Environ Toxicol Pharmacol",
+  "year": "2026",
+  "author": "Jagić Nemčić K et al.",
+  "pubdate": "14.11.2026",
+  "added": "14.11.2026",
+  "doi": "10.1016/j.etap.2026.105231",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Mitteleuropa, Nachbarländer vergleichbar; Expositionsmessungen direkt, aber Risikobeurteilung basiert auf Schwellwerten.",
+  "title": "Bromierte Flammschutzmittel in Hausstaub: Risikobewertung für Kleinkinder und Erwachsene",
+  "sum": "Studie untersuchte Konzentrationen von sieben polybromierte Diphenylether (PBDEs) in Hausstaub aus Bosnien-Herzegowina und bewertete Gesundheitsrisiken für verschiedene Altersgruppen.",
+  "result": "PBDE-Gesamtkonzentrationen (Σ7PBDE) rangierten von 2,10–490,5 ng/g (Median 5,89 ng/g). Bosnien-Herzegowina zeigte signifikant höhere Konzentrationen als Kroatien und Serbien. Die Risikobewertung ergab keine Bedenken für nachteilige Gesundheitseffekte (Hazard-Index unterhalb der Schwellwerte für Kleinkinder und Erwachsene).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "42992606",
+  "journal": "Med Pr",
+  "year": "2026",
+  "author": "Bulewicz K et al.",
+  "pubdate": "17.12.2026",
+  "added": "06.11.2026",
+  "doi": "10.13075/mp.5893.01722",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polen, gemäßigte Klimazone, vergleichbare europäische Situation; Radon ist klimazonenunabhängiges Problem.",
+  "title": "Radon in Schulen und Kinderbetreuungseinrichtungen in Polen: Überschreitungen des Referenzlevels",
+  "sum": "Studie analysierte Radonkonzentrationen in 9 Woiwodschaften Polens in Schulen und Kinderbetreuungseinrichtungen (2022–2025) in Regionen mit obligatorischem Radon-Monitoring.",
+  "result": "In über 20 % der untersuchten Räume wurde der Referenzlevel von 300 Bq/m³ überschritten; in einigen Räumen lagen Konzentrationen über 1000 Bq/m³ (Interventionslevel). Überschreitungen waren am häufigsten in Kindergärten und Grundschulen, mit regionaler Variabilität.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43235331",
   "journal": "BMC Public Health",
   "year": "2026",
