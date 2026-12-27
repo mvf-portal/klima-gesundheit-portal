@@ -2225,9 +2225,9 @@
            Wortlaut vom Herausgeber festgelegt (24.10.2026); er muss gleich
            lauten wie auf „Über die Knowledge-Hubs" und „Themen & Quellen". -->
       <div class="studies-ki"><span class="ki-pille">Von KI ausgewählt und zusammengefasst</span></div>
-      <div class="studies-claim">Hitze, Klima &amp; Gesundheit — mit Bezug zu Deutschland ausgewählt</div>
+      <div class="studies-claim">Hitze, Klima &amp; Gesundheit, mit Bezug zu Deutschland ausgewählt</div>
       <div class="studies-status" id="studiesStatus" hidden></div>
-      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues — an Wochenenden häufig —, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Gesucht wird nach Hitze, Extremwetter und Klimawandel in Verbindung mit gesundheitlichen Folgen. Ausgewählt wird nach Übertragbarkeit auf Deutschland: Vorrang haben Arbeiten aus vergleichbaren Klimazonen und Gesundheitssystemen — Mitteleuropa und gemäßigte Breiten vor tropischen und ariden Regionen, deren Befunde sich selten übertragen lassen.</div>
+      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues, an Wochenenden häufig, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Gesucht wird nach Hitze, Extremwetter und Klimawandel in Verbindung mit gesundheitlichen Folgen. Ausgewählt wird nach Übertragbarkeit auf Deutschland: Vorrang haben Arbeiten aus vergleichbaren Klimazonen und Gesundheitssystemen, Mitteleuropa und gemäßigte Breiten vor tropischen und ariden Regionen, deren Befunde sich selten übertragen lassen.</div>
       <div class="studies-sub">Datenbank: <b>PubMed</b>, nach Datum sortiert · jede Studie mit deutscher Zusammenfassung · Zuletzt aktualisiert: <b id="snapDate">Momentaufnahme</b></div>
       <div class="dl-row">
         <span class="dl-label">Download:</span>
@@ -2286,7 +2286,7 @@
          Double-Opt-in und Einwilligung verwaltet werden. -->
     <div class="nl">
       <div class="nl-title">Studien-Newsletter</div>
-      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail — mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
+      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail, mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
       <a class="nl-btn" id="nlLink" href="newsletter.html">Newsletter abonnieren</a>
       <span class="nl-host">Kostenfrei, mit Bestätigung per E-Mail, jederzeit kündbar.</span>
     </div>
@@ -2326,7 +2326,7 @@ const CATS = [
   {id:"biblio", h:190, num:"02", name:"Bibliografische Datenbanken (international)"},
   {id:"evidenz", h:262, num:"03", name:"Systematische Reviews & Evidenzsynthesen"},
   {id:"klimadaten", h:196, num:"04", name:"Klima- & Umweltdaten",
-   hinweis:"Diese Quellen liefern Messreihen, Modelle und Indikatoren — keine Publikationen. Sie beantworten das „Wie viel“, nicht das „Warum“. Ein Suchbegriff führt hier oft zu Datensätzen statt zu Studien."},
+   hinweis:"Diese Quellen liefern Messreihen, Modelle und Indikatoren, keine Publikationen. Sie beantworten das „Wie viel“, nicht das „Warum“. Ein Suchbegriff führt hier oft zu Datensätzen statt zu Studien."},
   {id:"policy", h:338, num:"05", name:"Public Health & Umweltinstitutionen (international)"},
   {id:"praxis", h:38, num:"06", name:"Hitzeschutz & Praxis"},
   {id:"openaccess", h:150, num:"07", name:"Open Access & Discovery"},
@@ -2339,113 +2339,113 @@ const CATS = [
 // === DB-BLOCK-START (themenspezifisch) ===
 const DB = [
   // 1 — Deutschsprachig: Klima, Hitze & Gesundheit
-  {c:"deutsch", n:"KLUG – Klimawandel & Gesundheit", de:1, d:"Deutsche Allianz Klimawandel und Gesundheit — Fachnetzwerk, Positionen, Fortbildung, Hitzeschutz.", t:"live", u:"https://www.klimawandel-gesundheit.de/?s=%s", b:0},
+  {c:"deutsch", n:"KLUG, Klimawandel & Gesundheit", de:1, d:"Deutsche Allianz Klimawandel und Gesundheit, Fachnetzwerk, Positionen, Fortbildung, Hitzeschutz.", t:"live", u:"https://www.klimawandel-gesundheit.de/?s=%s", b:0},
   {c:"deutsch", n:"Robert Koch-Institut (RKI)", de:1, d:"Sachstandsberichte Klimawandel und Gesundheit, wöchentliches Hitzemortalitäts-Monitoring, Surveillance.", t:"portal", u:"https://www.rki.de/DE/Themen/Umwelt-und-Gesundheit/Klima-und-Gesundheit/klima-und-gesundheit-node.html"},
-  {c:"deutsch", n:"Umweltbundesamt (UBA)", de:1, d:"Klimafolgen, Vulnerabilitätsanalysen, Hitze in Städten, Kompetenzzentrum KomPass — Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.umweltbundesamt.de/themen/klima-energie/klimafolgen-anpassung"},
-  {c:"deutsch", n:"Deutscher Wetterdienst (DWD)", de:1, d:"Wetter- und Klimadienst des Bundes — Suche über Berichte, Klimadaten und den Bereich Medizin-Meteorologie.", t:"live", u:"https://www.dwd.de/DE/service/suche/suche_node.html?queryResultId=null&nn=16102&templateQueryString=%s"},
+  {c:"deutsch", n:"Umweltbundesamt (UBA)", de:1, d:"Klimafolgen, Vulnerabilitätsanalysen, Hitze in Städten, Kompetenzzentrum KomPass, Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.umweltbundesamt.de/themen/klima-energie/klimafolgen-anpassung"},
+  {c:"deutsch", n:"Deutscher Wetterdienst (DWD)", de:1, d:"Wetter- und Klimadienst des Bundes, Suche über Berichte, Klimadaten und den Bereich Medizin-Meteorologie.", t:"live", u:"https://www.dwd.de/DE/service/suche/suche_node.html?queryResultId=null&nn=16102&templateQueryString=%s"},
   {c:"deutsch", n:"DWD Hitzewarnsystem", de:1, d:"Amtliche Hitzewarnungen für Deutschland, Warnkriterien und das Klima-Michel-Modell der gefühlten Temperatur.", t:"portal", u:"https://www.dwd.de/DE/leistungen/hitzewarnung/hitzewarnung.html"},
   {c:"deutsch", n:"Bundesärztekammer", de:1, d:"Beschlüsse der Ärztetage zu Klimaschutz und Hitzeschutz, Musterpläne und Fortbildungsangebote für Praxen.", t:"live", u:"https://www.bundesaerztekammer.de/suche?tx_solr%5Bq%5D=%s"},
-  {c:"deutsch", n:"Zentrum KlimaAnpassung (ZKA)", de:1, d:"Beratungsstelle für Kommunen und soziale Einrichtungen — Hitzeaktionspläne, Förderung, Praxisbeispiele.", t:"portal", u:"https://zentrum-klimaanpassung.de/"},
-  {c:"deutsch", n:"GBE-Bund", de:1, d:"Gesundheitsberichterstattung des Bundes — Indikatoren zu Umwelt, Sterblichkeit und Krankheitslast (RKI/Destatis).", t:"portal", u:"https://www.gbe-bund.de/"},
-  {c:"deutsch", n:"Destatis — Sterbefallzahlen", de:1, d:"Wöchentliche Sterbefallzahlen und Übersterblichkeit — die Datengrundlage jeder deutschen Hitzemortalitätsanalyse.", t:"portal", u:"https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Sterbefaelle-Lebenserwartung/_inhalt.html"},
+  {c:"deutsch", n:"Zentrum KlimaAnpassung (ZKA)", de:1, d:"Beratungsstelle für Kommunen und soziale Einrichtungen, Hitzeaktionspläne, Förderung, Praxisbeispiele.", t:"portal", u:"https://zentrum-klimaanpassung.de/"},
+  {c:"deutsch", n:"GBE-Bund", de:1, d:"Gesundheitsberichterstattung des Bundes, Indikatoren zu Umwelt, Sterblichkeit und Krankheitslast (RKI/Destatis).", t:"portal", u:"https://www.gbe-bund.de/"},
+  {c:"deutsch", n:"Destatis, Sterbefallzahlen", de:1, d:"Wöchentliche Sterbefallzahlen und Übersterblichkeit, die Datengrundlage jeder deutschen Hitzemortalitätsanalyse.", t:"portal", u:"https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Sterbefaelle-Lebenserwartung/_inhalt.html"},
   {c:"deutsch", n:"Helmholtz Klima-Initiative", de:1, d:"Forschungsergebnisse und Einordnungen der Helmholtz-Zentren zu Klimawandel und Klimafolgen.", t:"portal", u:"https://www.helmholtz-klima.de/"},
-  {c:"deutsch", n:"Deutsches Klimarechenzentrum (DKRZ)", de:1, d:"Rechenzentrum der deutschen Klimaforschung — Modelldaten, Szenarien, das Langzeitarchiv CERA.", t:"portal", u:"https://www.dkrz.de/"},
-  {c:"deutsch", n:"LIVIVO (ZB MED)", de:1, d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften — Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
+  {c:"deutsch", n:"Deutsches Klimarechenzentrum (DKRZ)", de:1, d:"Rechenzentrum der deutschen Klimaforschung, Modelldaten, Szenarien, das Langzeitarchiv CERA.", t:"portal", u:"https://www.dkrz.de/"},
+  {c:"deutsch", n:"LIVIVO (ZB MED)", de:1, d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
   {c:"deutsch", n:"German Medical Science (GMS)", de:1, d:"Open-Access-Portal deutscher medizinischer Fachgesellschaften (AWMF/ZB MED).", t:"portal", u:"https://www.egms.de/"},
-  {c:"deutsch", n:"Monitor Versorgungsforschung", de:1, d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung — durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=klima-hub&utm_medium=referral&utm_campaign=klima-portal", b:0},
-  {c:"deutsch", n:"Knowledge-Hub Versorgungsforschung", de:1, d:"Das Schwesterportal von Monitor Versorgungsforschung — dieselbe Suche über alle Datenbanken der Versorgungsforschung.", t:"portal", u:"https://wissen.m-vf.de/"},
-  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland – Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
+  {c:"deutsch", n:"Monitor Versorgungsforschung", de:1, d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung, durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=klima-hub&utm_medium=referral&utm_campaign=klima-portal", b:0},
+  {c:"deutsch", n:"Knowledge-Hub Versorgungsforschung", de:1, d:"Das Schwesterportal von Monitor Versorgungsforschung, dieselbe Suche über alle Datenbanken der Versorgungsforschung.", t:"portal", u:"https://wissen.m-vf.de/"},
+  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland. Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
 
   // 2 — Bibliografisch international
   {c:"biblio", n:"PubMed / MEDLINE", d:"Die zentrale biomedizinische Datenbank der US-Nationalbibliothek (NLM). >37 Mio. Nachweise.", t:"live", u:"https://pubmed.ncbi.nlm.nih.gov/?term=%s", b:1},
   {c:"biblio", n:"PubMed Central (PMC)", d:"Volltext-Archiv frei zugänglicher biomedizinischer Artikel.", t:"live", u:"https://www.ncbi.nlm.nih.gov/pmc/?term=%s", b:1},
   {c:"biblio", n:"Europe PMC", d:"Europäisches Pendant zu PMC mit Volltexten, Preprints und Fördermittel-Nachweisen.", t:"live", u:"https://europepmc.org/search?query=%s", b:1},
-  {c:"biblio", n:"Environmental Evidence Journal", d:"Zeitschrift der Collaboration for Environmental Evidence — systematische Reviews zu Umwelt und Gesundheit.", t:"live", u:"https://environmentalevidencejournal.biomedcentral.com/search?query=%s"},
+  {c:"biblio", n:"Environmental Evidence Journal", d:"Zeitschrift der Collaboration for Environmental Evidence, systematische Reviews zu Umwelt und Gesundheit.", t:"live", u:"https://environmentalevidencejournal.biomedcentral.com/search?query=%s"},
   {c:"biblio", n:"Embase", d:"Biomedizin & Pharmakologie mit starkem Europa-Fokus (Elsevier).", t:"lic", u:"https://www.embase.com/"},
-  {c:"biblio", n:"Web of Science", d:"Interdisziplinäre Zitationsdatenbank (Clarivate) — deckt auch Geo- und Umweltwissenschaften ab.", t:"lic", u:"https://www.webofscience.com/"},
+  {c:"biblio", n:"Web of Science", d:"Interdisziplinäre Zitationsdatenbank (Clarivate): deckt auch Geo- und Umweltwissenschaften ab.", t:"lic", u:"https://www.webofscience.com/"},
   {c:"biblio", n:"Scopus", d:"Große Abstract- & Zitationsdatenbank (Elsevier).", t:"lic", u:"https://www.scopus.com/"},
   {c:"biblio", n:"GreenFILE (EBSCO)", d:"Speziell auf die Wechselwirkung von Umwelt und Mensch ausgerichtete Datenbank.", t:"lic", u:"https://www.ebsco.com/products/research-databases/greenfile"},
-  {c:"biblio", n:"CINAHL", d:"Pflege & Gesundheitsfachberufe (EBSCO) — relevant für Hitzeschutz in Pflege und Klinik.", t:"lic", u:"https://www.ebsco.com/products/research-databases/cinahl-database"},
-  {c:"biblio", n:"APA PsycInfo", d:"Psychologie & Verhaltenswissenschaften — Klimaangst, psychische Folgen von Extremwetter.", t:"lic", u:"https://www.apa.org/pubs/databases/psycinfo"},
+  {c:"biblio", n:"CINAHL", d:"Pflege & Gesundheitsfachberufe (EBSCO): relevant für Hitzeschutz in Pflege und Klinik.", t:"lic", u:"https://www.ebsco.com/products/research-databases/cinahl-database"},
+  {c:"biblio", n:"APA PsycInfo", d:"Psychologie & Verhaltenswissenschaften, Klimaangst, psychische Folgen von Extremwetter.", t:"lic", u:"https://www.apa.org/pubs/databases/psycinfo"},
   {c:"biblio", n:"CAB Abstracts", d:"Landwirtschaft, Ernährungssicherheit, Vektoren und Zoonosen (CABI).", t:"lic", u:"https://www.cabidigitallibrary.org/product/qc"},
-  {c:"biblio", n:"GEOBASE / GeoRef", d:"Geo-, Umwelt- und Erdwissenschaften — die physikalische Seite des Themas.", t:"lic", u:"https://www.elsevier.com/products/scopus/content"},
+  {c:"biblio", n:"GEOBASE / GeoRef", d:"Geo-, Umwelt- und Erdwissenschaften, die physikalische Seite des Themas.", t:"lic", u:"https://www.elsevier.com/products/scopus/content"},
 
   // 3 — Evidenzsynthesen
-  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien — Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
+  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien, Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
   {c:"evidenz", n:"Epistemonikos", d:"Datenbank systematischer Reviews und ihrer eingeschlossenen Studien.", t:"live", u:"https://www.epistemonikos.org/en/search?q=%s"},
   {c:"evidenz", n:"Trip Database", d:"Klinische Suchmaschine für evidenzbasierte Antworten & Leitlinien.", t:"live", u:"https://www.tripdatabase.com/search?criteria=%s"},
   {c:"evidenz", n:"Campbell Collaboration", d:"Systematische Reviews zu sozialen und umweltbezogenen Interventionen, Evidence & Gap Maps.", t:"live", u:"https://onlinelibrary.wiley.com/action/doSearch?SeriesKey=18911803&AllField=%s"},
-  {c:"evidenz", n:"3ie Development Evidence Portal", d:"Evidenz zu Klimaanpassung in Ländern niedrigen und mittleren Einkommens — Begriff nach Öffnen eingeben.", t:"portal", u:"https://developmentevidence.3ieimpact.org/"},
+  {c:"evidenz", n:"3ie Development Evidence Portal", d:"Evidenz zu Klimaanpassung in Ländern niedrigen und mittleren Einkommens, Begriff nach Öffnen eingeben.", t:"portal", u:"https://developmentevidence.3ieimpact.org/"},
   {c:"evidenz", n:"Collaboration for Environmental Evidence", d:"Methodennetzwerk für systematische Reviews im Umweltbereich, mit eigener Evidenzbibliothek.", t:"portal", u:"https://environmentalevidence.org/"},
   {c:"evidenz", n:"PROSPERO", d:"Internationales Register geplanter systematischer Reviews (CRD, York).", t:"portal", u:"https://www.crd.york.ac.uk/prospero/"},
   {c:"evidenz", n:"JBI EBP Database", d:"Evidenzsynthesen des Joanna Briggs Institute.", t:"portal", u:"https://jbi.global/ebp"},
 
   // 4 — Klima- & Umweltdaten (Messreihen und Indikatoren, keine Publikationen)
-  {c:"klimadaten", n:"Copernicus Climate Data Store", d:"Europäischer Klimadatendienst (C3S) — ERA5-Reanalyse, Hitzeindizes, Gesundheitsindikatoren zum Herunterladen.", t:"live", u:"https://cds.climate.copernicus.eu/datasets?q=%s"},
-  {c:"klimadaten", n:"Copernicus Atmosphere (CAMS)", d:"Luftqualität in Europa — Ozon, Feinstaub, Waldbrandrauch, Pollen. Tagesaktuelle Vorhersagen und Reanalysen.", t:"portal", u:"https://atmosphere.copernicus.eu/"},
-  {c:"klimadaten", n:"IPCC", d:"Weltklimarat — Sachstandsberichte inklusive des Gesundheitskapitels der Arbeitsgruppe II.", t:"live", u:"https://www.ipcc.ch/?s=%s"},
-  {c:"klimadaten", n:"European Environment Agency (EEA)", d:"Europäische Umweltagentur — Indikatoren, Berichte und Datensätze zu Klima, Luft und Gesundheit.", t:"live", u:"https://www.eea.europa.eu/en/advanced-search?q=%s"},
-  {c:"klimadaten", n:"NOAA NCEI", d:"US-Klimaarchiv — globale Temperaturreihen, Extremwetter-Statistiken, Klimaberichte.", t:"live", u:"https://www.ncei.noaa.gov/search?q=%s"},
-  {c:"klimadaten", n:"NASA GISS Surface Temperature", d:"Globale Temperaturanomalien seit 1880 (GISTEMP) — die meistzitierte Referenzreihe.", t:"portal", u:"https://data.giss.nasa.gov/gistemp/"},
-  {c:"klimadaten", n:"EM-DAT", d:"Internationale Katastrophendatenbank (CRED, Louvain) — Hitzewellen mit Todesfällen und Betroffenenzahlen.", t:"portal", u:"https://www.emdat.be/"},
-  {c:"klimadaten", n:"IHME — Global Burden of Disease", d:"Krankheitslast nach Risikofaktor, darunter Hitze, Kälte und Luftverschmutzung. Interaktive Auswertung über GBD Compare.", t:"portal", u:"https://vizhub.healthdata.org/gbd-compare/"},
+  {c:"klimadaten", n:"Copernicus Climate Data Store", d:"Europäischer Klimadatendienst (C3S): ERA5-Reanalyse, Hitzeindizes, Gesundheitsindikatoren zum Herunterladen.", t:"live", u:"https://cds.climate.copernicus.eu/datasets?q=%s"},
+  {c:"klimadaten", n:"Copernicus Atmosphere (CAMS)", d:"Luftqualität in Europa, Ozon, Feinstaub, Waldbrandrauch, Pollen. Tagesaktuelle Vorhersagen und Reanalysen.", t:"portal", u:"https://atmosphere.copernicus.eu/"},
+  {c:"klimadaten", n:"IPCC", d:"Weltklimarat, Sachstandsberichte inklusive des Gesundheitskapitels der Arbeitsgruppe II.", t:"live", u:"https://www.ipcc.ch/?s=%s"},
+  {c:"klimadaten", n:"European Environment Agency (EEA)", d:"Europäische Umweltagentur, Indikatoren, Berichte und Datensätze zu Klima, Luft und Gesundheit.", t:"live", u:"https://www.eea.europa.eu/en/advanced-search?q=%s"},
+  {c:"klimadaten", n:"NOAA NCEI", d:"US-Klimaarchiv, globale Temperaturreihen, Extremwetter-Statistiken, Klimaberichte.", t:"live", u:"https://www.ncei.noaa.gov/search?q=%s"},
+  {c:"klimadaten", n:"NASA GISS Surface Temperature", d:"Globale Temperaturanomalien seit 1880 (GISTEMP): die meistzitierte Referenzreihe.", t:"portal", u:"https://data.giss.nasa.gov/gistemp/"},
+  {c:"klimadaten", n:"EM-DAT", d:"Internationale Katastrophendatenbank (CRED, Louvain): Hitzewellen mit Todesfällen und Betroffenenzahlen.", t:"portal", u:"https://www.emdat.be/"},
+  {c:"klimadaten", n:"IHME, Global Burden of Disease", d:"Krankheitslast nach Risikofaktor, darunter Hitze, Kälte und Luftverschmutzung. Interaktive Auswertung über GBD Compare.", t:"portal", u:"https://vizhub.healthdata.org/gbd-compare/"},
   {c:"klimadaten", n:"State of Global Air", d:"Luftverschmutzung und ihre Sterblichkeitsfolgen, aufbereitet vom Health Effects Institute.", t:"portal", u:"https://www.stateofglobalair.org/"},
   {c:"klimadaten", n:"WHO Global Health Observatory", d:"Weltweite Gesundheitsindikatoren der WHO, einschließlich Umwelt- und Klimadaten.", t:"portal", u:"https://www.who.int/data/gho"},
   {c:"klimadaten", n:"World Weather Attribution", d:"Schnelle Zuordnungsstudien: Wie stark hat der Klimawandel ein konkretes Extremereignis wahrscheinlicher gemacht?", t:"live", u:"https://www.worldweatherattribution.org/?s=%s"},
-  {c:"klimadaten", n:"DWD Climate Data Center", d:"Deutsche Klimamessreihen aus dem Stationsnetz — Tages- und Stundenwerte zum freien Herunterladen.", t:"portal", u:"https://opendata.dwd.de/climate_environment/CDC/"},
+  {c:"klimadaten", n:"DWD Climate Data Center", d:"Deutsche Klimamessreihen aus dem Stationsnetz, Tages- und Stundenwerte zum freien Herunterladen.", t:"portal", u:"https://opendata.dwd.de/climate_environment/CDC/"},
 
   // 5 — Public Health & Umweltinstitutionen international
-  {c:"policy", n:"WHO — Climate Change and Health", d:"Leitlinien, Länderprofile und die Anleitung der WHO zu Hitzeaktionsplänen (HHAP).", t:"portal", u:"https://www.who.int/health-topics/climate-change"},
-  {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der WHO — Volltexte aller Berichte und Leitlinien.", t:"live", u:"https://iris.who.int/discover?query=%s"},
-  {c:"policy", n:"ECDC", d:"Europäisches Zentrum für Prävention und Kontrolle von Krankheiten — vektorübertragene Erkrankungen, Klimaatlas, VectorNet.", t:"live", u:"https://www.ecdc.europa.eu/en/search?s=%s"},
-  {c:"policy", n:"US CDC — Climate and Health", d:"Heat-&-Health-Tracker, BRACE-Rahmenwerk, Handreichungen des öffentlichen Gesundheitsdienstes.", t:"live", u:"https://search.cdc.gov/search/?query=%s"},
-  {c:"policy", n:"US EPA — Climate Indicators", d:"Indikatoren zu Hitzewellen, städtischen Wärmeinseln und Klimafolgen — Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.epa.gov/climate-indicators"},
-  {c:"policy", n:"NIEHS — Climate Change & Health", d:"Forschungsprogramm der US-Umweltgesundheitsbehörde, mit Literatur- und Materialsammlung.", t:"portal", u:"https://www.niehs.nih.gov/research/programs/climate-health"},
+  {c:"policy", n:"WHO, Climate Change and Health", d:"Leitlinien, Länderprofile und die Anleitung der WHO zu Hitzeaktionsplänen (HHAP).", t:"portal", u:"https://www.who.int/health-topics/climate-change"},
+  {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der WHO, Volltexte aller Berichte und Leitlinien.", t:"live", u:"https://iris.who.int/discover?query=%s"},
+  {c:"policy", n:"ECDC", d:"Europäisches Zentrum für Prävention und Kontrolle von Krankheiten, vektorübertragene Erkrankungen, Klimaatlas, VectorNet.", t:"live", u:"https://www.ecdc.europa.eu/en/search?s=%s"},
+  {c:"policy", n:"US CDC, Climate and Health", d:"Heat-&-Health-Tracker, BRACE-Rahmenwerk, Handreichungen des öffentlichen Gesundheitsdienstes.", t:"live", u:"https://search.cdc.gov/search/?query=%s"},
+  {c:"policy", n:"US EPA, Climate Indicators", d:"Indikatoren zu Hitzewellen, städtischen Wärmeinseln und Klimafolgen, Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.epa.gov/climate-indicators"},
+  {c:"policy", n:"NIEHS, Climate Change & Health", d:"Forschungsprogramm der US-Umweltgesundheitsbehörde, mit Literatur- und Materialsammlung.", t:"portal", u:"https://www.niehs.nih.gov/research/programs/climate-health"},
   {c:"policy", n:"Lancet Countdown", d:"Jährliche Indikatorenberichte zu Gesundheit und Klimawandel, mit eigenem Policy-Brief für Deutschland.", t:"live", u:"https://lancetcountdown.org/?s=%s"},
-  {c:"policy", n:"Europäisches Klima- und Gesundheitsobservatorium", d:"Gemeinsame Plattform von EU-Kommission und EEA — Evidenz, Werkzeuge und Länderbeispiele.", t:"portal", u:"https://climate-adapt.eea.europa.eu/en/observatory"},
-  {c:"policy", n:"PAHO", d:"Panamerikanische Gesundheitsorganisation — Klima und Gesundheit in Nord- und Südamerika.", t:"portal", u:"https://www.paho.org/en/topics/climate-change-and-health"},
-  {c:"policy", n:"UNEP", d:"Umweltprogramm der Vereinten Nationen — Emissionsberichte, Umwelt und menschliche Gesundheit.", t:"portal", u:"https://www.unep.org/"},
-  {c:"policy", n:"UNDRR", d:"UN-Büro für Katastrophenvorsorge — Hitzewellen als Katastrophenrisiko, Frühwarnsysteme.", t:"portal", u:"https://www.undrr.org/"},
-  {c:"policy", n:"OECD — Environment & Health", d:"Vergleichende Analysen zu Umweltbelastung, Gesundheitskosten und Politikinstrumenten.", t:"portal", u:"https://www.oecd.org/en/topics/environment.html"},
+  {c:"policy", n:"Europäisches Klima- und Gesundheitsobservatorium", d:"Gemeinsame Plattform von EU-Kommission und EEA, Evidenz, Werkzeuge und Länderbeispiele.", t:"portal", u:"https://climate-adapt.eea.europa.eu/en/observatory"},
+  {c:"policy", n:"PAHO", d:"Panamerikanische Gesundheitsorganisation, Klima und Gesundheit in Nord- und Südamerika.", t:"portal", u:"https://www.paho.org/en/topics/climate-change-and-health"},
+  {c:"policy", n:"UNEP", d:"Umweltprogramm der Vereinten Nationen, Emissionsberichte, Umwelt und menschliche Gesundheit.", t:"portal", u:"https://www.unep.org/"},
+  {c:"policy", n:"UNDRR", d:"UN-Büro für Katastrophenvorsorge, Hitzewellen als Katastrophenrisiko, Frühwarnsysteme.", t:"portal", u:"https://www.undrr.org/"},
+  {c:"policy", n:"OECD, Environment & Health", d:"Vergleichende Analysen zu Umweltbelastung, Gesundheitskosten und Politikinstrumenten.", t:"portal", u:"https://www.oecd.org/en/topics/environment.html"},
 
   // 6 — Hitzeschutz & Praxis
-  {c:"praxis", n:"Global Heat Health Information Network", d:"Netzwerk von WHO und WMO speziell zu Hitze und Gesundheit — Praxiswissen, Fallbeispiele, Fortbildung.", t:"live", u:"https://ghhin.org/?s=%s"},
-  {c:"praxis", n:"Climate-ADAPT", d:"Europäische Anpassungsplattform der EEA — Fallstudien, Werkzeuge und Maßnahmen, auch für den Gesundheitssektor.", t:"live", u:"https://climate-adapt.eea.europa.eu/en/search?query=%s"},
-  {c:"praxis", n:"Health Care Without Harm Europe", d:"Klimafußabdruck und Klimaresilienz des Gesundheitswesens selbst — Kliniken, Beschaffung, Emissionen.", t:"live", u:"https://europe.noharm.org/search?search_api_fulltext=%s"},
+  {c:"praxis", n:"Global Heat Health Information Network", d:"Netzwerk von WHO und WMO speziell zu Hitze und Gesundheit, Praxiswissen, Fallbeispiele, Fortbildung.", t:"live", u:"https://ghhin.org/?s=%s"},
+  {c:"praxis", n:"Climate-ADAPT", d:"Europäische Anpassungsplattform der EEA, Fallstudien, Werkzeuge und Maßnahmen, auch für den Gesundheitssektor.", t:"live", u:"https://climate-adapt.eea.europa.eu/en/search?query=%s"},
+  {c:"praxis", n:"Health Care Without Harm Europe", d:"Klimafußabdruck und Klimaresilienz des Gesundheitswesens selbst, Kliniken, Beschaffung, Emissionen.", t:"live", u:"https://europe.noharm.org/search?search_api_fulltext=%s"},
   {c:"praxis", n:"Global Green and Healthy Hospitals", d:"Weltweites Netzwerk von Kliniken für Nachhaltigkeit und Klimaresilienz.", t:"portal", u:"https://greenhospitals.org/"},
-  {c:"praxis", n:"C40 Cities", d:"Städtenetzwerk für Klimaschutz — Hitzeresilienz, Stadtbegrünung, kommunale Aktionspläne.", t:"portal", u:"https://www.c40.org/"},
-  {c:"praxis", n:"ICLEI", d:"Kommunalnetzwerk für Nachhaltigkeit — Anpassungsstrategien auf Stadt- und Kreisebene.", t:"portal", u:"https://iclei.org/"},
-  {c:"praxis", n:"Klimaanpassung.de (BMUV)", de:1, d:"Portal des Bundes zur Klimaanpassung — Hitzeaktionspläne, Förderprogramme, kommunale Praxisbeispiele.", t:"portal", u:"https://www.klimaanpassung.de/"},
+  {c:"praxis", n:"C40 Cities", d:"Städtenetzwerk für Klimaschutz, Hitzeresilienz, Stadtbegrünung, kommunale Aktionspläne.", t:"portal", u:"https://www.c40.org/"},
+  {c:"praxis", n:"ICLEI", d:"Kommunalnetzwerk für Nachhaltigkeit, Anpassungsstrategien auf Stadt- und Kreisebene.", t:"portal", u:"https://iclei.org/"},
+  {c:"praxis", n:"Klimaanpassung.de (BMUV)", de:1, d:"Portal des Bundes zur Klimaanpassung, Hitzeaktionspläne, Förderprogramme, kommunale Praxisbeispiele.", t:"portal", u:"https://www.klimaanpassung.de/"},
   {c:"praxis", n:"Hitzeaktionspläne (KLUG)", de:1, d:"Musterhitzeaktionspläne, Hitzeschutzbündnisse und Handreichungen für Kommunen, Praxen und Pflegeeinrichtungen.", t:"portal", u:"https://hitze.info/"},
 
   // 7 — Open Access & Discovery
   {c:"openaccess", n:"Google Scholar", d:"Breite Suchmaschine für wissenschaftliche Literatur inkl. grauer Literatur & Zitationen.", t:"live", u:"https://scholar.google.com/scholar?q=%s", b:1},
   {c:"openaccess", n:"Semantic Scholar", d:"KI-gestützte Discovery mit Zitationskontext (Allen Institute).", t:"live", u:"https://www.semanticscholar.org/search?q=%s&sort=relevance"},
   {c:"openaccess", n:"OpenAlex", d:"Offener Katalog von >250 Mio. Werken, Autoren & Institutionen.", t:"live", u:"https://openalex.org/works?filter=default.search%3A%s", b:1},
-  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine — >400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
+  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine, mehr als 400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
   {c:"openaccess", n:"CORE", d:"Weltweit größte Sammlung offener Volltexte aus Repositorien.", t:"live", u:"https://core.ac.uk/search?q=%s"},
-  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals — qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
+  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals, qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
   {c:"openaccess", n:"The Lens", d:"Verknüpfte Suche über Publikationen und Patente.", t:"live", u:"https://www.lens.org/lens/search/scholar/list?q=%s"},
   {c:"openaccess", n:"Dimensions", d:"Publikationen, Förderung, Patente & klinische Studien vernetzt (Digital Science).", t:"live", u:"https://app.dimensions.ai/discover/publication?search_text=%s"},
-  {c:"openaccess", n:"Zenodo", d:"Offenes Repositorium (CERN) für Artikel, Daten & Preprints — auch Klimadatensätze.", t:"live", u:"https://zenodo.org/search?q=%s", b:1},
+  {c:"openaccess", n:"Zenodo", d:"Offenes Repositorium (CERN) für Artikel, Daten & Preprints, auch Klimadatensätze.", t:"live", u:"https://zenodo.org/search?q=%s", b:1},
 
   // 8 — Studienregister & Preprints
   {c:"register", n:"ClinicalTrials.gov", d:"Weltweit größtes Register klinischer Studien (NLM).", t:"live", u:"https://clinicaltrials.gov/search?term=%s", b:1},
-  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien — Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
+  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien. Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
   {c:"register", n:"Health Study Hub (NFDI4Health)", de:1, d:"Verzeichnis deutscher Studien der klinischen, epidemiologischen und Public-Health-Forschung, getragen vom DFG-Konsortium NFDI4Health. Führt auch laufende und unveröffentlichte Studien sowie deren Material: Fragebögen, Datenwörterbücher, Codebücher und Verfahrensanweisungen. Deutsche Titel sind enthalten. Achtung: Ein Leerzeichen wirkt dort als OR, nicht als AND.", t:"live", u:"https://health-study-hub.de/search?q=%s", b:1},
-  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform — Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
+  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform, Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
   {c:"register", n:"medRxiv", d:"Preprint-Server für die medizinischen & Gesundheitswissenschaften.", t:"live", u:"https://www.medrxiv.org/search/%s", b:1},
-  {c:"register", n:"EarthArXiv", d:"Preprint-Server der Geo- und Klimawissenschaften — Begriff nach Öffnen eingeben.", t:"portal", u:"https://eartharxiv.org/"},
-  {c:"register", n:"ESS Open Archive", d:"Preprints der Erd- und Weltraumwissenschaften (AGU) — Begriff nach Öffnen eingeben.", t:"portal", u:"https://essopenarchive.org/"},
-  {c:"register", n:"OSF", d:"Open Science Framework — Preprints, Daten & Projektmaterialien.", t:"live", u:"https://osf.io/search/?q=%s"},
-  {c:"register", n:"Graue Literatur (über BASE)", d:"Berichte, Dissertationen & Konferenzbeiträge — bei diesem Thema besonders ergiebig.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s&type=all&filter[]=f_dctypenorm%3A%224%22"},
+  {c:"register", n:"EarthArXiv", d:"Preprint-Server der Geo- und Klimawissenschaften, Begriff nach Öffnen eingeben.", t:"portal", u:"https://eartharxiv.org/"},
+  {c:"register", n:"ESS Open Archive", d:"Preprints der Erd- und Weltraumwissenschaften (AGU): Begriff nach Öffnen eingeben.", t:"portal", u:"https://essopenarchive.org/"},
+  {c:"register", n:"OSF", d:"Open Science Framework, Preprints, Daten & Projektmaterialien.", t:"live", u:"https://osf.io/search/?q=%s"},
+  {c:"register", n:"Graue Literatur (über BASE)", d:"Berichte, Dissertationen & Konferenzbeiträge, bei diesem Thema besonders ergiebig.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s&type=all&filter[]=f_dctypenorm%3A%224%22"},
 
   // 9 — Volltext beschaffen (legale Wege zum Volltext hinter der Bezahlschranke)
   {c:"volltext", n:"Nationallizenzen (DFG)", de:1, d:"DFG-finanzierte Lizenzen für Zeitschriftenarchive und E-Books. Privatpersonen mit Wohnsitz in Deutschland können sich kostenlos registrieren.", t:"live", u:"https://www.nationallizenzen.de/@@search?SearchableText=%s", b:0},
-  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI — über 50 Mio. Volltexte aus Repositorien und Verlagen. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
+  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI, über 50 Mio. Volltexte aus Repositorien und Verlagen. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
   {c:"volltext", n:"Open Access Button", d:"Sucht frei zugängliche Fassungen und fordert sie bei Bedarf direkt beim Autor an. DOI oder Titel nach dem Öffnen eingeben.", t:"portal", u:"https://openaccessbutton.org/"},
-  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken — Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
-  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt — Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
+  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken. Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
+  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt. Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
 ];
 // === DB-BLOCK-ENDE ===
 
@@ -2682,7 +2682,7 @@ CATS.forEach(cat=>{
     a.innerHTML =
       '<div class="card-top"><span class="card-name">'+x.n+'</span><span class="card-kennz">'+badge+
     (x.b===1 ? '<span class="boolmark ja" title="Geprüft: wertet AND, OR und NOT aus">AND/OR ✓</span>'
-     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus – sie werden als Wörter mitgesucht">AND/OR ✗</span>'
+     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus, sie werden als Wörter mitgesucht">AND/OR ✗</span>'
      : '')+'</span></div>'+
       '<div class="card-desc">'+x.d+'</div>'+
       '<div class="card-foot">'+foot+'</div>';
@@ -2736,7 +2736,7 @@ document.getElementById('snapDate').textContent = SNAP_DATE;
   if(stunden !== null && stunden > 30){
     const tage = Math.floor(stunden / 24);
     el.dataset.art = 'ausfall';
-    el.textContent = 'Die automatische Aktualisierung ist ausgefallen — die Liste '
+    el.textContent = 'Die automatische Aktualisierung ist ausgefallen, die Liste '
       + 'stammt vom ' + SNAP_DATE.replace(/,.*/, '') + (tage >= 1 ? ' (vor ' + tage + ' Tag' + (tage>1?'en':'') + ')' : '')
       + '. Ursache ist eine technische Störung, nicht fehlende Studien.';
     el.hidden = false;
@@ -3214,7 +3214,7 @@ function ladeArchiv(){
       const aktuell = new Set(STUDIES.map(s=>s.pmid));
       const aeltere = alle.filter(e=>!aktuell.has(e.pmid));
       if(!aeltere.length){
-        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse — '
+        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse. '
           + 'das Archiv füllt sich mit jeder Aktualisierung.</p>';
         return;
       }
@@ -4392,7 +4392,7 @@ function mtZeichnen(){
     metaListeEl.innerHTML = fertig
       ? '<p class="meta-leer">Keine der abgefragten Datenbanken hat zu <b>'
         + htmlEsc(mtBegriff) + '</b> einen Treffer geliefert. Die Kacheln unten '
-        + 'führen zu den übrigen Datenbanken — dort kann es anders aussehen.</p>'
+        + 'führen zu den übrigen Datenbanken, dort kann es anders aussehen.</p>'
       : '<p class="meta-leer">Die Datenbanken werden abgefragt …</p>';
   } else {
     metaListeEl.innerHTML = liste.map(function(t){
@@ -4434,13 +4434,13 @@ function mtZeichnen(){
   const dubletten = MT_QUELLEN.reduce(function(n, q){
     const s = mtStand[q.id]; return n + ((s && s.anzahl) || 0); }, 0) - mtListe.length;
   metaSubEl.innerHTML = '<b>&bdquo;' + htmlEsc(mtRoh) + '&ldquo;</b> in '
-    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht — <b>' + mtListe.length
+    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht, <b>' + mtListe.length
     + '</b> Fundstellen' + (dubletten > 0 ? ', ' + dubletten + ' Dublette'
         + (dubletten === 1 ? '' : 'n') + ' zusammengelegt' : '') + '.'
     + (mtArt !== 'alle' ? ' Angezeigt werden <b>' + alle.length + '</b> davon '
         + 'mit der Art <b>' + htmlEsc(mtArt) + '</b>.' : '')
     + (mtBegriff !== mtRoh ? ' Gesucht wurde als <b>' + htmlEsc(mtBegriff)
-        + '</b> — internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
+        + '</b>: internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
 
   mtZeichneBlaetter(blaetter, alle.length);
 
@@ -4678,7 +4678,7 @@ function mtDateiname(endung){
 
 function mtKopfzeile(){
   return 'Suchbegriff: ' + mtRoh + (mtBegriff !== mtRoh ? ' (gesucht als: ' + mtBegriff + ')' : '')
-    + ' — Abfrage vom ' + new Date().toLocaleDateString('de-DE')
+    + ', Abfrage vom ' + new Date().toLocaleDateString('de-DE')
     + ', ' + mtListe.length + ' Fundstellen';
 }
 
@@ -4887,7 +4887,7 @@ metaBlaetterEl.addEventListener('click', function(e){
 input.addEventListener('input', function(){ goMetaBtn.disabled = !input.value.trim(); });
 
 metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
-  + 'Zugriff auf ihre Inhalte erlauben — derzeit <b>' + MT_QUELLEN.length
+  + 'Zugriff auf ihre Inhalte erlauben, derzeit <b>' + MT_QUELLEN.length
   + '</b> der <b>' + DB.length + '</b> eingebundenen. Die übrigen, darunter '
   + 'Cochrane, LIVIVO und das DRKS, halten ihre Inhalte für eine solche Abfrage '
   + 'verschlossen; sie sind über die Kacheln unter dieser Liste zu öffnen, der '
@@ -4898,11 +4898,11 @@ metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
   + 'weiter vorn eine Arbeit in mehreren Listen steht, desto weiter oben steht '
   + 'sie hier. Studienregister, Preprints und Repositorien beantworten eine '
   + 'andere Frage als eine Literaturdatenbank und stehen deshalb etwas weiter '
-  + 'unten — der Filter <b>Art</b> holt sie nach vorn.'
+  + 'unten. Der Filter <b>Art</b> holt sie nach vorn.'
   + '<br>Wo ein Verweis <b>Volltext</b> steht, gibt es eine legale frei '
   + 'zugängliche Fassung; nachgeschlagen wird sie über Unpaywall.'
   + '<br>Titel und Zusammenfassungen stehen in der Sprache, in der die Arbeit '
-  + 'erschienen ist — meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
+  + 'erschienen ist, meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
   + 'Dort lässt sich die gesamte Seite mit einem Rechtsklick → <b>„Auf Deutsch '
   + 'übersetzen“</b> ins Deutsche bringen, auch die Zusammenfassungen.';
 

@@ -2,8 +2,8 @@
 <html lang="de">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Newsletter von Monitor Versorgungsforschung bestellen: den täglichen Studien-Newsletter zu Hitze, Klima und Gesundheit, die Studienauswahl der Schwesterportale, den redaktionellen MVF-Newsletter — einzeln oder zusammen.">
-<title>Newsletter bestellen — Monitor Versorgungsforschung</title>
+<meta name="description" content="Newsletter von Monitor Versorgungsforschung bestellen: den täglichen Studien-Newsletter zu Hitze, Klima und Gesundheit, die Studienauswahl der Schwesterportale, den redaktionellen MVF-Newsletter, einzeln oder zusammen.">
+<title>Newsletter bestellen: Monitor Versorgungsforschung</title>
 <!-- Ohne Icon zeigt die Tableiste nur den Anfangsbuchstaben des Titels. Das
      Zeichen ist in allen zwoelf Portalen dasselbe; gebaut wird es mit
      icon_bauen.py in der Portal-Vorlage. -->
@@ -767,7 +767,7 @@
       <h1>Newsletter bestellen</h1>
       <p class="standfirst">Eine Anmeldung für alles: die tägliche Studienauswahl dieses Hubs,
       die Studienauswahl der Schwesterportale und der redaktionelle Newsletter von
-      „Monitor Versorgungsforschung" — einzeln oder zusammen.</p>
+      „Monitor Versorgungsforschung", einzeln oder zusammen.</p>
     </div>
   </div>
 </header>
@@ -805,7 +805,7 @@
           <input type="checkbox" id="wahlSonder">
           <span class="takt">gelegentlich</span>
           <b>Sonderaussendungen der Verlagspartner</b>
-          <span class="was"><b>Werbliche Informationen</b> von Partnern aus dem Gesundheitswesen —
+          <span class="was"><b>Werbliche Informationen</b> von Partnern aus dem Gesundheitswesen.
           Produkte, Studien, Veranstaltungen. Versendet ausschließlich von uns;
           Ihre Adresse wird nicht an Dritte weitergegeben. Löst den bisherigen
           eBlast ab.</span>
@@ -818,7 +818,7 @@
          Bereites enthaelt - eine leere Ueberschrift waere schlimmer als keine. -->
     <fieldset id="feldReihe" hidden>
       <legend>Auch aus den Schwesterportalen</legend>
-      <p class="fein reihe-vor">Dieselbe Machart, anderes Thema — jeder dieser Newsletter kommt
+      <p class="fein reihe-vor">Dieselbe Machart, anderes Thema, jeder dieser Newsletter kommt
       aus einem eigenen Rechercheportal von „Monitor Versorgungsforschung" und ist einzeln
       abbestellbar.</p>
       <div class="wahl" id="wahlReihe"></div>
@@ -877,7 +877,7 @@
       Sonderaussendungen gewählt, willige ich zugleich in den Erhalt werblicher Informationen
       unserer Verlagspartner ein. Meine E-Mail-Adresse wird
       dafür an unseren Versanddienstleister übermittelt und dort gespeichert. Die Einwilligung
-      kann ich jederzeit über den Abmeldelink am Ende jeder E-Mail widerrufen — die Rechtmäßigkeit
+      kann ich jederzeit über den Abmeldelink am Ende jeder E-Mail widerrufen, die Rechtmäßigkeit
       der bis dahin erfolgten Verarbeitung bleibt davon unberührt. Näheres in den
       <a href="https://knowledge-hubs.m-vf.de/datenschutz.html">Datenschutzhinweisen</a>.</span>
     </label>
@@ -889,7 +889,7 @@
 
   <p class="fein">Die Anmeldung wird an unseren Versanddienstleister Mailchimp übermittelt.
   Anschließend erhalten Sie eine E-Mail mit einem Bestätigungslink; erst mit dem Klick darauf
-  beginnt der Versand (Double-Opt-in) — so kann niemand fremde Adressen eintragen. Alle
+  beginnt der Versand (Double-Opt-in): so kann niemand fremde Adressen eintragen. Alle
   Newsletter sind kostenfrei und jederzeit einzeln abbestellbar; Ihre Auswahl können Sie
   später über den Link „Einstellungen ändern" am Ende jeder E-Mail anpassen.</p>
 
@@ -1278,12 +1278,12 @@ form.addEventListener('submit', async (e)=>{
     form.querySelectorAll('input').forEach(i=>{ i.disabled = true; });
     if (daten.zustand === 'eingetragen') {
       sage('<b>Ihre Auswahl ist eingetragen.</b> Ihre Adresse war bereits bei uns bekannt, '
-         + 'deshalb entfällt die Bestätigungsmail — die neu gewählten Newsletter kommen ab '
+         + 'deshalb entfällt die Bestätigungsmail, die neu gewählten Newsletter kommen ab '
          + 'der nächsten Ausgabe. Ändern können Sie die Auswahl jederzeit über den Link '
          + '„Einstellungen ändern" am Ende jeder unserer E-Mails.', 'ok');
     } else {
       sage('<b>Bitte prüfen Sie Ihr Postfach.</b> Sie finden dort gleich eine E-Mail mit '
-         + 'einem Bestätigungslink — erst mit dem Klick darauf beginnt der Versand. Sehen '
+         + 'einem Bestätigungslink. Erst mit dem Klick darauf beginnt der Versand. Sehen '
          + 'Sie notfalls im Spam-Ordner nach.', 'ok');
     }
     return;
@@ -1300,7 +1300,7 @@ form.addEventListener('submit', async (e)=>{
     feldMail.focus();
   } else if (grund === 'abgemeldet') {
     sage('<b>Diese Adresse hat sich früher von unseren E-Mails abgemeldet.</b> Aus rechtlichen '
-       + 'Gründen dürfen wir sie nicht selbst wieder eintragen — das können nur Sie, über die '
+       + 'Gründen dürfen wir sie nicht selbst wieder eintragen, das können nur Sie, über die '
        + '<a href="' + MC_SEITE + '" target="_blank" rel="noopener">Anmeldeseite von '
        + 'Monitor Versorgungsforschung</a>.', 'fehler');
   } else if (grund === 'unzustellbar') {

@@ -1,0 +1,1692 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Zulassungs-/DiGA-Radar: neue Arzneimittel nach den Themengebieten der Knowledge-Hubs sortiert: erteilte Zulassungen und CHMP-Empfehlungen der EMA, laufende Zulassungsverfahren auf einem Zeitstrahl, Erstzulassungen der US-Behörde FDA und digitale Gesundheitsanwendungen des BfArM, jede mit einem deutschen Satz.">
+<title>Zulassungs-/DiGA-Radar: Monitor Versorgungsforschung</title>
+<!-- Ohne Icon zeigt die Tableiste nur den Anfangsbuchstaben des Titels. Das
+     Zeichen ist in allen zwoelf Portalen dasselbe; gebaut wird es mit
+     icon_bauen.py in der Portal-Vorlage. -->
+<link rel="icon" href="/logo/hub-icon.svg" type="image/svg+xml">
+<link rel="icon" href="/logo/hub-icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/logo/hub-icon-180.png">
+<meta name="theme-color" content="#0051A1">
+<link rel="canonical" href="https://klima.m-vf.de/zulassungen.html">
+<style>
+  /* Schrift, Farben und Gerüst wie newsletter.html - die Seite gehört sichtbar dazu. */
+  @font-face{ font-family:"Lato"; font-style:normal; font-weight:400;
+    src:url("fonts/lato-400.woff2") format("woff2"); font-display:swap; }
+  @font-face{ font-family:"Lato"; font-style:normal; font-weight:700;
+    src:url("fonts/lato-700.woff2") format("woff2"); font-display:swap; }
+
+  :root{
+    --paper:#EDF2FA; --card:#FFFFFF; --card-2:#F7FAFD;
+    --ink:#111111; --ink-soft:#444A50; --ink-faint:#545C63;
+    --line:#D0D8E4; --line-soft:#E3EAF3;
+    --brand:#0051A1; --brand-deep:#003B77; --brand-tint:#E1EAF6;
+    --action:#BE9E53; --action-deep:#8A6E28; --on-action:#2A2207;
+    --ok:#1C6B3C; --ok-tint:#E6F4EC; --warn:#8A2D2D; --warn-tint:#FAEAEA;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --paper:#0A1120; --card:#111B2E; --card-2:#0E1728;
+      --ink:#E9EEF6; --ink-soft:#A9B7CA; --ink-faint:#8FA0B7;
+      --line:#22314A; --line-soft:#1A2639;
+      --brand:#6FA8E8; --brand-deep:#9CC6F4; --brand-tint:#152742;
+      --action:#D4B878; --action-deep:#D9BE82; --on-action:#221A08;
+      --ok:#7FD3A2; --ok-tint:#12271C; --warn:#F0A3A3; --warn-tint:#2A1414;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0A1120; --card:#111B2E; --card-2:#0E1728;
+    --ink:#E9EEF6; --ink-soft:#A9B7CA; --ink-faint:#8FA0B7;
+    --line:#22314A; --line-soft:#1A2639;
+    --brand:#6FA8E8; --brand-deep:#9CC6F4; --brand-tint:#152742;
+    --action:#D4B878; --action-deep:#D9BE82; --on-action:#221A08;
+    --ok:#7FD3A2; --ok-tint:#12271C; --warn:#F0A3A3; --warn-tint:#2A1414;
+  }
+
+  *{ box-sizing:border-box; }
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Lato", system-ui, "Segoe UI", Arial, sans-serif;
+    font-size:16px; line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{ max-width:820px; margin:0 auto; padding:0 22px; }
+
+  /* ---------- Menüleiste (wie ueber.html) ---------- */
+  nav.hauptmenu{ background:var(--card); border-bottom:1px solid var(--line); }
+  .menu-inner{
+    display:flex; align-items:center; gap:4px; flex-wrap:nowrap;
+    overflow-x:auto; scrollbar-width:none; padding:0;
+  }
+  .menu-inner::-webkit-scrollbar{ display:none; }
+  .menu-inner a{
+    flex:0 0 auto; padding:11px 13px; font-size:13px; font-weight:700;
+    color:var(--ink-soft); text-decoration:none; white-space:nowrap;
+    border-bottom:2px solid transparent; transition:color .14s, border-color .14s;
+  }
+  .menu-inner a:hover{ color:var(--brand); border-bottom-color:var(--brand); }
+  .menu-inner a.hier{ color:var(--brand); border-bottom-color:var(--brand); }
+  .menu-inner a:focus-visible{ outline:2px solid var(--brand); outline-offset:-2px; }
+  .menu-extern::after{ content:" \2197"; font-size:.85em; }
+  @media (max-width:860px){
+    nav.hauptmenu{ position:relative; }
+    nav.hauptmenu::after{
+      content:""; position:absolute; top:0; right:0; bottom:0; width:36px;
+      background:linear-gradient(to right, transparent, var(--card));
+      pointer-events:none;
+    }
+  }
+  @media (max-width:620px){
+    .menu-inner{ flex-wrap:wrap; padding:3px 0; gap:0; }
+    .menu-inner a{ padding:12px 9px; font-size:12px; }
+    .menu-inner a.nur-breit{ display:none; }
+    nav.hauptmenu::after{ display:none; }
+  }
+
+  /* ---------- Kopf ---------- */
+  header.top{ background:var(--card); border-bottom:1px solid var(--line); padding:38px 0 30px; }
+  .kopf-oben{ display:flex; align-items:flex-start; justify-content:space-between; gap:26px; }
+  .eyebrow{
+    font-size:11.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--brand); margin:0 0 8px;
+  }
+  h1{
+    font-size:clamp(24px,3.6vw,38px); font-weight:700; line-height:1.15;
+    margin:0 0 14px; color:var(--brand); letter-spacing:-.015em; text-wrap:balance;
+  }
+  .standfirst{ margin:0; font-size:clamp(16px,2vw,18px); color:var(--ink-soft); max-width:62ch; text-wrap:pretty; }
+  .marke{ flex:0 0 auto; display:block; line-height:0; border-radius:5px; }
+  .marke img{ width:190px; max-width:34vw; height:auto; display:block; }
+  @media (prefers-color-scheme:dark){ .marke{ background:#fff; padding:9px 12px; } }
+  :root[data-theme="dark"] .marke{ background:#fff; padding:9px 12px; }
+  :root[data-theme="light"] .marke{ background:none; padding:0; }
+  @media (max-width:720px){
+    .kopf-oben{ flex-direction:column-reverse; align-items:flex-start; gap:16px; }
+    .marke img{ width:160px; max-width:56vw; }
+  }
+
+  main{ padding:34px 0 70px; }
+  h2{
+    font-size:clamp(19px,2.6vw,24px); font-weight:700; line-height:1.25;
+    margin:0 0 14px; padding-bottom:9px; border-bottom:2px solid var(--brand);
+  }
+  p{ margin:0 0 14px; max-width:68ch; text-wrap:pretty; }
+  a{ color:var(--brand); text-underline-offset:2px; }
+  a:focus-visible{ outline:2px solid var(--brand); outline-offset:3px; border-radius:3px; }
+
+  /* ---------- Ausschreibungsradar ---------- */
+  /* Zwölf Gebiete untereinander. Jedes trägt seinen Slug als id, damit die
+     elf Schwesterhubs direkt auf ihr Gebiet verweisen können - der Link in
+     ihrer Kopfkarte endet auf "#pflege", "#safety" und so fort. */
+  .gebiet{ margin:0 0 30px; scroll-margin-top:14px; }
+  .gebiet-kopf{
+    display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;
+    margin:0 0 12px; padding-bottom:9px; border-bottom:2px solid var(--brand);
+  }
+  .gebiet-kopf h2{ margin:0; padding:0; border:0; }
+  .gebiet-zahl{
+    font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--brand-deep); background:var(--brand-tint);
+    border-radius:4px; padding:2px 9px;
+  }
+  .gebiet-hub{ margin-left:auto; font-size:13px; color:var(--ink-faint); }
+
+  .los{ list-style:none; margin:0; padding:0; }
+  .los li{
+    background:var(--card); border:1px solid var(--line); border-radius:6px;
+    padding:14px 17px; margin:0 0 10px;
+  }
+  .los-titel{ font-size:16px; font-weight:700; line-height:1.35; color:var(--brand);
+              text-decoration:none; display:block; hyphens:auto; }
+  .los-titel:hover{ text-decoration:underline; }
+  .los-meta{
+    display:flex; align-items:center; gap:9px; flex-wrap:wrap;
+    margin-top:7px; font-size:13px; color:var(--ink-faint);
+  }
+  .los-frist{ font-weight:700; color:var(--ink-soft); }
+  /* Was in zwei Wochen ablaeuft, muss ins Auge fallen: Danach ist der Eintrag
+     nicht nur wertlos, sondern eine Falle fuer den, der darauf hin plant. */
+  .los-frist[data-knapp="ja"]{ color:var(--action-deep); }
+  .los-land{ border:1px solid var(--line); border-radius:3px; padding:0 5px; font-size:12px; }
+
+  .leer{
+    font-size:14.5px; color:var(--ink-soft); background:var(--card-2);
+    border:1px dashed var(--line); border-radius:6px; padding:13px 16px; margin:0;
+  }
+  /* Der negative obere Abstand stammt von der Radar-Seite, wo diese Zeile
+     unter einer Überschrift steht. Hier steht sie unmittelbar unter dem
+     Kopfbereich und klebte daran. Sie trägt außerdem mehr als dort, nämlich die
+     Antwort auf „was ist neu" , deshalb etwas größer und dunkler als eine
+     bloße Datumszeile. */
+  .stand{
+    font-size:14.5px; color:var(--ink-soft); line-height:1.6;
+    margin:30px 0 30px; max-width:68ch;
+  }
+  .stand b{ color:var(--ink); }
+  /* Der Ausfallhinweis ist die einzige Stelle der Seite, die warnt - und er
+     soll sich von der Frischezahl unterscheiden, die danebensteht. */
+  .stand b.stand-alt{ color:var(--warn); }
+  .quellen{
+    font-size:13.5px; color:var(--ink-faint); line-height:1.6; max-width:68ch;
+    background:var(--card-2); border:1px solid var(--line-soft);
+    border-radius:6px; padding:14px 17px; margin:0 0 30px;
+  }
+  .inhalt{ margin:0 0 30px; padding:0; list-style:none;
+           display:flex; flex-wrap:wrap; gap:7px; }
+  .inhalt a{
+    font-size:13px; text-decoration:none; color:var(--ink-soft);
+    background:var(--card); border:1px solid var(--line);
+    border-radius:999px; padding:4px 12px;
+  }
+  .inhalt a:hover{ border-color:var(--brand); color:var(--brand); }
+
+  footer{
+    border-top:1px solid var(--line); background:var(--card);
+    padding:26px 0 40px; font-size:13.5px; color:var(--ink-faint);
+  }
+  footer p{ margin:0 0 8px; max-width:70ch; }
+  footer a{ color:var(--ink-soft); }
+</style>
+
+<!-- NETZLEISTE-START (wird von netzleiste_einsetzen.py gefuellt) -->
+<style>
+  .netz{ --nz-grund:#14202E; --nz-text:#D3DCE8; --nz-leise:#9FB0C4; --nz-gold:#BE9E53;
+         --nz-petrol:#0E6E71; --nz-blau:var(--brand,#0051A1);
+         --nz-karte:var(--card,#FFFFFF); --nz-ink:var(--ink,#111); --nz-soft:var(--ink-soft,#444A50);
+         --nz-linie:var(--line,#D0D8E4); --nz-tint:var(--brand-tint,#E1EAF6);
+         position:sticky; top:0; z-index:60; background:var(--nz-grund); color:var(--nz-text);
+         font-size:13px; line-height:1.3; transition:transform .22s ease; }
+  /* Schwarze und weisse Leiste verschwinden beim Herunterscrollen gemeinsam
+     und kommen beim Hochscrollen gemeinsam wieder (Rueckmeldung Mariann
+     Stegmaier, 09.10.2026: vorher kam nur die weisse zurueck). */
+  .netz.weg{ transform:translateY(-100%); }
+  @media (prefers-reduced-motion:reduce){ .netz{ transition:none; } }
+  /* Breite: einheitlich, auch auf Seiten, deren eigenes .wrap schmaler ist
+     (Newsletter, Ausschreibungsradar, Ueber den Hub: 820 px). */
+  .netz .wrap, .ortsleiste .wrap{ max-width:1180px; margin-left:auto; margin-right:auto;
+         padding-left:22px; padding-right:22px; box-sizing:border-box; }
+  @media (max-width:560px){ .netz .wrap, .ortsleiste .wrap{ padding-left:16px; padding-right:16px; } }
+  :root[data-theme="dark"] .netz{ --nz-petrol:#4FC2C4; }
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .netz{ --nz-petrol:#4FC2C4; } }
+  .netz *{ box-sizing:border-box; }
+  /* Breite und Seitenrand kommen von .wrap der jeweiligen Seite - Hubs und
+     Uebersicht setzen den Rand verschieden, die Leiste soll buendig mit dem
+     Inhalt darunter stehen. */
+  .netz-innen{ display:flex; align-items:center; gap:4px; min-height:44px; }
+  .netz a, .netz button{ font:inherit; color:inherit; }
+  .netz a:focus-visible, .netz button:focus-visible{ outline:2px solid var(--nz-gold); outline-offset:2px; border-radius:4px; }
+  .netz-marke{ display:flex; align-items:center; gap:9px; text-decoration:none; padding:8px 14px 8px 0;
+               margin-right:6px; border-right:1px solid #2E3D52; font-weight:700; letter-spacing:.09em; font-size:12.5px; color:#FFF; white-space:nowrap; }
+  .netz-marke img{ width:20px; height:20px; display:block; }
+  .netz-marke b{ color:var(--nz-gold); font-weight:700; }
+  .netz-knopf, .netz-link{ background:none; border:0; cursor:pointer; padding:13px 11px; text-decoration:none;
+               white-space:nowrap; font-weight:700; color:var(--nz-text); }
+  .netz-knopf:hover, .netz-link:hover{ color:#FFF; }
+  .netz-knopf[aria-expanded="true"]{ background:var(--nz-karte); color:var(--nz-ink); border-radius:6px 6px 0 0; }
+  .netz-knopf .pfeil{ display:inline-block; margin-left:5px; font-size:10px; transition:transform .15s; }
+  .netz-knopf[aria-expanded="true"] .pfeil{ transform:rotate(180deg); }
+  .netz-rechts{ margin-left:auto; display:flex; align-items:center; gap:14px; }
+  .netz-sprache{ display:flex; border:1px solid #3A4A60; border-radius:5px; overflow:hidden; font-size:11.5px; font-weight:700; }
+  .netz-sprache a, .netz-sprache span{ padding:3px 8px; text-decoration:none; }
+  .netz-sprache [aria-current]{ background:var(--nz-blau); color:#FFF; }
+  :root[data-theme="dark"] .netz-sprache [aria-current]{ background:#2C5C93; }
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .netz-sprache [aria-current]{ background:#2C5C93; } }
+  .netz-mvf{ color:var(--nz-leise); text-decoration:none; white-space:nowrap; font-size:12px; }
+  .netz-mvf b{ color:var(--nz-text); }
+  .netz-mvf:hover b{ color:#FFF; text-decoration:underline; }
+
+  /* Mega-Menue: eine Ebene, drei Gruppen. Oeffnet per Klick, nie per Hover. */
+  .netz-mega{ position:absolute; left:0; right:0; top:100%; }
+  .netz-mega[hidden]{ display:none; }
+  .netz-mega-karte{ background:var(--nz-karte); color:var(--nz-ink);
+               border:1px solid var(--nz-linie); border-radius:0 0 12px 12px;
+               box-shadow:0 22px 50px -18px rgba(10,20,40,.45); padding:22px 26px 0; }
+  .netz-spalten{ display:grid; grid-template-columns:1.25fr 1fr 1.15fr; gap:30px; }
+  .netz-gruppe h3{ margin:0 0 9px; font-size:11px; letter-spacing:.11em; text-transform:uppercase; color:var(--nz-soft); font-weight:700; }
+  .netz-gruppe ul{ list-style:none; margin:0; padding:0; }
+  .netz-gruppe li a{ display:flex; align-items:center; gap:9px; padding:5px 8px; margin:0 -8px; border-radius:6px;
+               text-decoration:none; color:var(--nz-ink); font-size:14px; line-height:1.3; }
+  .netz-gruppe li a::before{ content:""; flex:0 0 7px; height:7px; border-radius:50%; background:var(--nz-blau); opacity:.55; }
+  .netz-gruppe.krank li a::before{ background:var(--nz-petrol); }
+  .netz-gruppe li a:hover{ background:var(--nz-tint); }
+  .netz-gruppe li a[aria-current]{ background:var(--nz-tint); color:var(--nz-blau); font-weight:700; }
+  .netz-gruppe li a[aria-current]::before{ opacity:1; }
+  .netz-gruppe.krank li a[aria-current]{ color:var(--nz-petrol); }
+  .netz-angebote li a{ align-items:flex-start; padding:7px 8px; }
+  .netz-angebote li a::before{ display:none; }
+  .netz-angebote svg{ flex:0 0 22px; width:22px; height:22px; color:#8A6E28; margin-top:1px; }
+  :root[data-theme="dark"] .netz-angebote svg{ color:var(--nz-gold); }
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .netz-angebote svg{ color:var(--nz-gold); } }
+  .netz-angebote b{ display:block; font-size:14px; }
+  .netz-angebote small{ display:block; font-size:12.5px; color:var(--nz-soft); margin-top:2px; }
+  .netz-fuss{ display:flex; justify-content:space-between; gap:16px; margin-top:16px; padding:13px 0 15px;
+               border-top:1px solid var(--nz-linie); font-size:13.5px; font-weight:700; }
+  .netz-fuss a{ color:var(--nz-blau); text-decoration:none; }
+  .netz-fuss a:hover{ text-decoration:underline; }
+
+  /* Die weisse Leiste des Hubs (bzw. die Sprunglinks der Uebersicht).
+     Klebt oben, verschwindet beim Herunterscrollen und kommt beim
+     Hochscrollen wieder. */
+  .ortsleiste{ position:sticky; top:var(--netz-h,44px); z-index:50; background:var(--card,#fff);
+               border-bottom:1px solid var(--line,#D0D8E4); transition:transform .22s ease; }
+  .ortsleiste.weg{ transform:translateY(calc(-102% - var(--netz-h,44px))); }
+  @media (prefers-reduced-motion:reduce){ .ortsleiste{ transition:none; } }
+  .ortsleiste-innen{ display:flex; align-items:center; gap:6px; min-height:58px; }
+  .ort-name{ display:flex; align-items:center; gap:11px; text-decoration:none; color:var(--ink,#111); margin-right:18px; min-width:0; }
+  .ort-name img{ width:34px; height:34px; flex:0 0 34px; display:block; }
+  .ort-name small{ display:block; font-size:10.5px; letter-spacing:.12em; font-weight:700; color:var(--ink-soft,#444A50); }
+  .ort-name b{ display:block; font-size:14.5px; color:var(--brand,#0051A1); line-height:1.2; }
+  .ort-links{ display:flex; gap:2px; }
+  .ort-links a{ padding:18px 11px 17px; font-size:13.5px; font-weight:700; color:var(--ink-soft,#444A50);
+               text-decoration:none; border-bottom:2px solid transparent; white-space:nowrap; }
+  .ort-links a:hover, .ort-links a[aria-current]{ color:var(--brand,#0051A1); border-bottom-color:var(--brand,#0051A1); }
+  .ort-nl{ margin-left:auto; background:var(--action,#BE9E53); color:var(--on-action,#2A2207); font-weight:700;
+               font-size:13.5px; padding:9px 16px; border-radius:7px; text-decoration:none; white-space:nowrap; }
+  .ort-nl:hover{ background:var(--action-deep,#A5873F); }
+  .ort-menue{ display:none; margin-left:8px; align-items:center; gap:7px; background:none; cursor:pointer;
+               border:1px solid var(--line,#D0D8E4); border-radius:7px; padding:8px 12px;
+               font:inherit; font-size:13.5px; font-weight:700; color:var(--ink,#111); }
+  .ort-menue svg{ width:18px; height:18px; }
+  .netz a:focus-visible, .ortsleiste a:focus-visible, .ort-menue:focus-visible{ outline:2px solid var(--brand,#0051A1); outline-offset:2px; }
+
+  /* Smartphone-Menue: alles untereinander, nichts weiter aufzuklappen. */
+  .netz-handy{ --nz-petrol:#0E6E71; --nz-blau:var(--brand,#0051A1); --nz-ink:var(--ink,#111); --nz-soft:var(--ink-soft,#444A50);
+               --nz-tint:var(--brand-tint,#E1EAF6); --nz-gold:#BE9E53; }
+  :root[data-theme="dark"] .netz-handy{ --nz-petrol:#4FC2C4; }
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .netz-handy{ --nz-petrol:#4FC2C4; } }
+  /* Grund aus der Seitenfarbe: Mit festem Weiss stand im Dunkelmodus helle
+     Schrift auf weissem Grund (Rueckmeldung 09.10.2026). */
+  .netz-handy{ position:fixed; inset:0; z-index:90; background:var(--card,#fff); color:var(--ink,#111);
+               overflow-y:auto; padding:0 0 30px; }
+  .netz-handy[hidden]{ display:none; }
+  .netz-handy-kopf{ position:sticky; top:0; display:flex; justify-content:space-between; align-items:center;
+               padding:12px 18px; background:var(--card,#fff); border-bottom:1px solid var(--line,#D0D8E4); font-weight:700; }
+  .netz-handy-kopf button{ font:inherit; font-size:14px; font-weight:700; background:none; border:1px solid var(--line,#D0D8E4);
+               border-radius:7px; padding:7px 12px; cursor:pointer; color:inherit; }
+  .netz-handy section{ padding:14px 18px 6px; border-bottom:1px solid var(--line-soft,#E3EAF3); }
+  .netz-handy h3{ margin:0 0 6px; font-size:11px; letter-spacing:.11em; text-transform:uppercase; color:var(--ink-soft,#444A50); }
+  .netz-handy .netz-gruppe h3{ margin-top:10px; font-size:10.5px; }
+  .netz-handy ul{ list-style:none; margin:0; padding:0; }
+  .netz-handy li a, .netz-handy .handy-zeile{ display:flex; justify-content:space-between; align-items:center;
+               padding:10px 0; min-height:44px; text-decoration:none; color:var(--ink,#111); font-size:15px; }
+  /* Die Hubliste ist aus dem Mega-Menue geklont; dort stehen Punkt und Name
+     linksbuendig nebeneinander, nicht auf Abstand wie die Zeilen oben. */
+  .netz-handy .netz-gruppe li a{ margin:0; padding:9px 6px; justify-content:flex-start; gap:10px; min-height:42px; }
+  .netz-handy .netz-angebote li a{ align-items:flex-start; }
+  .netz-handy .netz-gruppe li a[aria-current]::after{ content:"✓"; margin-left:auto; color:var(--brand,#0051A1); }
+  .netz-handy .netz-sprache span[aria-current]{ background:var(--brand,#0051A1); color:#FFF; }
+  .netz-handy .netz-sprache a{ color:var(--ink,#111); }
+  .netz-handy .handy-nl{ display:block; text-align:center; margin:16px 18px; background:var(--action,#BE9E53);
+               color:var(--on-action,#2A2207); font-weight:700; padding:13px; border-radius:8px; text-decoration:none; }
+  .netz-handy .handy-unten{ display:flex; flex-wrap:wrap; gap:14px 22px; align-items:center; padding:16px 18px; font-size:13.5px; }
+  .netz-handy .handy-unten a{ color:var(--ink-soft,#444A50); }
+  .netz-handy .netz-sprache{ border-color:var(--line,#D0D8E4); }
+
+  @media (max-width:980px){ .netz-mvf .lang{ display:none; } }
+  @media (max-width:860px){
+    .netz-rechts, .netz-link{ display:none; }
+    .netz-spalten{ grid-template-columns:1fr 1fr; }
+    .netz-angebote{ grid-column:1 / -1; }
+    .ort-links, .ort-nl{ display:none; }
+    .ort-menue{ display:inline-flex; margin-left:auto; }
+    .ortsleiste-innen{ min-height:56px; }
+  }
+  @media (max-width:560px){
+    .netz-mega-karte{ border-radius:0 0 10px 10px; padding:16px 16px 0; max-height:calc(100vh - 60px); overflow-y:auto; }
+    .netz-spalten{ grid-template-columns:1fr; gap:14px; }
+    .netz-marke{ border-right:0; padding-right:4px; letter-spacing:.06em; }
+    .ort-name b{ font-size:13.5px; }
+  }
+  /* Aktionsleiste: befristet, auf allen Seiten der Reihe (seit 09.10.2026,
+     vorher nur auf der Uebersicht). Schliessen gilt fuer diesen Aufruf -
+     bewusst nichts im Speicher des Browsers (keine Cookies versprochen). */
+  .netz-aktion{ background:#F6EEDB; color:#111; border-bottom:1px solid #E3D3A8; font-size:13.5px; line-height:1.35; }
+  :root[data-theme="dark"] .netz-aktion{ background:#2A2414; color:#E9EEF6; border-bottom-color:#4A3E1E; }
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .netz-aktion{ background:#2A2414; color:#E9EEF6; border-bottom-color:#4A3E1E; } }
+  .netz-aktion .wrap{ display:flex; align-items:center; gap:14px; min-height:38px; max-width:1180px; margin:0 auto; padding:0 22px; box-sizing:border-box; }
+  .netz-aktion p{ margin:0; flex:1; max-width:none; }
+  .netz-aktion a{ color:inherit; font-weight:700; text-decoration:none; white-space:nowrap; }
+  .netz-aktion a:hover{ text-decoration:underline; }
+  .netz-aktion button{ background:none; border:0; font:inherit; font-size:18px; line-height:1; padding:6px 8px; cursor:pointer; color:inherit; border-radius:5px; }
+  @media (max-width:560px){ .netz-aktion .wrap{ padding:0 16px; font-size:13px; } }
+  @media print{ .netz, .ortsleiste, .netz-handy, .netz-aktion{ display:none !important; } }
+</style>
+
+<!-- AKTION-START (befristet bis 11.11.2026; netzleiste_einsetzen.py laesst
+     sie nach Ablauf weg, das Skript unten raeumt sie im Browser weg) -->
+<div class="netz-aktion" id="netzAktion" data-ende="2026-11-11T23:59:59+01:00">
+  <div class="wrap">
+    <p><b>Bis 11.11.:</b> 1 von 10 Tickets für den 15. MVF-Fachkongress am 27. November in Berlin gewinnen</p>
+    <a href="https://knowledge-hubs.m-vf.de/gewinnspiel/">Teilnehmen →</a>
+    <button type="button" aria-label="Hinweis schließen">×</button>
+  </div>
+</div>
+<!-- AKTION-ENDE -->
+<nav class="netz" aria-label="Alle Knowledge-Hubs" data-hier="klima.m-vf.de">
+  <div class="netz-innen wrap">
+    <a class="netz-marke" href="https://knowledge-hubs.m-vf.de/" title="Zur Übersicht aller Knowledge-Hubs">
+      <img src="logo/hub-icon.svg" alt="" width="20" height="20">
+      <span>KNOWLEDGE<b>-HUBS</b></span>
+    </a>
+    <button class="netz-knopf" type="button" id="netzKnopf" aria-expanded="false" aria-controls="netzMega">Alle Hubs<span class="pfeil" aria-hidden="true">▼</span></button>
+    <a class="netz-link" href="https://knowledge-hubs.m-vf.de/ueber-die-hubs.html">Über die Hubs</a>
+    <div class="netz-rechts">
+      <div class="netz-sprache" role="group" aria-label="Sprache">
+        <span aria-current="true" lang="de" title="Deutsch" aria-label="Deutsch">DE</span>
+        <a href="https://knowledge-hubs.m-vf.de/en/" lang="en" hreflang="en" aria-label="English" title="English overview of all hubs">EN</a>
+      </div>
+      <a class="netz-mvf" href="https://www.monitor-versorgungsforschung.de/?utm_source=klima-hub&amp;utm_medium=referral&amp;utm_campaign=netzleiste" target="_blank" rel="noopener"><span class="lang">ein Angebot von </span><b>Monitor Versorgungsforschung</b> ↗</a>
+    </div>
+  </div>
+
+  <div class="netz-mega" id="netzMega" hidden>
+    <div class="wrap"><div class="netz-mega-karte">
+      <div class="netz-spalten">
+        <div class="netz-gruppe">
+          <h3>Versorgungsthemen · 13</h3>
+          <ul>
+            <li><a data-domain="wissen.m-vf.de" href="https://wissen.m-vf.de/">Versorgungsforschung</a></li>
+            <li><a data-domain="ki.m-vf.de" href="https://ki.m-vf.de/">Digitalisierung, KI &amp; Gesundheit</a></li>
+            <li><a data-domain="gender.m-vf.de" href="https://gender.m-vf.de/">Geschlechtersensible Medizin</a></li>
+            <li><a data-domain="longevity.m-vf.de" href="https://longevity.m-vf.de/">Gesundes Altern &amp; Longevity</a></li>
+            <li><a data-domain="healthliteracy.m-vf.de" href="https://healthliteracy.m-vf.de/">Gesundheitskompetenz</a></li>
+            <li><a data-domain="klima.m-vf.de" href="https://klima.m-vf.de/">Hitze, Klima &amp; Gesundheit</a></li>
+            <li><a data-domain="impfen.m-vf.de" href="https://impfen.m-vf.de/">Impfen &amp; Prävention</a></li>
+            <li><a data-domain="landmark.m-vf.de" href="https://landmark.m-vf.de/">Landmark-Studien</a></li>
+            <li><a data-domain="ncd.m-vf.de" href="https://ncd.m-vf.de/">NCD/Chronische Krankheiten</a></li>
+            <li><a data-domain="safety.m-vf.de" href="https://safety.m-vf.de/">Patientensicherheit</a></li>
+            <li><a data-domain="pflege.m-vf.de" href="https://pflege.m-vf.de/">Pflege &amp; Langzeitversorgung</a></li>
+            <li><a data-domain="mental.m-vf.de" href="https://mental.m-vf.de/">Psychische Gesundheit</a></li>
+            <li><a data-domain="schlaf.m-vf.de" href="https://schlaf.m-vf.de/">Schlafmedizin</a></li>
+          </ul>
+        </div>
+        <div class="netz-gruppe krank">
+          <h3>Krankheitsgebiete · 4</h3>
+          <ul>
+            <li><a data-domain="adipositas.m-vf.de" href="https://adipositas.m-vf.de/">Adipositas</a></li>
+            <li><a data-domain="diabetes.m-vf.de" href="https://diabetes.m-vf.de/">Diabetes</a></li>
+            <li><a data-domain="kardio.m-vf.de" href="https://kardio.m-vf.de/">Kardiologie</a></li>
+            <li><a data-domain="onkologie.m-vf.de" href="https://onkologie.m-vf.de/">Onkologie</a></li>
+          </ul>
+        </div>
+        <div class="netz-gruppe netz-angebote">
+          <h3>Weitere Angebote</h3>
+          <ul>
+            <li><a href="https://innofonds.m-vf.de/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 19.4 7.5" stroke-width="2.2"/><circle cx="8.4" cy="8.8" r="1.2" fill="currentColor" stroke="none"/><circle cx="15.4" cy="15.2" r="1.2" fill="currentColor" stroke="none"/></svg>
+              <span><b>Innovationsfonds-Wissen</b><small>Projekte und Beschlüsse des GBA-Innovationsfonds</small></span></a></li>
+            <li><a href="https://amnog.m-vf.de/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.6v16.4M7.5 20h9"/><path d="M4 8.6h16"/><path d="M4 8.6 1.6 14h4.8z"/><path d="M20 8.6 17.6 14h4.8z"/></svg>
+              <span><b>AMNOG-Radar</b><small>Nutzenbewertung und Erstattungsbeträge nach Paragraf 35a SGB V</small></span></a></li>
+            <li><a href="https://navigation.m-vf.de/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.6 8.4-2.1 5.1-5.1 2.1 2.1-5.1z"/></svg>
+              <span><b>Navigation im Gesundheitswesen</b><small>Entscheidungswege: wer worüber entscheidet, Schritt für Schritt nach dem Gesetz</small></span></a></li>
+            <li><a href="https://wissen.m-vf.de/ausschreibungen.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><path d="M12 12l6-6"/></svg>
+              <span><b>Ausschreibungsradar</b><small>Offene Förderausschreibungen, zweimal pro Woche aktualisiert</small></span></a></li>
+            <li><a href="https://knowledge-hubs.m-vf.de/curatiohub.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12.5" rx="2"/><path d="M9 7.5V5.5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5.5v2"/><path d="M3 13h18"/></svg>
+              <span><b>CuratioHub</b><small>Jobs in Versorgungsforschung, Public Health und Medizin</small></span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="netz-fuss">
+        <a href="newsletter.html" data-netz-nl>Newsletter dieses Hubs ›</a>
+        <a href="https://knowledge-hubs.m-vf.de/#themen">Zur Übersicht aller Hubs →</a>
+      </div>
+    </div></div>
+  </div>
+</nav>
+<script>
+// Laeuft erst, wenn das Dokument steht: Die weisse Leiste und das
+// Smartphone-Menue folgen erst NACH diesem Baustein.
+(function (los) {
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', los);
+  else los();
+})(function () {
+  var netz = document.querySelector('.netz');
+  if (!netz) return;
+  var hier = netz.getAttribute('data-hier');
+  var knopf = document.getElementById('netzKnopf');
+  var mega = document.getElementById('netzMega');
+
+  // „Hier bin ich": der eigene Hub im Menue.
+  Array.prototype.forEach.call(netz.querySelectorAll('a[data-domain]'), function (a) {
+    if (a.getAttribute('data-domain') === hier) a.setAttribute('aria-current', 'page');
+  });
+
+  var aktion = document.getElementById('netzAktion');
+  if (aktion) {
+    if (new Date() > new Date(aktion.getAttribute('data-ende'))) aktion.remove();
+    else aktion.querySelector('button').addEventListener('click', function () { aktion.remove(); });
+  }
+
+  // Die eigene Seite in der weissen Leiste markieren (Newsletter, Themen &
+  // Quellen ...). Sprunglinks innerhalb der Seite bleiben unmarkiert.
+  Array.prototype.forEach.call(document.querySelectorAll('.ort-links a, .ort-nl'), function (a) {
+    if (!a.hash && a.pathname === location.pathname && a.host === location.host
+        && !/\/$/.test(a.pathname)) a.setAttribute('aria-current', 'page');
+  });
+
+  function zu(fokus) {
+    mega.hidden = true; knopf.setAttribute('aria-expanded', 'false');
+    if (fokus) knopf.focus();
+  }
+  knopf.addEventListener('click', function () {
+    var auf = knopf.getAttribute('aria-expanded') === 'true';
+    if (auf) { zu(false); return; }
+    mega.hidden = false; knopf.setAttribute('aria-expanded', 'true');
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !mega.hidden) zu(true);
+  });
+  document.addEventListener('click', function (e) {
+    if (!mega.hidden && !netz.contains(e.target)) zu(false);
+  });
+  // Ein Link im Menue schliesst es - sonst bliebe es bei einem Sprung
+  // innerhalb derselben Seite (Zur Uebersicht -> #themen) offen stehen.
+  mega.addEventListener('click', function (e) { if (e.target.closest('a')) zu(false); });
+
+  // Beide Leisten: weg beim Herunterscrollen, zurueck beim Hochscrollen.
+  // --netz-h haelt die weisse Leiste unter der schwarzen; --ort-h sagt der
+  // Sprungleiste der Hubs, wie viel Kopf gerade oben klebt.
+  var ort = document.querySelector('.ortsleiste');
+  var wurzel = document.documentElement;
+  var zuletzt = window.scrollY;
+  var setze = function (weg) {
+    var nh = netz.offsetHeight, oh = ort ? ort.offsetHeight : 0;
+    wurzel.style.setProperty('--netz-h', nh + 'px');
+    wurzel.style.setProperty('--ort-h', weg ? '0px' : (nh + oh) + 'px');
+    netz.classList.toggle('weg', weg);
+    if (ort) ort.classList.toggle('weg', weg);
+    if (weg && !mega.hidden) zu(false);
+  };
+  setze(false);
+  window.addEventListener('resize', function () { setze(netz.classList.contains('weg')); });
+  window.addEventListener('scroll', function () {
+    var y = window.scrollY;
+    if (Math.abs(y - zuletzt) < 6) return;
+    setze(y > zuletzt && y > 240);
+    zuletzt = y;
+  }, { passive: true });
+
+  // Smartphone: „Menue" oeffnet eine Seite mit allem. Die Hubliste wird aus
+  // dem Mega-Menue uebernommen, damit sie nur an einer Stelle steht.
+  var menueKnopf = document.getElementById('ortMenue');
+  var handy = document.getElementById('netzHandy');
+  if (menueKnopf && handy) {
+    var platz = handy.querySelector('[data-netz-hubs]');
+    if (platz) Array.prototype.forEach.call(mega.querySelectorAll('.netz-gruppe'), function (g) {
+      platz.appendChild(g.cloneNode(true));
+    });
+    var schliessen = handy.querySelector('[data-netz-zu]');
+    var oeffne = function () { handy.hidden = false; menueKnopf.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; schliessen.focus(); };
+    var schliesse = function () { handy.hidden = true; menueKnopf.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; menueKnopf.focus(); };
+    menueKnopf.addEventListener('click', oeffne);
+    schliessen.addEventListener('click', schliesse);
+    handy.addEventListener('click', function (e) { if (e.target.closest('a')) schliesse(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !handy.hidden) schliesse(); });
+  }
+});
+</script>
+<!-- NETZLEISTE-ENDE -->
+<!-- HUBLEISTE-START (wird von netzleiste_einsetzen.py gefuellt) -->
+<!-- Die weisse Leiste dieses Hubs. Hub-Zeichen und Name fuehren zum Anfang
+     des Hubs; die Wortmarke der Reihe steht nur einmal, in der schwarzen
+     Leiste darueber. Impressum und Datenschutz stehen im Fussbereich - im
+     Menue stehen nur Wege zu Inhalten. -->
+<nav class="ortsleiste" aria-label="Dieser Hub">
+  <div class="ortsleiste-innen wrap">
+    <a class="ort-name" href="./">
+      <img src="logo/hub-icon.svg" alt="" width="34" height="34">
+      <span><small>KNOWLEDGE-HUB</small><b>Hitze, Klima &amp; Gesundheit</b></span>
+    </a>
+    <div class="ort-links">
+      <a href="./#suche">Suche</a>
+      <a href="./#main">Datenbanken</a>
+      <a href="neue-studien.html">Neue Studien</a>
+      <a href="ueber.html">Themen &amp; Quellen</a>
+    </div>
+    <a class="ort-nl" href="newsletter.html">Newsletter</a>
+    <button class="ort-menue" id="ortMenue" type="button" aria-expanded="false" aria-controls="netzHandy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menü</button>
+  </div>
+</nav>
+
+<div class="netz-handy" id="netzHandy" role="dialog" aria-modal="true" aria-label="Menü" hidden>
+  <div class="netz-handy-kopf"><span>Menü</span><button type="button" data-netz-zu>Schließen ✕</button></div>
+  <section>
+    <h3>Dieser Hub</h3>
+    <ul>
+      <li><a href="./#suche">Suche <span aria-hidden="true">›</span></a></li>
+      <li><a href="./#main">Datenbanken <span aria-hidden="true">›</span></a></li>
+      <li><a href="neue-studien.html">Neue Studien <span aria-hidden="true">›</span></a></li>
+      <li><a href="ueber.html">Themen &amp; Quellen <span aria-hidden="true">›</span></a></li>
+    </ul>
+  </section>
+  <section data-netz-hubs><h3>Alle Hubs</h3></section>
+  <section>
+    <h3>Knowledge-Hubs</h3>
+    <ul>
+      <li><a href="https://knowledge-hubs.m-vf.de/ueber-die-hubs.html">Über die Hubs <span aria-hidden="true">›</span></a></li>
+      <li><a href="https://knowledge-hubs.m-vf.de/">Zur Übersicht <span aria-hidden="true">›</span></a></li>
+    </ul>
+  </section>
+  <a class="handy-nl" href="newsletter.html">Newsletter dieses Hubs</a>
+  <div class="handy-unten">
+    <div class="netz-sprache" role="group" aria-label="Sprache"><span aria-current="true" lang="de" aria-label="Deutsch">DE</span><a href="https://knowledge-hubs.m-vf.de/en/" lang="en" hreflang="en" aria-label="English">EN</a></div>
+    <a href="https://www.monitor-versorgungsforschung.de/?utm_source=klima-hub&amp;utm_medium=referral&amp;utm_campaign=netzleiste" target="_blank" rel="noopener">ein Angebot von Monitor Versorgungsforschung ↗</a>
+    <a href="https://knowledge-hubs.m-vf.de/impressum.html">Impressum</a>
+    <a href="https://knowledge-hubs.m-vf.de/datenschutz.html">Datenschutz</a>
+  </div>
+</div>
+<!-- HUBLEISTE-ENDE -->
+<header class="top">
+  <div class="wrap kopf-oben">
+    <div>
+      <p class="eyebrow">Knowledge-Hub Versorgungsforschung</p>
+      <h1>Zulassungs-/DiGA-Radar</h1>
+      <!-- Dieser Absatz beschreibt, was die Seite tut. Wer eine Stufe
+           hinzufuegt und ihn nicht mitaendert, laesst die Seite ueber sich
+           selbst etwas Falsches sagen - am 22.10.2026 stand hier noch
+           "zweierlei", als es laengst fuenf Stufen waren. -->
+      <p class="standfirst">Vom Antrag bis zur Erstattung: Diese Seite
+      begleitet ein Arzneimittel über das ganze Verfahren und sortiert
+      jeden Schritt nach den Themengebieten der Knowledge-Hubs.</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- Nutzen und Weg NEBENEINANDER (Entwurf D, 23.10.2026). Nicht
+       uebereinander: Gestapelt waere es zwar beides, aber nicht
+       gleichzeitig - wer den Nutzen liest, haette die Strecke noch nicht
+       gesehen. Nebeneinander ist der Kopf sogar kuerzer als die Strecke
+       allein, weil die Saetze den Platz links davon fuellen. -->
+  <div class="paar">
+    <div class="nutzen">
+      <div><b>Monate früher wissen</b><p>Laufende Zulassungsverfahren acht
+        bis vierzehn Monate vor einer möglichen Zulassung, und was die
+        US-Behörde FDA schon zugelassen hat.</p></div>
+      <div><b>Nur Ihr Fachgebiet</b><p>Jeder Eintrag ist einem Themengebiet
+        zugeordnet. Kein anderes offenes Angebot sortiert Zulassungen nach
+        Diabetes, Onkologie oder Psychischer Gesundheit.</p></div>
+      <div><b>Auf Deutsch, mit Beleg</b><p>Ein Satz je Eintrag, der sagt,
+        wogegen das Mittel wirken soll, und ein Link auf die Quelle, bei den
+        Anträgen dazu die Studien zum Wirkstoff.</p></div>
+    </div>
+    <div id="wegFeld"></div>
+  </div>
+
+  <p class="stand" id="stand"></p>
+
+
+
+  <!-- Die Sprungliste der Gebiete ist entfallen. Sie fuehrte zu Abschnitten,
+       die es nicht mehr gibt: Seit dem 22.10.2026 erscheint jeder Eintrag
+       genau EINMAL, und das Themengebiet ist ein Filter, keine Gliederung. -->
+  <div class="filter">
+    <div class="filter-zeile">
+      <span class="filter-kopf">Themengebiet</span>
+      <div class="chips" id="gebietChips"></div>
+    </div>
+  </div>
+
+  <!-- Zwei Spalten, strikt getrennt: links Arzneimittel, rechts DiGA. Ein
+       Arzneimittel wird zugelassen, eine DiGA wird in ein Verzeichnis
+       aufgenommen - das sind zwei Verfahren, zwei Rechtsgrundlagen und zwei
+       Fragen. In einer Liste gemischt muss der Leser jede Zeile einzeln
+       einordnen; nebeneinander beantwortet die Anordnung es vorweg. -->
+
+  <!-- Der Zeitstrahl steht VOR den Saeulen: Was noch nicht da ist,
+       beantwortet eine andere Frage als das, was gerade kam - und es ist
+       die Frage, die weiter traegt. Leer bleibt er nie ganz: In der
+       EMA-Liste stehen staendig rund sechzig Verfahren. -->
+  <section class="strahl" id="strahl" hidden>
+    <div class="strahl-kopf">
+      <h2 id="kopfStrahl">In Prüfung bei der EMA</h2>
+      <span class="saeule-zahl" id="strahlZahl"></span>
+    </div>
+    <p class="saeule-hinweis" id="strahlHinweis"></p>
+    <div class="chips" id="strahlChips"></div>
+    <div class="strahl-achse" id="strahlAchse"></div>
+    <div class="strahl-bahnen" id="strahlBahnen"></div>
+    <p class="strahl-fuss">Das gestreifte Feld ist <b>keine Zusage</b>: Die
+      EMA nennt kein Zieldatum. Es zeigt die Spanne, in der das Gutachten
+      nach heutiger Erfahrung fällt, gemessen am 22.10.2026 lagen
+      89&nbsp;% der damaligen Gutachten sechs Monate zuvor schon in der
+      Antragsliste. <b>Ein Antrag kann zurückgezogen oder abgelehnt
+      werden.</b></p>
+  </section>
+
+  <div class="saeulen">
+    <section class="saeule" id="saeuleArznei" aria-labelledby="kopfArznei"></section>
+    <section class="saeule" id="saeuleDiga" aria-labelledby="kopfDiga"></section>
+  </div>
+
+  <!-- Unter den Listen, zusammengefaltet. Aufgeklappt steht
+       dasselbe wie vorher - nur nicht mehr vor dem ersten
+       Eintrag. -->
+  <details class="erklaerung" id="erklaerung">
+    <summary>Was die Marken bedeuten und woher die Angaben stammen</summary>
+    <div class="erklaerung-inhalt">
+            <p class="quellen">Welche Arzneimittel neu auf den Markt kommen, und welche
+      als Nächstes kommen. Diese Seite sortiert fünferlei nach den Themengebieten
+      der Knowledge-Hubs. Aus der täglich ausgewerteten Arzneimitteltabelle der
+      <b>Europäischen Arzneimittel-Agentur</b>: <b>erteilte Zulassungen</b> und
+      <b>Empfehlungen des CHMP</b>, die der Zulassung rund zwei Monate vorausgehen.
+      Aus deren monatlicher Antragsliste die <b>Verfahren, die gerade laufen</b>.
+      acht bis vierzehn Monate vor einer möglichen Zulassung, auf einem Zeitstrahl
+      samt den Studien zum Wirkstoff. Dazu die <b>Erstzulassungen der US-Behörde
+      FDA</b>, die der europäischen oft vorausgehen, und die <b>digitalen
+      Gesundheitsanwendungen</b>, die das BfArM neu in sein Verzeichnis aufnimmt
+      oder daraus streicht.
+      Jeder Eintrag trägt einen deutschen Satz dazu, wogegen das Mittel wirken soll.</p>
+      <div class="stufen">
+    <p><b class="stufe-marke stufe-zulassung">Zugelassen</b> Die Europäische
+      Kommission hat die Zulassung erteilt; das Mittel darf in Verkehr gebracht
+      werden. Gezeigt wird ein Fenster von 180 Tagen; was in den letzten sieben Tagen dazukam, ist eigens gekennzeichnet.</p>
+    <p><b class="stufe-marke stufe-diga">Aufgenommen</b> Eine digitale
+      Gesundheitsanwendung (DiGA) ist in das Verzeichnis erstattungsfähiger
+      Anwendungen des BfArM aufgenommen worden, vorläufig zur Erprobung oder
+      dauerhaft, und damit auf Rezept erstattungsfähig.
+      <b class="stufe-marke stufe-weg">Gestrichen</b> heißt umgekehrt: aus dem
+      Verzeichnis entfernt, also nicht mehr erstattungsfähig.</p>
+    <p><b class="stufe-marke stufe-gutachten">Empfohlen</b> Der Ausschuss für
+      Humanarzneimittel (CHMP) hat eine Zulassung empfohlen. <b>Die Kommission
+      hat noch nicht entschieden</b>. Zwischen Empfehlung und Beschluss liegen
+      typischerweise rund zwei Monate.</p>
+    <!-- Die Einschraenkung ist kein Kleingedrucktes, sondern der Kern dieser
+         Stufe: Wer eine FDA-Zulassung fuer eine europaeische nimmt, zieht aus
+         dieser Seite einen falschen Schluss - und die Seite hat ihn ihm
+         nahegelegt. Darum steht sie im selben Absatz wie die Marke. -->
+    <p><b class="stufe-marke stufe-fda">FDA zugelassen</b> Die
+      US-Arzneimittelbehörde FDA hat einen neuen Wirkstoff erstmals zugelassen.
+      <b>Das ist keine europäische Zulassung</b> und sagt nichts darüber, ob
+      das Mittel in Deutschland verfügbar oder erstattungsfähig ist, oft
+      liegt der europäische Antrag noch beim CHMP. Steht statt der Indikation
+      ein Hinweis, ist der Beipackzettel noch nicht veröffentlicht; solche
+      Einträge erscheinen nur unter „Alle" und keinem Themengebiet, weil ohne
+      Anwendungsgebiet keine Zuordnung möglich ist.</p>
+  </div>
+      <p class="quellen">Ausgewertet wird die Arzneimitteltabelle der
+    <b>Europäischen Arzneimittel-Agentur</b> (EMA), die dort nächtlich
+    aktualisiert wird. Sie führt die zentral in der EU zugelassenen
+    Humanarzneimittel. <b>National zugelassene Arzneimittel des BfArM sind
+    nicht enthalten</b>: sie sind maschinell nicht abrufbar; es sind
+    überwiegend Generika. Maßgeblich ist stets der Beschluss selbst, verlinkt
+    auf der Seite der EMA.</p>
+      <p class="quellen">Die <b>digitalen Gesundheitsanwendungen</b> stammen aus
+    den quartalsweisen <b>Bekanntmachungen des BfArM</b> zum Verzeichnis nach
+    § 139e SGB V. Sie nennen Bezeichnung, DiGA-ID, Datum und Hersteller.
+    <b>kein Anwendungsgebiet</b>; die Zuordnung zu einem Themengebiet folgt
+    deshalb dem Namen der Anwendung. Das vollständige Verzeichnis mit
+    Indikation und Preis steht beim BfArM.</p>
+    </div>
+  </details>
+
+</main>
+
+<!-- FUSSLEISTE-START (wird von netzleiste_einsetzen.py gefuellt) -->
+<style>
+  /* Volle Breite auch dann, wenn der Fuss in einem schmalen Container steht
+     (Innofonds): die Flaeche reicht per Schatten bis an den Rand. */
+  footer.nf{ background:#14202E; color:#C3CFDD; box-shadow:0 0 0 100vmax #14202E; clip-path:inset(0 -100vmax);
+             border-top:0; margin-top:44px; font-size:14px; }
+  footer.nf > .wrap, footer.nf{ padding-top:26px; padding-bottom:30px; }
+  /* Breite wie die Leiste oben, auch wo die Seite selbst schmaler ist (820 px). */
+  footer.nf > .wrap{ max-width:1180px; margin-left:auto; margin-right:auto; padding-left:22px; padding-right:22px; box-sizing:border-box; }
+  footer.nf p, footer.nf .attrib, footer.nf .stand{ color:#C3CFDD; }
+  footer.nf a{ color:#9CC6F4; }
+  footer.nf strong, footer.nf b{ color:#FFFFFF; }
+  footer.nf details{ background:#1B2A3C; border:1px solid #2E3D52; border-radius:6px; margin-top:8px; }
+  footer.nf summary{ color:#E3EAF3; cursor:pointer; padding:10px 13px; font-weight:700; }
+  footer.nf .legal-body{ color:#C3CFDD; padding:6px 14px 12px; font-size:12.5px; line-height:1.55; }
+  footer.nf .legal-body h4{ color:#FFFFFF; }
+  .nf-kopf{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px 24px; margin-bottom:6px; }
+  .nf-absender{ display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; text-decoration:none !important; }
+  .nf-absender span{ font-size:12px; letter-spacing:.06em; color:#9FB0C4; }
+  .nf-absender img{ width:150px; height:auto; display:block; }
+  .nf-absender small{ color:#9FB0C4; font-size:13px; }
+  /* margin/padding/max-width zuruecksetzen: Innofonds stylt jedes <nav> pauschal. */
+  .nf-links{ display:flex; flex-wrap:wrap; gap:8px 20px; font-weight:700; margin:0; padding:0; max-width:none; }
+  footer.nf .nf-links a{ color:#E3EAF3; text-decoration:none; }
+  footer.nf .nf-links a:hover{ text-decoration:underline; }
+  footer.nf .nf-links .nf-mail{ font-weight:400; color:#C3CFDD; }
+  footer.nf .nf-links .nf-mail a{ color:#9CC6F4; font-weight:700; }
+</style>
+<footer class="nf">
+  <div class="wrap">
+<div class="nf-kopf">
+  <a class="nf-absender" href="https://www.monitor-versorgungsforschung.de/?utm_source=klima-hub&amp;utm_medium=referral&amp;utm_campaign=fuss" target="_blank" rel="noopener">
+    <span>Ein Angebot von</span>
+    <img src="logo/mvf-logo-negativ.png" width="1236" height="327" alt="Monitor Versorgungsforschung">
+    <small>· eRelation AG – Content in Health</small>
+  </a>
+  <nav class="nf-links" aria-label="Rechtliches">
+    <a href="https://knowledge-hubs.m-vf.de/impressum.html">Impressum</a>
+    <a href="https://knowledge-hubs.m-vf.de/datenschutz.html">Datenschutz</a>
+    <span class="nf-mail">Kontakt: <a href="mailto:info@m-vf.de">info@m-vf.de</a></span>
+  </nav>
+</div>
+  </div>
+</footer>
+<!-- FUSSLEISTE-ENDE -->
+
+<script>
+// === ZULASSUNGEN-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
+const ZUL_STAND = "";
+const ZULASSUNGEN = [];
+// === ZULASSUNGEN-BLOCK-ENDE ===
+
+// Gezeichnet wird im Browser, damit die Seite auch dann stimmt, wenn der
+// naechtliche Lauf ausfaellt: Eine Zulassung laeuft nicht ab, es gibt hier
+// also nichts nachzurechnen - aber die Zahlen im Kopf, die Zeitbloecke und
+// die Filter entstehen aus denselben Daten wie die Listen und koennen nicht
+// auseinander laufen.
+//
+// **Aufbau seit dem 22.10.2026: zwei Saeulen, nach Zeit gegliedert.**
+// Davor war die Seite nach Themengebieten gegliedert, jedes als eigener
+// Abschnitt untereinander, und "Alle" stand obendrueber. Weil ein Mittel in
+// mehreren Gebieten stehen darf, ergaben 81 Eintraege **153 Karten auf rund
+// 28.000 Pixeln** - dieselbe Zulassung bis zu dreimal. Jetzt erscheint jeder
+// Eintrag genau einmal, das Gebiet ist ein Filter, und gegliedert wird nach
+// dem, wonach gefragt wird: wie neu es ist.
+(function(){
+  const heute = new Date(); heute.setHours(0,0,0,0);
+  const arznei = document.getElementById('saeuleArznei');
+  const diga = document.getElementById('saeuleDiga');
+  const chips = document.getElementById('gebietChips');
+  const stand = document.getElementById('stand');
+  if(!arznei || !diga) return;
+
+  // Entdoppelt ueber `nummer`, nicht ueber die Adresse: Alle DiGA zeigen auf
+  // dasselbe Verzeichnis, ueber die Adresse entdoppelt wurden aus fuenf
+  // Eintraegen stillschweigend einer.
+  const gesehen = new Set();
+  const alle = [];
+  ZULASSUNGEN.forEach(g => (g.eintraege || []).forEach(e => {
+    const schluessel = e.nummer || (e.name + '|' + e.datum);
+    if(gesehen.has(schluessel)) return;
+    gesehen.add(schluessel);
+    // Das Gebiet gehoert an den Eintrag, nicht an die Gruppe: Es wird
+    // gefiltert, nicht mehr als Ueberschrift gebraucht. `ohne-hub` ist kein
+    // Gebiet, sondern der Durchgang fuer Eintraege ohne Anwendungsgebiet.
+    e.gebiete = ZULASSUNGEN
+      .filter(x => x.slug !== 'ohne-hub'
+                && (x.eintraege || []).some(y => (y.nummer || y.name) === schluessel))
+      .map(x => ({slug:x.slug, name:x.name}));
+    alle.push(e);
+  }));
+  alle.sort((x, y) => (y.datum || '').localeCompare(x.datum || ''));
+
+  const tage = e => {
+    const d = new Date(e.datum + 'T00:00:00');
+    return isNaN(d) ? 99999 : Math.floor((heute - d) / 86400000);
+  };
+  // **Im Browser gerechnet, nicht beim Lauf.** Zwischen dem naechtlichen Lauf
+  // und dem Seitenaufruf koennen Stunden liegen, und "heute" waere dann
+  // morgen falsch.
+  const frischWort = e => { const t = tage(e);
+    return t <= 0 ? 'heute' : t === 1 ? 'gestern' : t <= 7 ? 'diese Woche' : ''; };
+
+  const istArznei = e => String(e.stufe).indexOf('diga') !== 0;
+
+  // **Die Marke nennt Art UND Behoerde.** "Zugelassen" allein beantwortet die
+  // Frage nicht, die ein Leser an diese Seite hat - eine FDA-Zulassung liest
+  // sich auf einer deutschen Seite sonst als europaeische.
+  const marken = {
+    'zulassung':       ['stufe-zulassung', 'EU zugelassen'],
+    'gutachten':       ['stufe-gutachten', 'EU empfohlen'],
+    'fda':             ['stufe-fda', 'FDA zugelassen'],
+    'fda-wartet':      ['stufe-fda', 'FDA zugelassen'],
+    'diga':            ['stufe-diga', 'Aufgenommen'],
+    'diga-streichung': ['stufe-weg', 'Gestrichen']
+  };
+
+  // Die FDA liefert Namen in Versalien ("JUVMO", "TAVAPADON"), die EMA
+  // gemischt ("Kizfizo", "temozolomide"). Nebeneinander schreit das eine und
+  // fluestert das andere. Angeglichen wird nur, wo WIRKLICH alles gross
+  // steht - "ACTICORE1" und Abkuerzungen in gemischten Namen bleiben.
+  const hubsch = w => {
+    w = String(w || '').trim();
+    if(!w || w !== w.toUpperCase()) return w;
+    return w.split(/(\s+|[-\/;])/).map(t =>
+      (t.length > 3 && /^[A-Za-zÄÖÜäöüß]+$/.test(t))
+        ? t.charAt(0) + t.slice(1).toLowerCase() : t).join('');
+  };
+
+  function karte(e){
+    const d = new Date(e.datum + 'T00:00:00');
+    const datum = isNaN(d) ? e.datum : d.toLocaleDateString('de-DE',
+      {day:'2-digit', month:'2-digit', year:'numeric'});
+    const mk = marken[e.stufe] || marken['zulassung'];
+    const f = frischWort(e);
+    const li = document.createElement('li');
+    if(tage(e) <= 7) li.className = 'frisch';
+    li.innerHTML =
+      '<a class="los-titel" href="' + e.url + '" target="_blank" rel="noopener">'
+        + hubsch(e.name) + '</a>'
+      + (e.wirkstoff ? ' <span class="wirkstoff">' + hubsch(e.wirkstoff) + '</span>' : '')
+      // Fehlt der Satz - weil der Torwaechter ihn entfernt hat -, steht das
+      // Therapiegebiet da. Bei einer FDA-Zulassung ohne Beipackzettel steht,
+      // warum: Eine leere Zeile saehe aus wie ein Fehler, ist aber keiner.
+      + '<div class="los-satz' + (e.stufe === 'fda-wartet' ? ' los-wartet' : '') + '">'
+        + (e.stufe === 'fda-wartet'
+            ? 'Die Indikation liegt noch nicht vor \u2014 der Beipackzettel wird '
+              + 'nach seiner Ver\u00f6ffentlichung nachgetragen.'
+            : (e.satz || e.gebiet_mesh || '')) + '</div>'
+      + '<div class="los-meta">'
+        + '<span class="stufe-marke ' + mk[0] + '">' + mk[1] + '</span>'
+        + (f ? '<span class="neu" data-stufe="hoch">' + f + '</span>' : '')
+        + '<span>' + datum + '</span>'
+        + (e.atc ? '<span>ATC ' + e.atc + '</span>' : '')
+        + (e.gebiete || []).map(g => '<span class="geb">' + g.name + '</span>').join('')
+        + (e.inhaber ? '<span>\u00b7 ' + e.inhaber + '</span>' : '')
+        + (e.kennzeichen || []).map(k => '<span class="kenn">' + k + '</span>').join('')
+      + '</div>';
+    return li;
+  }
+
+  // Drei Zeitbloecke. Der dritte steht zugeklappt da: Was laenger als einen
+  // Monat zurueckliegt, ist noch gueltig - aber keine Nachricht mehr, und es
+  // soll dem im Weg stehen, der fragt "was ist neu".
+  const BLOECKE = [
+    {name:'Neu \u2014 diese Woche', von:-9999, bis:7,    offen:true,  jetzt:true},
+    {name:'Diesen Monat',           von:7,     bis:31,   offen:true,  jetzt:false},
+    {name:'\u00c4lter',             von:31,    bis:9999, offen:false, jetzt:false}
+  ];
+
+  function saeuleBauen(ziel, titel, kopfId, eintraege, leertext, hinweis){
+    ziel.innerHTML = '';
+    const kopf = document.createElement('div');
+    kopf.className = 'saeule-kopf';
+    const frisch = eintraege.filter(e => tage(e) <= 7).length;
+    kopf.innerHTML = '<h2 id="' + kopfId + '">' + titel + '</h2>'
+      + '<span class="saeule-zahl">' + eintraege.length + '</span>'
+      + (frisch ? '<span class="saeule-neu">' + frisch + ' neu</span>' : '');
+    ziel.appendChild(kopf);
+    if(hinweis){
+      const h = document.createElement('p');
+      h.className = 'saeule-hinweis';
+      h.innerHTML = hinweis;
+      ziel.appendChild(h);
+    }
+
+    if(!eintraege.length){
+      const leer = document.createElement('p');
+      leer.className = 'leer';
+      leer.textContent = leertext;
+      ziel.appendChild(leer);
+      return;
+    }
+
+    BLOECKE.forEach(b => {
+      const drin = eintraege.filter(e => tage(e) > b.von && tage(e) <= b.bis);
+      if(!drin.length) return;
+      const liste = document.createElement('ul');
+      liste.className = 'los';
+      drin.forEach(e => liste.appendChild(karte(e)));
+
+      const block = document.createElement('section');
+      block.className = 'zeit' + (b.jetzt ? ' jetzt' : '');
+      if(b.offen){
+        block.innerHTML = '<div class="zeit-kopf"><h3>' + b.name + '</h3>'
+          + '<span class="zeit-zahl">' + drin.length + '</span></div>';
+        block.appendChild(liste);
+      } else {
+        const d = document.createElement('details');
+        d.innerHTML = '<summary>' + b.name + ' \u2014 ' + drin.length
+          + (drin.length === 1 ? ' Eintrag' : ' Eintr\u00e4ge') + ' anzeigen</summary>';
+        d.appendChild(liste);
+        block.appendChild(d);
+      }
+      ziel.appendChild(block);
+    });
+  }
+
+  // Die Gebiete aus den Daten, nicht aus einer Liste im Code: Kommt ein Hub
+  // dazu, steht er von selbst da.
+  const gebiete = ZULASSUNGEN.filter(g => g.slug !== 'ohne-hub'
+                                       && (g.eintraege || []).length)
+    .map(g => ({slug:g.slug, name:g.name}));
+
+  // ---- Die fuenf Datenstroeme ---------------------------------------
+  // In der Reihenfolge des VERFAHRENS, nicht nach Groesse: Wer wissen will,
+  // was kommt, liest von links; wer wissen will, was da ist, von rechts.
+  // Die Reihenfolge ist selbst eine Aussage.
+  const STROEME = [
+    {id:'antrag',    klasse:'s-antrag',    name:'In Prüfung',
+     vs:'8–14 Monate vorher', pass:e => e.stufe === 'antrag'},
+    {id:'gutachten', klasse:'s-gutachten', name:'CHMP empfohlen',
+     vs:'rund 2 Monate vorher',    pass:e => e.stufe === 'gutachten'},
+    {id:'zulassung', klasse:'s-zulassung', name:'EU zugelassen',
+     vs:'auf dem Markt',           pass:e => e.stufe === 'zulassung'},
+    {id:'fda',       klasse:'s-fda',       name:'FDA zugelassen',
+     vs:'USA',  pass:e => String(e.stufe).indexOf('fda') === 0},
+    {id:'diga',      klasse:'s-diga',      name:'DiGA',
+     vs:'auf Rezept', pass:e => String(e.stufe).indexOf('diga') === 0}
+  ];
+  const strom = id => STROEME.find(s => s.id === id);
+  let gewaehlterStrom = 'alle';
+  // **Der Hub waehlt sein Gebiet ueber `?gebiet=` vor.** Die Hinweiskarte in
+  // den fuenfzehn Hubs verwies bis zum 22.10.2026 auf `#<slug>` - einen
+  // Anker, den der Umbau ersatzlos entfernt hat, weil es die Abschnitte je
+  // Gebiet nicht mehr gibt. Ein Link, der ins Leere faehrt, ist schlimmer
+  // als keiner: Er sieht aus, als habe die Seite nichts zu dem Thema.
+  //
+  // Geprueft wird gegen die vorhandenen Gebiete, nicht blind uebernommen -
+  // der Wert kommt aus der Adresszeile und darf nichts erzwingen, was es
+  // nicht gibt.
+  let gewaehlt = 'alle';
+  try {
+    const wunsch = new URLSearchParams(location.search).get('gebiet');
+    if(wunsch && ZULASSUNGEN.some(g => g.slug === wunsch && g.slug !== 'ohne-hub')){
+      gewaehlt = wunsch;
+    }
+  } catch(e){ /* alte Browser ohne URLSearchParams: dann eben "alle" */ }
+
+  function imGebiet(e){
+    return gewaehlt === 'alle'
+      || (e.gebiete || []).some(g => g.slug === gewaehlt);
+  }
+  function imStrom(e){
+    return gewaehlterStrom === 'alle' || strom(gewaehlterStrom).pass(e);
+  }
+  function passt(e){ return imGebiet(e) && imStrom(e); }
+
+  // **Jede Achse zaehlt in der jeweils ANDEREN.** Die Strecke zeigt, was es
+  // im gewaehlten Themengebiet gibt; die Gebietsknoepfe zeigen, was es im
+  // gewaehlten Strom gibt. Zaehlte eine Achse sich selbst mit, stuenden nach
+  // dem ersten Klick ueberall Nullen - und man kaeme aus dem Filter nicht
+  // mehr heraus, ohne zu raten, wo noch etwas ist.
+  function wegZeichnen(){
+    const feld = document.getElementById('wegFeld');
+    if(!feld) return;
+    const n = id => alle.filter(e => imGebiet(e) && strom(id).pass(e)).length;
+    const usa = alle.filter(e => imGebiet(e) && e.stufe === 'antrag'
+                               && e.usa).length;
+
+    const station = id => {
+      const s = strom(id);
+      return '<button type="button" class="station ' + s.klasse
+        + '" data-strom="' + id + '" aria-pressed="'
+        + (gewaehlterStrom === id) + '">'
+        + '<span class="zahl">' + n(id) + '</span>'
+        + '<span class="nm">' + s.name + '</span>'
+        + '<span class="vs">' + s.vs + '</span></button>';
+    };
+    const rand = (id, klasse, text) => {
+      const s = strom(id);
+      return '<button type="button" class="weg-rand ' + klasse + ' '
+        + s.klasse + '" data-strom="' + id + '" aria-pressed="'
+        + (gewaehlterStrom === id) + '">'
+        + '<span class="zahl">' + n(id) + '</span>'
+        + '<span class="tx">' + text + '</span></button>';
+    };
+
+    feld.innerHTML = '<div class="weg">'
+      + rand('fda', 'weg-oben',
+          '<b>In den USA bereits zugelassen.</b> Die FDA entscheidet oft '
+          + 'früher' + (usa ? '; <b>' + usa + '</b> davon stehen in der EU '
+            + 'noch im Verfahren' : '') + '.')
+      + '<div class="weg-zeile">' + station('antrag')
+        + '<div class="pfeil" aria-hidden="true">→</div>'
+        + station('gutachten')
+        + '<div class="pfeil" aria-hidden="true">→</div>'
+        + station('zulassung') + '</div>'
+      + '<div class="weg-achse"><span>Antrag bei der EMA</span>'
+        + '<span>Beschluss der Kommission</span></div>'
+      + rand('diga', 'weg-unten',
+          '<b>Digitale Gesundheitsanwendungen.</b> Kein Arzneimittel, '
+          + 'sondern ein Medizinprodukt im Verzeichnis nach § 139e SGB V '
+          + 'eigenes Verfahren.')
+      + (gewaehlterStrom !== 'alle'
+         ? '<div class="weg-zurueck"><button type="button" data-strom="alle">'
+           + 'alle fünf wieder anzeigen</button></div>' : '')
+      + '</div>';
+
+    feld.querySelectorAll('[data-strom]').forEach(b => b.onclick = () => {
+      // Ein zweiter Klick auf denselben Strom hebt die Wahl auf. Ohne das
+      // muesste der Leser den Rueckweg suchen, den es nur gibt, solange
+      // etwas gewaehlt ist.
+      gewaehlterStrom = (b.dataset.strom === gewaehlterStrom)
+        ? 'alle' : b.dataset.strom;
+      zeichnen();
+    });
+  }
+
+  // ---- Zeitstrahl der laufenden Antraege ------------------------------
+  // **Gerechnet wird in Monaten seit dem fruehesten Antrag**, nicht in
+  // Pixeln: Die Achse muss bei jeder Breite dieselbe Aussage machen, und
+  // ein Prozentwert tut das, eine Pixelzahl nicht.
+  const SPANNE = [9, 14];   // Monate bis zum Gutachten, gemessen
+  const monate = (von, bis) =>
+    (bis.getFullYear() - von.getFullYear()) * 12
+    + (bis.getMonth() - von.getMonth())
+    + (bis.getDate() - von.getDate()) / 30.4;
+
+  function strahlZeichnen(antraege){
+    const kasten = document.getElementById('strahl');
+    if(!kasten) return;
+    const bahnen = document.getElementById('strahlBahnen');
+    const achse = document.getElementById('strahlAchse');
+    const zahl = document.getElementById('strahlZahl');
+    const hinweis = document.getElementById('strahlHinweis');
+    if(!antraege.length){ kasten.hidden = true; return; }
+    kasten.hidden = false;
+
+    const start = antraege.map(e => new Date(e.datum + 'T00:00:00'))
+      .filter(d => !isNaN(d));
+    const frueh = new Date(Math.min.apply(null, start));
+    // Das Ende der Achse: der spaeteste Antrag plus die obere Spanne.
+    const spaet = new Date(Math.max.apply(null, start));
+    const ende = new Date(spaet); ende.setMonth(ende.getMonth() + SPANNE[1]);
+    const gesamt = Math.max(monate(frueh, ende), 1);
+    const pos = d => Math.max(0, Math.min(100, monate(frueh, d) / gesamt * 100));
+
+    zahl.textContent = antraege.length;
+    const mitStudien = antraege.filter(e => (e.studien || []).length).length;
+    const schonUsa = antraege.filter(e => e.usa).length;
+    hinweis.innerHTML = 'Zulassungsanträge, die bei der Europäischen '
+      + 'Arzneimittel-Agentur gerade geprüft werden, der früheste '
+      + 'Zeitpunkt, den eine offene Quelle hergibt. Generika und Biosimilars '
+      + 'sind nicht dabei. Zu ' + mitStudien + ' von ' + antraege.length
+      + ' liegen Studien vor'
+      + (schonUsa ? '; <b>' + schonUsa + ' sind in den USA bereits '
+         + 'zugelassen</b>' : '')
+      + '.'
+      + (gewaehlt === 'alle'
+         ? ' Wählen Sie ein Themengebiet, um die Studientitel zu sehen.'
+         : '');
+
+    // Jahresmarken plus "heute".
+    achse.innerHTML = '';
+    const marke = (d, text, klasse) => {
+      const sp = document.createElement('span');
+      sp.style.left = pos(d) + '%';
+      sp.textContent = text;
+      if(klasse) sp.className = klasse;
+      achse.appendChild(sp);
+    };
+    // Auf dem Telefon nur Jahresmarken: Halbjahresmarken stehen dort so eng,
+    // dass "heute" in die naechste hineinlaeuft.
+    const takte = window.innerWidth < 620 ? [0] : [0, 6];
+    for(let j = frueh.getFullYear(); j <= ende.getFullYear(); j++){
+      for(const m of takte){
+        const d = new Date(j, m, 1);
+        if(d >= frueh && d <= ende){
+          marke(d, d.toLocaleDateString('de-DE',
+            {month:'short', year:'2-digit'}));
+        }
+      }
+    }
+    marke(heute, 'heute', 'heute');
+
+    // Ein durchgehender Strich fuer heute, ueber alle Bahnen. Ohne ihn muss
+    // der Leser jede Zeile einzeln gegen die Achse oben halten.
+    // **Der Strich muss in derselben Spalte liegen wie die Balken.** Ein
+    // Prozentwert auf dem Behaelter bezieht sich auf dessen ganze Breite und
+    // haette den Strich um die Namensspalte verschoben. Die Huelle traegt
+    // deshalb dasselbe Raster wie eine Bahn und laesst die erste Spalte leer.
+    bahnen.innerHTML =
+      '<div class="strahl-heute-huelle" aria-hidden="true"><div></div>'
+      + '<div><div class="strahl-heute" style="left:' + pos(heute)
+      + '%"></div></div></div>';
+    antraege.forEach(e => {
+      const d = new Date(e.datum + 'T00:00:00');
+      if(isNaN(d)) return;
+      const bis1 = new Date(d); bis1.setMonth(bis1.getMonth() + SPANNE[0]);
+      const bis2 = new Date(d); bis2.setMonth(bis2.getMonth() + SPANNE[1]);
+      const a0 = pos(d), aHeute = pos(heute), b1 = pos(bis1), b2 = pos(bis2);
+
+      const reihe = document.createElement('div');
+      reihe.className = 'bahn';
+      const geb = (e.gebiete || []).map(g => g.name).join(', ');
+      reihe.innerHTML =
+        '<div class="bahn-name"><b>' + hubsch(e.name) + '</b>'
+        + '<span class="was">' + (geb || 'kein Themengebiet') + '</span></div>'
+        + '<div class="bahn-feld">'
+          // **Der Balken laeuft vom Antrag bis zum Beginn der Spanne**, also
+          // immer neun Monate. Der erste Entwurf liess ihn bei "heute" enden;
+          // bei einem Antrag von vorletzter Woche waren das zwei Prozent der
+          // Achse, und man sah gar nichts. Wie weit das Verfahren ist, sagt
+          // ohnehin der durchgehende Strich fuer heute - er kreuzt den Balken.
+          + '<div class="bahn-lauf" style="left:' + a0 + '%;width:'
+            + Math.max(0.6, b1 - a0) + '%"></div>'
+          + '<div class="bahn-band" style="left:' + b1 + '%;width:'
+            + Math.max(0.6, b2 - b1) + '%" title="Spanne, in der das '
+            + 'Gutachten nach heutiger Erfahrung fällt"></div>'
+          + (e.stufe === 'antrag' && e.usa
+             ? '<div class="bahn-marke" style="left:' + pos(new Date(e.usa
+               + 'T00:00:00')) + '%" data-was="USA"></div>' : '')
+          + (e.studien || []).map(s => {
+              const sd = new Date((s.datum || '') + '-01T00:00:00');
+              return isNaN(sd) ? '' :
+                '<div class="bahn-studie" style="left:' + pos(sd)
+                + '%" title="' + (s.datum || '') + ' · ' + s.titel
+                  .replace(/"/g, '“') + '"></div>';
+            }).join('')
+        + '</div>';
+      // **Die Studientitel stehen nur in der gefilterten Ansicht.** Mit
+      // allen Gebieten sind es rund sechzig Bahnen, und je zwei Zeilen
+      // Literatur machten daraus wieder die Bleiwueste, gegen die der Umbau
+      // gebaut wurde. Die Punkte auf der Achse bleiben immer - sie tragen
+      // die Aussage des Strahls (wie lange die Literatur dem Verfahren
+      // vorausgeht), und ihr Titel steht am Mauszeiger.
+      if((e.studien || []).length && gewaehlt !== 'alle'){
+        const liste = document.createElement('p');
+        liste.className = 'bahn-studien';
+        liste.style.gridColumn = '2';
+        liste.innerHTML = 'Studien zum Wirkstoff: '
+          + e.studien.map(s =>
+              '<a href="https://pubmed.ncbi.nlm.nih.gov/' + s.pmid
+              + '/" target="_blank" rel="noopener">' + s.datum + ' '
+              + s.titel.slice(0, 70) + (s.titel.length > 70 ? '…' : '')
+              + '</a>').join(' · ');
+        reihe.appendChild(liste);
+      }
+      bahnen.appendChild(reihe);
+    });
+  }
+
+  function zeichnen(){
+    wegZeichnen();
+    const sichtbar = alle.filter(passt);
+    // **Ein Abschnitt, der nichts mehr zeigen kann, verschwindet.** Waehlt
+    // jemand "In Prüfung", stuenden darunter zwei leere Saeulen mit der
+    // Meldung "nichts zu melden" - und das waere falsch: Es ist nichts
+    // AUSGEWAEHLT, nicht nichts da. Umgekehrt beim Zeitstrahl.
+    const saeulen = document.querySelector('.saeulen');
+    if(saeulen){
+      saeulen.hidden = (gewaehlterStrom === 'antrag');
+      // Dasselbe eine Ebene tiefer: Wer "DiGA" waehlt, soll neben den fuenf
+      // DiGA nicht die Meldung "kein Arzneimittel zu melden" lesen. Es ist
+      // nichts AUSGEWAEHLT, nicht nichts da - und ein leerer Abschnitt, der
+      // das nicht unterscheidet, sagt etwas Falsches ueber den Bestand.
+      arznei.hidden = (gewaehlterStrom === 'diga');
+      diga.hidden = ['gutachten', 'zulassung', 'fda'].indexOf(gewaehlterStrom) >= 0;
+      // Allein stehend darf die uebrige Saeule die ganze Breite haben.
+      saeulen.style.gridTemplateColumns =
+        (arznei.hidden || diga.hidden) ? '1fr' : '';
+    }
+    // **Ein Antrag steht NUR im Zeitstrahl, nicht in den Saeulen.** Die
+    // Saeulen zeigen, was geschehen ist; der Strahl, was bevorsteht. Beides
+    // zu mischen hiesse, eine Zulassung und einen Antrag in dieselbe Liste
+    // zu stellen - und das ist genau der Unterschied, auf den es ankommt.
+    strahlZeichnen(sichtbar.filter(e => e.stufe === 'antrag'));
+    const a = sichtbar.filter(e => istArznei(e) && e.stufe !== 'antrag');
+    const dg = sichtbar.filter(e => !istArznei(e));
+    saeuleBauen(arznei, 'Arzneimittel', 'kopfArznei', a,
+      'In diesem Themengebiet ist derzeit kein Arzneimittel zu melden.',
+      'Zulassungen und Empfehlungen der EMA, dazu Erstzulassungen der '
+      + 'US-Beh\u00f6rde FDA.');
+    // Die Langform bricht in der schmalen Spalte zweizeilig um und schiebt
+    // die erste Karte nach unten. Die Abkuerzung ist im deutschen
+    // Gesundheitswesen eingefuehrt, die Langform steht in der Zeile darunter.
+    saeuleBauen(diga, 'DiGA', 'kopfDiga', dg,
+      'In diesem Themengebiet ist derzeit keine DiGA zu melden.',
+      '<b>Digitale Gesundheitsanwendungen.</b> Aufnahmen in das Verzeichnis '
+      + 'nach \u00a7 139e SGB V und Streichungen daraus \u2014 ein anderes '
+      + 'Verfahren als eine Zulassung.');
+
+    if(chips){
+      chips.innerHTML = '';
+      // Gezaehlt wird im gewaehlten Strom - siehe wegZeichnen().
+      const imStromZahl = p => alle.filter(e => imStrom(e) && p(e)).length;
+      const machen = (slug, name, zahl) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.setAttribute('aria-pressed', String(slug === gewaehlt));
+        b.innerHTML = name + '<span class="chip-zahl">' + zahl + '</span>';
+        b.onclick = () => { gewaehlt = slug; zeichnen(); };
+        chips.appendChild(b);
+      };
+      machen('alle', 'Alle Gebiete', imStromZahl(() => true));
+      gebiete.forEach(g => machen(g.slug, g.name,
+        imStromZahl(e => (e.gebiete || []).some(x => x.slug === g.slug))));
+    }
+  }
+  zeichnen();
+
+  // Wer in der Legendenzeile auf "was heisst das?" klickt, soll die
+  // Erklaerung lesen koennen - nicht auf ein zugeklapptes Dreieck springen.
+  const erkl = document.getElementById('erklaerung');
+  if(erkl){
+    document.querySelectorAll('a[href="#erklaerung"]').forEach(a => {
+      a.addEventListener('click', () => { erkl.open = true; });
+    });
+  }
+
+  if(stand){
+    const zaehl = f => alle.filter(f).length;
+    const zul = zaehl(e => e.stufe === 'zulassung');
+    const gut = zaehl(e => e.stufe === 'gutachten');
+    const fdas = zaehl(e => String(e.stufe).indexOf('fda') === 0);
+    const digas = zaehl(e => String(e.stufe).indexOf('diga') === 0);
+    const antraege = zaehl(e => e.stufe === 'antrag');
+    // **Jede Stufe zaehlt fuer sich.** Eine amerikanische und eine
+    // europaeische Zulassung in einer Summe waeren eine Zahl, die nichts
+    // bedeutet. Frueher war `zul` eine Restmenge - wer eine Stufe hinzufuegte
+    // und dort nicht abzog, liess sie doppelt zaehlen.
+    // Die Frische zaehlt nur, was geschehen ist. Ein Antrag vom Dienstag ist
+    // kein Ereignis - er ist der Beginn eines Verfahrens, das ein Jahr
+    // dauert, und wuerde die Zahl "diese Woche" aufblaehen.
+    const juenger = n => alle.filter(e => e.stufe !== 'antrag'
+                                       && tage(e) <= n).length;
+    const frisch7 = juenger(7), frisch31 = juenger(31);
+    let text = zul + ' EU-Zulassung' + (zul === 1 ? '' : 'en')
+      + ', ' + gut + ' Empfehlung' + (gut === 1 ? '' : 'en')
+      + (fdas ? ', ' + fdas + ' FDA-Zulassung' + (fdas === 1 ? '' : 'en') : '')
+      + (digas ? ' und ' + digas + ' DiGA' : '')
+      + ' aus 180 Tagen'
+      + (antraege ? ' · dazu <b>' + antraege
+         + ' Anträge in Prüfung</b>' : '');
+    if(frisch7){
+      text += ' \u00b7 <b>' + frisch7 + ' davon in den letzten 7 Tagen</b>';
+    } else if(frisch31){
+      text += ' \u00b7 <b>' + frisch31 + ' davon in den letzten 31 Tagen</b>';
+    } else {
+      text += ' \u00b7 nichts Neues in den letzten 31 Tagen';
+    }
+    // **Die Seite erkennt ihren eigenen Ausfall.** Die beiden Radar-Schritte
+    // im naechtlichen Lauf stehen auf `continue-on-error`, damit ein
+    // Aussetzer der EMA nicht das Studien-Update mitreisst - der Lauf meldet
+    // dann Erfolg, obwohl nichts geschrieben wurde. Am 23.10.2026 fehlte
+    // einen Tag lang `openpyxl`, und niemand hat es bemerkt: Eine Seite mit
+    // den Daten von gestern sieht aus wie eine Seite mit den Daten von
+    // heute. Dieselbe Vorkehrung wie beim Studienblock, der sein SNAP_DATE
+    // gegen die Uhr des Lesers haelt.
+    //
+    // Drei Tage, nicht einer: Der Lauf setzt gelegentlich aus, und eine
+    // Warnung, die jede Woche einmal grundlos erscheint, liest bald niemand
+    // mehr.
+    let alt = '';
+    const teileStand = String(ZUL_STAND || '').split('.');
+    if(teileStand.length === 3){
+      const d = new Date(+teileStand[2], +teileStand[1] - 1, +teileStand[0]);
+      const herTage = Math.floor((heute - d) / 86400000);
+      if(herTage > 3){
+        alt = ' \u00b7 <b class="stand-alt">Der n\u00e4chtliche Abgleich ist seit '
+            + herTage + ' Tagen nicht durchgelaufen \u2014 die Liste kann '
+            + 'unvollst\u00e4ndig sein.</b>';
+      }
+    }
+    stand.innerHTML = text + ' \u00b7 Stand ' + (ZUL_STAND || '\u2014')
+      + (alt ? alt : ' \u00b7 t\u00e4glich gepr\u00fcft');
+  }
+})();
+</script>
+
+
+<style>
+  /* --- nur auf der Zulassungsseite --- */
+  .stufen{ display:grid; gap:10px; margin:0 0 22px; padding:14px 16px;
+    background:var(--card-2); border:1px solid var(--line-soft); border-radius:6px; }
+  .stufen p{ margin:0; font-size:14px; line-height:1.55; color:var(--ink-soft); }
+  .stufe-marke{
+    display:inline-block; margin-right:8px; padding:2px 8px; border-radius:4px;
+    font-size:11.5px; font-weight:700; letter-spacing:.04em; text-transform:uppercase;
+    white-space:nowrap; vertical-align:1px;
+  }
+  /* Zwei Stufen, zwei Farben - und die Empfehlung traegt bewusst NICHT das
+     Blau der erteilten Zulassung: Wer die Seite ueberfliegt, soll den
+     Unterschied an der Farbe sehen, nicht erst am Wort. */
+  .stufe-zulassung{ background:var(--brand-tint); color:var(--brand); }
+  .stufe-gutachten{ background:#F5EBD9; color:#8A5608; }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) .stufe-gutachten{ background:#332612; color:#D9A551; }
+  }
+  :root[data-theme="dark"] .stufe-gutachten{ background:#332612; color:#D9A551; }
+  /* DiGA tragen ein eigenes Blaugrün: Sie sind weder zugelassen (blau) noch
+     empfohlen (gold), sondern ins Verzeichnis aufgenommen - ein dritter
+     Vorgang, der auch so aussehen soll. Gestrichen ist rot, weil es die
+     einzige Marke ist, die etwas wegnimmt. */
+  .stufe-diga{ background:#DCEDEC; color:#0E5A5E; }
+  .stufe-weg{ background:#F4E3E2; color:#973030; }
+  /* Die FDA-Stufe ist bewusst NICHT in der Hausfarbe wie "Zugelassen": Die
+     beiden duerfen auf einen Blick nicht dasselbe sein. Gedecktes Violett,
+     weil Gold (Gutachten), Grün (DiGA) und Rot (Gestrichen) vergeben sind. */
+  .stufe-fda{ background:#E8E4F2; color:#4B3E80; }
+  /* Ein Eintrag, dessen Beipackzettel noch fehlt, soll als unfertig zu
+     erkennen sein - aber nicht als Fehler. Kursiv und leiser, nicht rot. */
+  .los-wartet{ font-style:italic; color:var(--ink-soft); }
+
+  /* --- Zwei Saeulen: Arzneimittel und DiGA (seit 22.10.2026) ---
+     Nicht halbe-halbe. In 180 Tagen stehen rund 76 Arzneimitteln fuenf DiGA
+     gegenueber; zwei gleich breite Spalten liessen die rechte leer wirken und
+     taeuschten ein Gleichgewicht vor, das es nicht gibt. */
+  .saeulen{ display:grid; grid-template-columns:1.7fr 1fr; gap:28px;
+    align-items:start; }
+  .saeule{ min-width:0; }
+  .saeule-kopf{ display:flex; align-items:center; gap:10px; margin:0 0 4px;
+    padding:0 0 9px; border-bottom:2px solid var(--brand); }
+  .saeule-kopf h2{ margin:0; padding:0; border:0; font-size:clamp(18px,2vw,22px); }
+  .saeule-zahl{ font-size:13px; font-weight:700; color:var(--ink-faint);
+    font-variant-numeric:tabular-nums; }
+  .saeule-neu{ margin-left:auto; background:var(--ok-tint);
+    color:var(--ok); font-size:12px; font-weight:700;
+    padding:2px 9px; border-radius:3px; white-space:nowrap; }
+  .saeule-hinweis{ margin:9px 0 16px; font-size:13px; line-height:1.5;
+    color:var(--ink-soft); }
+
+  /* Zeitbloecke. Der erste traegt die Signalfarbe - er ist die Antwort auf
+     die Frage, mit der jemand diese Seite oeffnet. */
+  .zeit{ margin:0 0 22px; }
+  .zeit-kopf{ display:flex; align-items:baseline; gap:9px; margin:0 0 10px;
+    padding:0 0 5px; border-bottom:1px solid var(--line-soft); }
+  .zeit-kopf h3{ margin:0; font-size:16px; font-weight:700; color:var(--ink-soft); }
+  .zeit.jetzt .zeit-kopf{ border-bottom-color:var(--ok); }
+  .zeit.jetzt .zeit-kopf h3{ color:var(--ok); }
+  .zeit-zahl{ font-size:12px; color:var(--ink-faint);
+    font-variant-numeric:tabular-nums; }
+  .zeit details summary{ cursor:pointer; color:var(--brand); font-weight:700;
+    font-size:14px; padding:10px 0; list-style-position:inside; }
+  .zeit details[open] summary{ margin:0 0 10px; }
+
+  /* Was neu ist, traegt einen Balken - eine Farbe und eine Position, nicht
+     ein graues Woertchen am Zeilenende. */
+  .los li.frisch{ border-left:3px solid var(--ok); }
+
+  /* Das Themengebiet steht jetzt AM Eintrag, weil es nicht mehr die
+     Ueberschrift ist. */
+  .geb{ background:var(--brand-tint); color:var(--brand); font-weight:700;
+    border-radius:3px; padding:1px 7px; font-size:11.5px; }
+
+  /* Eine Zeile statt dreier Kaesten. Sie nennt alle fuenf Marken
+     nebeneinander - das ist der Vergleich, den die Legende in drei
+     Absaetzen nicht leisten konnte - und verweist fuer das Warum nach unten. */
+
+  .erklaerung{ margin:34px 0 0; border:1px solid var(--line-soft);
+    border-radius:6px; background:var(--card); }
+  .erklaerung summary{ cursor:pointer; padding:14px 18px; font-weight:700;
+    font-size:14.5px; color:var(--brand); list-style-position:inside; }
+  .erklaerung[open] summary{ border-bottom:1px solid var(--line-soft); }
+  .erklaerung-inhalt{ padding:16px 18px 6px; }
+  .erklaerung-inhalt .stufen{ margin:0 0 16px; }
+  .erklaerung-inhalt .quellen{ margin:0 0 14px; }
+  /* Angesprungen wird sie ueber den Anker in der Legendenzeile - dann muss
+     sie sich oeffnen, sonst springt der Leser auf ein zugeklapptes Dreieck. */
+  .erklaerung:target{ border-color:var(--brand); }
+
+  /* --- Zeitstrahl der laufenden Antraege (seit 22.10.2026) --- */
+  .strahl{ margin:0 0 34px; }
+  .strahl[hidden]{ display:none; }
+  .strahl-kopf{ display:flex; align-items:center; gap:10px; margin:0 0 4px;
+    padding:0 0 9px; border-bottom:2px solid var(--brand); }
+  .strahl-kopf h2{ margin:0; padding:0; border:0;
+    font-size:clamp(18px,2vw,22px); }
+  .strahl-achse{ position:relative; height:22px; margin:14px 0 2px;
+    border-bottom:1px solid var(--line); }
+  .strahl-achse span{ position:absolute; top:0; transform:translateX(-50%);
+    font-size:11.5px; color:var(--ink-faint); white-space:nowrap;
+    font-variant-numeric:tabular-nums; }
+  .strahl-achse span::after{ content:""; position:absolute; left:50%; top:17px;
+    width:1px; height:5px; background:var(--line); }
+  .strahl-achse .heute{ color:var(--ok); font-weight:700; }
+  .strahl-achse .heute::after{ background:var(--ok); height:9px; }
+
+  /* Der Strich fuer heute liegt ueber allen Bahnen, nicht in einer. Deshalb
+     traegt der Behaelter die Bezugsebene - und 22 % links, weil dort die
+     Namensspalte endet und das Feld beginnt. */
+  .strahl-bahnen{ position:relative; }
+  .strahl-heute-huelle{ position:absolute; inset:0; display:grid;
+    grid-template-columns:minmax(150px,22%) 1fr; gap:12px;
+    pointer-events:none; z-index:1; }
+  .strahl-heute-huelle > div:last-child{ position:relative; }
+  .strahl-heute{ position:absolute; top:0; bottom:0; width:1px;
+    background:var(--ok); opacity:.5; }
+
+  .bahn{ display:grid; grid-template-columns:minmax(150px,22%) 1fr;
+    gap:12px; align-items:start; padding:9px 0;
+    border-bottom:1px solid var(--line-soft); position:relative; z-index:2; }
+  .bahn:last-child{ border-bottom:0; }
+  .bahn-name{ min-width:0; }
+  .bahn-name b{ font-size:15px; line-height:1.3; display:block;
+    overflow-wrap:anywhere; }
+  .bahn-name .was{ font-size:12px; color:var(--ink-soft); line-height:1.45;
+    display:block; margin-top:2px; }
+  .bahn-feld{ position:relative; min-height:26px; }
+  /* Der Balken: fester Teil bis heute, gestreifter Teil fuer die Spanne. */
+  .bahn-lauf{ position:absolute; top:3px; height:11px; border-radius:6px;
+    background:var(--brand-tint); border:1px solid var(--brand); }
+  /* Das Band muss als Band lesbar sein, nicht als gestrichelte Linie: Es
+     traegt die einzige Aussage des Strahls, die ueber die Gegenwart
+     hinausgeht. Gestreift, weil es eine Spanne ist und keine Zusage. */
+  .bahn-band{ position:absolute; top:3px; height:11px; border-radius:6px;
+    border:1px solid var(--line);
+    background:repeating-linear-gradient(135deg,
+      var(--brand-tint) 0 6px, var(--card) 6px 12px); }
+  .bahn-marke{ position:absolute; top:0; width:2px; height:17px;
+    background:var(--ok); }
+  .bahn-marke::after{ content:attr(data-was); position:absolute; left:5px;
+    top:-1px; font-size:10.5px; color:var(--ok); font-weight:700;
+    white-space:nowrap; }
+  /* Die Studien sitzen auf derselben Achse - das ist der Zweck des
+     Strahls: Man sieht, wie lange die Literatur dem Verfahren vorausgeht. */
+  .bahn-studie{ position:absolute; top:19px; width:7px; height:7px;
+    border-radius:50%; background:var(--action-deep); cursor:help;
+    transform:translateX(-50%); }
+  .bahn-studien{ margin:4px 0 0; font-size:11.5px; color:var(--ink-faint);
+    line-height:1.5; }
+  .bahn-studien a{ color:var(--ink-soft); }
+  .bahn-studien a:hover{ color:var(--brand); }
+  .strahl-fuss{ margin:14px 0 0; font-size:12.5px; line-height:1.55;
+    color:var(--ink-soft); }
+  .strahl-legende{ display:flex; flex-wrap:wrap; gap:16px; margin:10px 0 0;
+    font-size:12px; color:var(--ink-faint); align-items:center; }
+  .strahl-legende i{ display:inline-block; width:22px; height:9px;
+    border-radius:5px; margin-right:5px; vertical-align:-1px; }
+
+  @media (max-width:760px){
+    /* Untereinander statt nebeneinander. **Die Studienzeile muss mit in die
+       erste Spalte**, sonst erzwingt ihr `grid-column:2` weiterhin eine
+       zweite - und die Namensspalte wird auf null Pixel gequetscht. Am
+       22.10.2026 stand der Wirkstoffname dann buchstabenweise untereinander:
+       E-n-l-i-c-i-t-i-d-e. Ein Fehler, den nur die Telefonprobe zeigt. */
+    .bahn{ grid-template-columns:1fr; gap:4px; }
+    .bahn > *, .bahn .bahn-studien{ grid-column:1 !important; }
+    .bahn-feld{ min-height:22px; }
+    /* Der Strich fuer heute gehoert dann ueber die ganze Breite. */
+    .strahl-heute-huelle{ grid-template-columns:1fr; gap:0; }
+    .strahl-heute-huelle > div:first-child{ display:none; }
+    /* 14 Monate auf 330 Pixeln sind zwei Millimeter je Monat - die Punkte
+       der Studien liegen dann aufeinander. Sie bleiben als Zeitmarke
+       sichtbar, gelesen wird die Liste darunter. */
+    .bahn-studie{ width:5px; height:5px; }
+  }
+
+  /* --- Nutzen und Weg nebeneinander (Entwurf D, 23.10.2026) --- */
+  .paar{ display:grid; grid-template-columns:minmax(220px,29%) 1fr; gap:22px;
+    align-items:start; margin:0 0 20px; }
+  .nutzen{ display:grid; gap:15px; }
+  .nutzen > div{ border-left:3px solid var(--brand); padding:2px 0 2px 13px; }
+  .nutzen b{ display:block; font-size:15px; margin:0 0 3px;
+    color:var(--brand-deep); }
+  .nutzen p{ margin:0; font-size:13px; line-height:1.5; color:var(--ink-soft); }
+
+  .weg{ background:var(--card); border:1px solid var(--line-soft);
+    border-radius:8px; padding:18px 20px; }
+  .weg-zeile{ display:flex; align-items:stretch; margin:0 0 5px; }
+  .station{ flex:1; text-align:center; padding:11px 7px; border-radius:6px;
+    background:var(--tt); border:1px solid var(--line-soft); cursor:pointer;
+    font:inherit; color:inherit; }
+  .station:hover{ border-color:var(--tf); }
+  .station[aria-pressed="true"]{ border-color:var(--tf); outline:2px solid var(--tf);
+    outline-offset:-1px; }
+  .station .zahl{ display:block; font-size:25px; font-weight:700;
+    color:var(--tf); font-variant-numeric:tabular-nums; line-height:1.1; }
+  .station .nm{ display:block; font-size:12.5px; font-weight:700; margin-top:2px; }
+  .station .vs{ display:block; font-size:11px; color:var(--ink-soft);
+    margin-top:3px; }
+  .pfeil{ display:flex; align-items:center; padding:0 6px; color:var(--line);
+    font-size:19px; }
+  .weg-rand{ display:flex; align-items:center; gap:10px; cursor:pointer;
+    font:inherit; color:inherit; text-align:left; width:100%;
+    padding:9px 11px; border-radius:6px; border:1px solid var(--line-soft);
+    background:var(--tt); }
+  .weg-rand:hover{ border-color:var(--tf); }
+  .weg-rand[aria-pressed="true"]{ border-color:var(--tf);
+    outline:2px solid var(--tf); outline-offset:-1px; }
+  .weg-rand .zahl{ font-size:21px; font-weight:700; color:var(--tf);
+    font-variant-numeric:tabular-nums; }
+  .weg-rand .tx{ font-size:12.5px; color:var(--ink-soft); line-height:1.45; }
+  .weg-rand .tx b{ color:var(--ink); }
+  .weg-oben{ margin:0 0 11px; }
+  .weg-unten{ margin:11px 0 0; }
+  .weg-achse{ display:flex; justify-content:space-between; font-size:11.5px;
+    color:var(--ink-faint); margin:0 2px; }
+  .weg-zurueck{ display:block; margin:11px 0 0; font-size:12.5px;
+    text-align:center; }
+  .weg-zurueck button{ appearance:none; border:0; background:transparent;
+    cursor:pointer; font:inherit; font-size:12.5px; color:var(--brand);
+    text-decoration:underline; padding:0; }
+
+  /* Die fuenf Stromfarben an einer Stelle - dieselben wie die Stufenmarken. */
+  .s-antrag{ --tf:#5B4B8A; --tt:#EDE9F6; }
+  .s-gutachten{ --tf:#8A5608; --tt:#F5EBD9; }
+  .s-zulassung{ --tf:var(--brand); --tt:var(--brand-tint); }
+  .s-fda{ --tf:#4B3E80; --tt:#E8E4F2; }
+  .s-diga{ --tf:#0E5A5E; --tt:#DCEDEC; }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) .s-antrag{ --tf:#B3A6E0; --tt:#262040; }
+    :root:not([data-theme="light"]) .s-gutachten{ --tf:#D9A551; --tt:#332612; }
+    :root:not([data-theme="light"]) .s-fda{ --tf:#B3A6E0; --tt:#262040; }
+    :root:not([data-theme="light"]) .s-diga{ --tf:#63BFC0; --tt:#15302F; }
+  }
+  :root[data-theme="dark"] .s-antrag{ --tf:#B3A6E0; --tt:#262040; }
+  :root[data-theme="dark"] .s-gutachten{ --tf:#D9A551; --tt:#332612; }
+  :root[data-theme="dark"] .s-fda{ --tf:#B3A6E0; --tt:#262040; }
+  :root[data-theme="dark"] .s-diga{ --tf:#63BFC0; --tt:#15302F; }
+
+  @media (max-width:900px){
+    .paar{ grid-template-columns:1fr; gap:18px; }
+  }
+  @media (max-width:620px){
+    /* Drei Stationen nebeneinander sind auf dem Telefon je 100 Pixel breit -
+       die Beschriftung bricht dann dreizeilig um. Untereinander. */
+    .weg-zeile{ flex-direction:column; gap:7px; }
+    .pfeil{ transform:rotate(90deg); padding:2px 0; justify-content:center; }
+    .weg-achse{ display:none; }
+  }
+
+  .filter{ margin:0 0 26px; }
+  .filter-zeile{ display:flex; gap:12px; align-items:baseline; flex-wrap:wrap; }
+  .filter-kopf{ font-size:12px; font-weight:700; text-transform:uppercase;
+    letter-spacing:.06em; color:var(--ink-faint); white-space:nowrap; }
+  .chips{ display:flex; flex-wrap:wrap; gap:7px; }
+  .chips button{ appearance:none; cursor:pointer; font:inherit; font-size:13px;
+    background:var(--card); border:1px solid var(--line); color:var(--ink-soft);
+    padding:5px 12px; border-radius:999px; white-space:nowrap; }
+  .chips button:hover{ border-color:var(--brand); color:var(--brand); }
+  .chips button[aria-pressed="true"]{ background:var(--brand);
+    border-color:var(--brand); color:#fff; font-weight:700; }
+  .chip-zahl{ opacity:.65; font-weight:400; margin-left:5px;
+    font-variant-numeric:tabular-nums; }
+
+  /* Unter 900 px untereinander, Arzneimittel zuerst. Die Hubs werden
+     ueberwiegend auf dem Telefon gelesen. */
+  @media (max-width:900px){
+    .saeulen{ grid-template-columns:1fr; gap:34px; }
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) .stufe-diga{ background:#15302F; color:#63BFC0; }
+    :root:not([data-theme="light"]) .stufe-weg{ background:#341D1D; color:#E08A88; }
+  }
+  :root[data-theme="dark"] .stufe-diga{ background:#15302F; color:#63BFC0; }
+  :root[data-theme="dark"] .stufe-weg{ background:#341D1D; color:#E08A88; }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) .stufe-fda{ background:#262040; color:#B3A6E0; }
+  }
+  :root[data-theme="dark"] .stufe-fda{ background:#262040; color:#B3A6E0; }
+  .wirkstoff{ font-size:13.5px; color:var(--ink-faint); }
+  .los-satz{ margin:5px 0 7px; font-size:14.5px; line-height:1.55; color:var(--ink); }
+  /* Die Frische-Marke. Grün statt Blau oder Gold: Die beiden Hausfarben
+     tragen schon die Stufen (zugelassen / empfohlen), und die Frische ist
+     eine dritte, davon unabhängige Aussage. Ein Gutachten von gestern ist
+     genauso frisch wie eine Zulassung von gestern. */
+  .neu{
+    display:inline-block; padding:1px 8px; border-radius:999px;
+    font-size:11.5px; font-weight:700; letter-spacing:.03em;
+    background:var(--ok-tint); color:var(--ok);
+  }
+  .neu[data-stufe="mittel"]{ background:var(--card-2); color:var(--ink-faint); font-weight:400; }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) .neu{ background:#16301F; color:#6CC08C; }
+  }
+  :root[data-theme="dark"] .neu{ background:#16301F; color:#6CC08C; }
+  .kenn{
+    display:inline-block; padding:1px 7px; border-radius:4px;
+    background:var(--card-2); border:1px solid var(--line-soft);
+    font-size:11.5px; color:var(--ink-faint);
+  }
+</style>
+</html>
+
+<!-- ADRESSZEILE-START -----------------------------------------------
+     Wer aus einem Newsletter kommt, sieht sonst eine Adresse voller
+     Anhaengsel und fragt sich, was da mitgesendet wird. Ausgewertet
+     wird davon nichts, der Zaehler misst ueber den Referrer. Also
+     raeumt die Seite ihre eigene Adresszeile auf, sobald sie geladen
+     ist. Der Anker bleibt stehen, er zeigt auf einen Abschnitt. -->
+<script>
+(function () {
+  if (!location.search || !history.replaceState) return;
+  try {
+    var p = new URLSearchParams(location.search);
+    var weg = false;
+    Array.from(p.keys()).forEach(function (k) {
+      if (/^utm_/i.test(k) || k === 'fbclid' || k === 'gclid'
+          || k === 'mc_cid' || k === 'mc_eid') { p.delete(k); weg = true; }
+    });
+    if (!weg) return;
+    var rest = p.toString();
+    history.replaceState(null, '',
+      location.pathname + (rest ? '?' + rest : '') + location.hash);
+  } catch (e) { /* eine unleserliche Adresse bleibt, wie sie ist */ }
+})();
+</script>
+<!-- ADRESSZEILE-ENDE ------------------------------------------------- -->
+
+<!-- ZAEHLER-START --------------------------------------------------------
+     Zaehlt den Aufruf auf dem eigenen Server von Monitor Versorgungsforschung.
+     Kein Cookie, keine Kennung auf dem Geraet, keine fremde Firma. Wer Do Not
+     Track gesetzt hat, wird gar nicht erst gezaehlt. Schlaegt der Abruf fehl,
+     merkt die Seite es nicht - ein Bild, das nicht laedt, ist folgenlos.
+     Gegenstueck: /zaehler/z.php auf monitor-versorgungsforschung.de -->
+<script>
+(function () {
+  try {
+    if (navigator.doNotTrack === '1' || window.doNotTrack === '1'
+        || navigator.globalPrivacyControl === true) return;
+    // Automatische Umgebungen melden sich selbst: navigator.webdriver setzen
+    // Headless Chrome und Selenium von sich aus. Zuverlaessiger als jede
+    // Liste von Browserkennungen, weil es nicht geraten, sondern gemeldet wird.
+    if (navigator.webdriver) return;
+    if (!screen.width || !screen.height) return;   // kein echter Bildschirm
+    if (!/\.m-vf\.de$/.test(location.hostname)) return;   // lokal nicht zaehlen
+    var r = '';
+    try { r = document.referrer ? new URL(document.referrer).hostname : ''; }
+    catch (e) { r = ''; }
+    if (r === location.hostname) r = '';
+    // Bildschirmbreite nur in Stufen. Die genaue Aufloesung waere eines der
+    // staerksten Merkmale zum Wiedererkennen eines Browsers; fuer die Frage,
+    // fuer welche Breite zu gestalten ist, genuegt die Schublade.
+    var w = screen.width;
+    var stufe = w < 480 ? 'bis480' : w < 768 ? 'bis768' : w < 1024 ? 'bis1024'
+              : w < 1440 ? 'bis1440' : w < 1920 ? 'bis1920' : 'ueber1920';
+    var q = 'h=' + encodeURIComponent(location.hostname)
+          + '&p=' + encodeURIComponent(location.pathname)
+          + '&r=' + encodeURIComponent(r ? 'https://' + r + '/' : '')
+          + '&g=' + (Math.min(screen.width, screen.height) < 768 ? 'm' : 'd')
+          + '&b=' + stufe
+          + '&c=' + Date.now();
+    new Image(1, 1).src =
+      'https://www.monitor-versorgungsforschung.de/zaehler/z.php?' + q;
+  } catch (e) { /* Zaehlung ist nie wichtiger als die Seite */ }
+})();
+</script>
+<!-- ZAEHLER-ENDE -->
