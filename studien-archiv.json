@@ -1,5 +1,118 @@
 [
  {
+  "pmid": "43218762",
+  "journal": "Trials",
+  "year": "2026",
+  "author": "Chang CC et al.",
+  "pubdate": "01.10.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s13063-026-10020-1",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "errata": [],
+  "transfer": "Singapur, gemäßigte/subtropische Zone; Vektorbekämpfungs- und Outbreak-Management-Methodik für Klimaadaptation relevant.",
+  "title": "Dengue-Bekämpfung durch Wolbachia-Mücken: Clustered RCT in Singapur",
+  "sum": "Studienprotokoll einer randomisierten, kontrollierten Cluster-Studie zur Wirksamkeit von Wolbachia-infizierten Aedes-aegypti-Mücken (IIT-SIT) zur Unterbrechung aktiver Dengue-Übertragung in Singapurs Hochhaussiedlungen.",
+  "result": "Geplante Primär-Endpunkte: (1) Wahrscheinlichkeit der Cluster-Extinktion (Zeit bis Cluster-Ende: Intervention vs. Kontrolle); (2) Finale Clustergröße (Differenz der Fallzahlen Intervention vs. Kontrolle). Konventionelle Vektorkontrollmaßnahmen in beiden Armen beibehalten. Studie soll Integrationsfähigkeit in Ausbruchsmanagement bewerten.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43212522",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Karakwende P et al.",
+  "pubdate": "11.09.2026",
+  "added": "18.12.2026",
+  "doi": "10.1186/s12889-026-29114-1",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Afrika-Studie mit relevanter Methodik; Expositionsreduktion übertragbar auf ähnliche Settingsälterer Kaminfeuerstellen in anderen Ländern.",
+  "title": "Saubere Kochstellen in Afrika: Reduktion von Feinstaubbelastung nachgewiesen",
+  "sum": "Systematische Übersichtsarbeit zu Interventionen mit modernen Kochstellen und sauberen Brennstoffen in afrikanischen Haushalten und deren Effekt auf PM2.5-, Ruß- und Kohlenmonoxid-Exposition.",
+  "result": "Cleaner-Fuel- und Improved-Stove-Interventionen reduzierten Feinstaubkonzentrationen, dokumentierte Reduktionen zeigten jedoch große Variabilität zwischen Studien. Wichtige Erkenntnislücken: begrenzte Daten zu langfristiger Effektivität und direktem Bezug zu Gesundheitsoutcomes.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43200026",
+  "journal": "Int J Health Geogr",
+  "year": "2026",
+  "author": "Sow MO et al.",
+  "pubdate": "26.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12942-026-00480-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Senegal, aber methodisches Framework (Vulnerabilitätsindex, Drei-Komponenten-Modell) zur Identifikation gefährdeter Bevölkerungsgruppen übertragbar.",
+  "title": "Luftverschmutzung und Gesundheitsvulnerabilität in Dakar: Räumliche Disparitäten",
+  "sum": "Entwicklung und Räumliche Kartierung eines zusammengesetzten Vulnerabilitätsindex zu Luftverschmutzung in zwei Dakar-Gemeinden anhand von Haushaltsbefragungen und sekundären Verkehrs- und Umweltdaten.",
+  "result": "Hohe Vulnerabilität konzentriert sich in dicht besiedelten, einkommensschwachen Vierteln entlang Hauptstraßen (höhere Expositionswerte). Adaptive Kapazität schützt: wohlhabendere Viertel zeigten niedrigere Vulnerabilität trotz ähnlicher Exposition. Framework integriert Exposition, Gesundheitssensitivität und Adaptationskapazität zur feinen Kartierung lokaler Disparitäten.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43197784",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Pirdal BZ et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1371/journal.pone.0364601",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkei, gemäßigte Klimazone; Befunde zu Belüftung und Innenraumchemikalien auf ähnliche urbane Settingsübertragbar.",
+  "title": "Sick-Building-Syndrom in Istanbul: Innenraumqualität und Symptombelastung",
+  "sum": "Querschnittsstudie zu Prävalenz und Determinanten von Sick-House-Syndrom (SHS) bei 325 Hausfrauen in Istanbul anhand strukturierter Interviews und Logistischer Regression.",
+  "result": "SHS-Prävalenz 63,7 %. Schutzfaktoren: mittleres/hohes Einkommen (aOR 0,09–0,22), bessere Temperaturqualität (aOR 0,39), längere Wohndauer (aOR 0,94 pro Jahr). Risikofaktoren: Vorerkrankung (aOR 3,60), ältere Gebäude (aOR 1,04 pro Jahr), höhere Stockwerke (aOR 1,18), mehr Reinigungschemikalien (aOR 1,18).",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43190852",
+  "journal": "Environ Geochem Health",
+  "year": "2026",
+  "author": "Chao CY et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.1007/s10653-026-03619-5",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Genetische Daten aus OpenGWAS und FinnGen; Hypothesengeneration für Mechanismen klimazonenunabhängig.",
+  "title": "Stickstoffdioxid und Blutkrebs: Genetische Kausalitätsanalyse",
+  "sum": "Zwei-Stichproben-Mendelian-Randomization-Studie zur genetisch vermittelten Kausalität zwischen Stickoxiden (NOx), NO2, PM10 und PM2.5 und 29 hämatologischen Krebsphänotypen.",
+  "result": "PM10 zeigte inverse Assoziation mit Marginalzonen-Lymphom (OR 0,34, 95%-KI 0,17–0,70, FDR p=0,017). NO2 positiv assoziiert mit diffus großzelligem B-Zell-Lymphom (OR 2,06, 95%-KI 1,08–3,96, p=0,029) in Discovery, aber nicht signifikant in Validierung (OR 1,57, 95%-KI 0,78–3,17). TWAS: Interferon-Regulatory-Factor-4 als Kandidatengen identifiziert.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43179644",
+  "journal": "Ecotoxicol Environ Saf",
+  "year": "2026",
+  "author": "Ngo LH et al.",
+  "pubdate": "12.12.2026",
+  "added": "12.12.2026",
+  "doi": "10.1016/j.ecoenv.2026.121179",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Kohortenstudien europäischer und außereuropäischer Regionen; Mechanismen klimazonenunabhängig relevant.",
+  "title": "Luftverschmutzung und Schwangerschaftskomplikationen: Vulnerable Bevölkerungsgruppen identifiziert",
+  "sum": "Narrative Übersichtsarbeit zu perinataler Luftschadstoffexposition (PM2.5, PM10, Gase) und ungünstigen Schwangerschafts- und Geburtsoutcomes auf Basis von Kohortenstudien und Metaanalysen 2022–2025.",
+  "result": "Konsistente Assoziationen zwischen PM2.5-, PM10-, NO2- und SO2-Exposition und erhöhtem Risiko für niedriges Geburtsgewicht, Frühgeburten und Gestationshypertonie. Vulnerable Gruppen (niedriges Einkommen, Vorerkrankungen) zeigen höhere Suszeptibilität; Inflammations- und oxidativer Stress als biologische Mechanismen identifiziert.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
   "pmid": "43242424",
   "journal": "Eur J Pain",
   "year": "2027",
