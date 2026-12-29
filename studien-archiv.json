@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43250218",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": "2027",
+  "author": "Li Y et al.",
+  "pubdate": "12.01.2027",
+  "added": "28.12.2026",
+  "doi": "10.1073/pnas.2622936123",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA (Texas), aber Mechanismus klimazonenübergreifend relevant; strikte NO₂-Kontrolle essentiell – direktübertragbar auf Deutschland",
+  "title": "Gleichzeitige Hitzestress- und Mehrschadstoff-Exposition: synergistische Gesundheitsrisiken",
+  "sum": "Experimentelle und Feldstudien zeigen, dass Hitzewellen die Bildung von Ozon und ultrafeinen Partikeln (UFP) durch beschleunigte photochemische Prozesse verstärken, wodurch eine multiplikative Gesundheitsbelastung entsteht.",
+  "result": "Bei Hitzestress (hohe WBGT-Werte) traten konsistent erhöhte Ozon- und UFP-Konzentrationen auf; biogene Isopren-Emissionen stiegen exponentiell mit Temperatur (20–40 °C); UFP zeigten hohe Zahlkonzentration und säuredominierte Zusammensetzung mit erhöhter Nanotoxizität.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43250077",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Mohsini K et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1371/journal.pone.0364449",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Indien – nur Methodik übertragbar; Temperaturzone und Anpassungsniveau nicht vergleichbar; relevant für Indoor-Air-Quality-Screening in vulnerable Populationen",
+  "title": "Raumluftqualität und psychische Gesundheit: Häusliche Nutzung schmutziger Brennstoffe und Depression im Alter",
+  "sum": "Querschnittstudie mit über 62.000 indischen Älteren zeigt Assoziation zwischen Nutzung unzureichend gereinigter Brennstoffe (Proxy für Raumluftbelastung) und depressiven Symptomen, stärker in urbanen Gebieten.",
+  "result": "Raumluftbelastung durch Verbrennung schmutziger Brennstoffe war mit erhöhter Wahrscheinlichkeit von Depression assoziiert (aOR 1,08; 95 %-KI 1,02–1,15) und höheren CES-D-10-Werten (Mitteldifferenz 0,34; 95 %-KI 0,24–0,44); in urbanen Gebieten stärker (aOR 1,36; 95 %-KI 1,21–1,53).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43249698",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Romero P et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2036913",
+  "pubtype": [
+   "Journal Article",
+   "Review",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Spanien, Portugal – gemäßigte Klimazone, vergleichbare Versorgungsstruktur; Methodik übertragbar auf deutsche Rettungsdienste und Kliniken",
+  "title": "Thermische Belastung von Gesundheitspersonal: Hitzeexposition in Kliniken und im Rettungsdienst",
+  "sum": "Systematische Übersicht zu thermischer Exposition von Gesundheitsfachpersonen in verschiedenen Settings zeigt erhebliche Unterschiede zwischen stationären Einrichtungen (Median 24,5 °C) und mobilen/Außenbereichen (Median 30 °C) sowie Diskrepanzen zwischen Komfortmodellen und tatsächlichen Wahrnehmungen.",
+  "result": "Temperaturen ≥30 °C waren in mobilen und Außenbereichen deutlich häufiger (57,1 %) als in stationären Innenräumen (8,5 %); standardisierte Komfortmodelle unterschätzten oder überschätzten die tatsächliche thermische Belastung; durchschnittliche Charakterisierungsgenauigkeit nur 4,91 von 10 Punkten.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43247920",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Zhuang H et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2005260",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China – Hitzeschwellen und Anpassung nicht auf Deutschland übertragbar; Methodik (DLNM, multidimensionale Hitzewellen-Definitionen) relevant für europäische Hitze-Mental-Health-Forschung",
+  "title": "Hitzewellen und psychische Erkrankungen: Ambulante Inanspruchnahme über zehn Jahre",
+  "sum": "Fallüberkreuzungs-Analyse von über eine Million ambulanter Besuche über zehn Jahre zeigt verzögerte adverse Effekte von Hitzewellen auf psychische und Verhaltensstörungen, mit Effektmodifikation je nach Hitzewellen-Definition.",
+  "result": "Wirkungsrelationen zeigten keine signifikanten unmittelbaren Effekte, aber verzögerte Reaktionen; stärkster Peak unter NOAA_10C_1D-Definition (OR 1,017; 95 %-KI 1,009–1,026); nur WMO_95TH_3D und CMA zeigten positive attributale Lasten; keine signifikante Effektmodifikation nach Alter oder Geschlecht.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43243917",
+  "journal": "Environ Health Prev Med",
+  "year": "2026",
+  "author": "Mori K et al.",
+  "pubdate": "2026",
+  "added": "27.12.2026",
+  "doi": "10.1265/ehpm.26-00076",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan – gemäßigte Klimazone, vergleichbares Alter; Lag-Struktur methodisch relevant, Absolutwerte bei anderen Baselinien; Risikogruppe Ältere direkt übertragbar auf Deutschland",
+  "title": "Feinstaub und Krankenhausaufnahmen im Alter: Ergebnisse aus Japan",
+  "sum": "Fallüberkreuzungs-Analyse von 190.177 Krankenhausaufnahmen zeigt, dass kurzfristige PM2,5-Exposition mit Atemwegs-Hospitalisierungen bei älteren Menschen verbunden ist, mit Lag 0–1 und an weiteren Lags auch infektiöse und dermatologische Effekte.",
+  "result": "Bei PM2,5-Anstieg um 10 µg/m³ zeigte sich am Lag 0–1 eine Zunahme von Atemwegs-Hospitalisierungen um 4,20 % (95 %-KI 1,99–6,46 %); an anderen Lags signifikante positive Assoziationen für Infektions- und Hauterkrankungen.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43086087",
+  "journal": "Z Evid Fortbild Qual Gesundhwes",
+  "year": "2026",
+  "author": "Schneider S et al.",
+  "pubdate": "25.11.2026",
+  "added": "25.11.2026",
+  "doi": "10.1016/j.zefq.2026.10.005",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland (Baden-Württemberg) – direkt relevant; zeigt Implementierungshindernisse im deutschen Gesundheitswesen strukturell auf",
+  "title": "Nachhaltigkeit in der Zahnmedizin: Wahrnehmungen und Praxis von Zahnarzt:innen in Baden-Württemberg",
+  "sum": "Qualitative Interviewstudie mit 20 Zahnarzt:innen in Baden-Württemberg zeigt ausgeprägtes Umweltbewusstsein, das sich jedoch nicht in die zahnärztliche Praxis übersetzt; Implementierungshindernisse sind Hygiene-Standards, Kosten und fehlende Alternativen, nicht Motivation.",
+  "result": "Kernaussage: Value-Action-Gap – Umweltbewusstsein führt nicht zu nachhaltigerem Handeln; Einwegmaterialien als Hauptemissionsquelle identifiziert, Energienutzung unterschätzt; Integrationslücken in Aus- und Fortbildung; strukturelle Barrieren überwiegen persönlicher Motivation.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43218762",
   "journal": "Trials",
   "year": "2026",
