@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43252984",
+  "journal": "J Vector Borne Dis",
+  "year": "2026",
+  "author": "Singh G et al.",
+  "pubdate": "01.10.2026",
+  "added": "29.12.2026",
+  "doi": "10.4103/jvbd.jvbd_357_25",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Tropen-Kontext, aber Methodik und Temperatur-Erkrankungs-Beziehung grundsätzlich übertragbar; absolute Schwellen anders als in Deutschland.",
+  "title": "Klimawandel und Dengue-Fieber in Indien: Temperatur und Niederschlag erhöhen Erkrankungsrisiko",
+  "sum": "Panelregressionsanalyse von 1,79 Millionen Dengue-Fällen in indischen Bundesstaaten (1997–2024) mit Klimavariablen und sozioökonomischen Faktoren.",
+  "result": "Ein Temperaturanstieg um 1 °C erhöhte die Dengue-Inzidenz um 13 %, ein Niederschlagsanstieg um 1 mm um 7 % (adjustiertes R² = 0,49, p < 0,001). GDP zeigte starke Korrelation (r = 0,7, p < 0,05).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43250030",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Sultana M et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1371/journal.pone.0364993",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südlich gelegenes Einkommensland; nur Prinzipien zu Vulnerabilität und Risikofaktoren transferierbar, nicht Expositionsniveaus.",
+  "title": "Tabakrauchexposition und Adoleszenten: Vulnerabilität und Zugänglichkeit in Bangladesch",
+  "sum": "Sekundäranalyse von 2.181 Schülern (13–15 Jahre, Klassen 7–9) aus Bangladesch Global Youth Tobacco Survey 2013 zu Suszeptibilität für Tabakkonsum und Expositionsfaktoren.",
+  "result": "14,9 % der Nie-Raucher zeigten Suszeptibilität; Tabakwerbungsexposition (aOR = 1,504, 95%-KI 1,036–2,183), Passivrauch (aOR = 1,322, 95%-KI 1,072–1,746) und Produktzugänglichkeit (aOR = 2,447, 95%-KI 1,307–4,580) waren signifikant assoziiert; 89,4 % exponiert gegenüber Anti-Tabak-Botschaften.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43247031",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Chen S",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2010435",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nordamerika/Belgien; Rahmenprinzipien für deutschland-spezifische Hitzeaktionsplan- und Risikokommunikation nutzbar.",
+  "title": "Kommunikation zu Klimarisiken: Von Eigenvorsorge zu strukturellen Schutzmaßnahmen",
+  "sum": "Perspektivarbeit mit Rahmenwerk zur Analyse von öffentlicher Klima-Gesundheits-Kommunikation basierend auf Forschung, Bewegungsframing und Fallbeispielen aus Kanada, USA und Belgien.",
+  "result": "Vier Dimensionen der institutionellen Übersetzung identifiziert: strukturelle Diagnose, öffentliche Versorgung, institutionelle Verantwortung und partizipative Autorität. Evidenz deutet darauf hin, dass Botschaften zu kollektiver Wirksamkeit ('collective efficacy') die Unterstützung für Anpassungsmaßnahmen stärken können, aber vergleichende Evidenz bleibt begrenzt.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43244653",
+  "journal": "Prog Community Health Partnersh",
+  "year": "2026",
+  "author": "Tumuhimbise P et al.",
+  "pubdate": "2026",
+  "added": "28.12.2026",
+  "doi": "10.1353/cpr.2026.a1011136",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Subsahara-Afrika, andere Klimazone; Methodik (partizipative Forschung, Klimafaktoren als Gesundheitstreiber) übertragbar, nicht absolute Bedingungen.",
+  "title": "Unterernährung in Norduganda: Klimawandel, Dürre und Vertreibung als Treiber",
+  "sum": "Qualitative Studie mit 52 Gemeindemitgliedern und 10 Stakeholdern in Lira District (Norduganda) zu wahrgenommenen Ursachen der Unterernährung mittels Fokusgruppen und Interviews.",
+  "result": "Vier Primärthemen identifiziert: (1) wenige Ernährungsinitiativen, (2) Klimawandel/Dürre/Landwirtschaftspraxis, (3) Kriegsfolgen und Vertreibung, (4) begrenzte Gemeindekenntnis. Drei Handlungsempfehlungen: nachhaltige Gemeindeermächtigung, Ernährungsbildung, Regierungsbeteiligung.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43228972",
+  "journal": "BMC Cardiovasc Disord",
+  "year": "2026",
+  "author": "Wu Z et al.",
+  "pubdate": "05.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12872-026-06685-w",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "China; nur bedingt übertragbar – andere Expositionsmuster und Bevölkerungsstruktur; Prinzip der SO₂-Nierenassoziationen relevant.",
+  "title": "Schwefeldioxid-Exposition und Nierenfunktion bei Herz-Kreislauf-Erkrankungen",
+  "sum": "Sekundäranalyse von 10.048 chinesischen Patienten (≥45 Jahre) mit kardiovaskulärer Erkrankung oder Hypertonie zu Langzeit-Luftverschmutzung und renaler Dysfunktion (2015–2020).",
+  "result": "Jede AQI-Steigerung um 1 Einheit war assoziiert mit erhöhten Odds für abnormales Kreatinin (OR = 1,0129, 95%-KI 1,0102–1,0157, p < 0,0001) und kardiovaskulärer Erkrankung mit Nierenfunktionsstörung (OR = 1,0084, 95%-KI 1,0055–1,0113, p < 0,0001). Schwefeldioxid war wichtiger Prädiktor in XGBoost/LightGBM-Modellen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43202392",
+  "journal": "Nephrology (Carlton)",
+  "year": "2026",
+  "author": "Jeong SM et al.",
+  "pubdate": "Dez. 2026",
+  "added": "17.12.2026",
+  "doi": "10.1111/nep.70335",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Gemäßigte Klimazone (Korea), vergleichbare Industrialisierung; identifiziert vulnerable Subgruppen relevant für deutsche Praxis.",
+  "title": "Langzeit-Luftverschmutzung und Nierenfunktion: Stärkere Effekte bei älteren Männern",
+  "sum": "Querschnittstudie mit 16.662 koreanischen Erwachsenen zur Assoziation zwischen 3-Jahres-Mittel-Luftschadstoffkonzentrationen und Nierenfunktion.",
+  "result": "PM₂,₅-Exposition (pro 10 µg/m³) führte zu eGFR-Rückgang von −2,7 mL/min/1,73 m² (p = 0,005) und erhöhtem Nierendysfunktions-Odds Ratio von 1,03 (95%-KI 1,01–1,06, p = 0,018). Stärkere Effekte bei Männern ≥60 Jahren und abdominaler Adipositas.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43250218",
   "journal": "Proc Natl Acad Sci U S A",
   "year": "2027",
