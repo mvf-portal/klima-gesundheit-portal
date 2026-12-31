@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43257811",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Leal Filho W et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1371/journal.pone.0364102",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "25 Länder (Afrika, Europa, Amerika, Asien); qualitative Wahrnehmungsstudie mit Praxisrelevanz für Politikentwicklung.",
+  "title": "Gesundheitsrisiken durch Klimawandel in Städten – Wissensdefizite und Prioritäten",
+  "sum": "Bibliometrische Analyse und internationale Umfrage unter 25 Ländern zu wahrgenommenen Gesundheitsfolgen des Klimawandels in urbanen Räumen.",
+  "result": "83,3 % der Befragten berichteten bereits Gesundheitsbeeinträchtigungen durch Klimaereignisse; 37 % hatten in den letzten Jahren Erkrankungen erlebt, die sie auf Klimawandel zurückführten. Mehrheit der Respondenten war „extrem",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43256884",
+  "journal": "J Glob Health",
+  "year": "2026",
+  "author": "Rudan D et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.7189/jogh.16.04289",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Sub-Sahara-Afrika; Rahmenkonzept und Multisektoral-Ansatz übertragbar, aber klinische und soziale Ressourcen grundlegend unterschiedlich.",
+  "title": "Klimawandel und Urbanisierung gefährden psychische Gesundheit in Sub-Sahara-Afrika",
+  "sum": "Narrative Literaturanalyse zur Rolle von Klimawandel, Migration, Urbanisierung und digitalen Veränderungen auf psychische Belastungen in Afrika südlich der Sahara.",
+  "result": "Schnelle gesellschaftliche Übergänge (Verstädterung, prekäre Beschäftigung, Klimavertreibung, Digital-Exposure, Netzwerkauflösung) erzeugen psychische Belastung durch Disruption von Identität, Zugehörigkeit und Sinnstiftung – besonders bei jungen Menschen. Psychische Gesundheit sollte als Folge gesellschaftlicher Transformation verstanden werden, nicht nur als Versorgungslücke.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43256859",
+  "journal": "Ann Agric Environ Med",
+  "year": "2026",
+  "author": "Stronka MK et al.",
+  "pubdate": "17.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.26444/aaem/210001",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polen; gemäßigte Klimazone, vergleichbare Bevölkerungsstruktur, psychologisches Interventionsprinzip übertragbar.",
+  "title": "Selbstwirksamkeit mindert Klimaangst und fördert psychisches Wohlbefinden",
+  "sum": "Strukturgleichungsmodell-Analyse der Beziehung zwischen Klimaangst, Selbstwirksamkeit und psychischem Wohlbefinden bei 638 jungen Erwachsenen.",
+  "result": "Selbstwirksamkeit mediiert den Zusammenhang zwischen Klimaangst und psychischem Wohlbefinden (PWB). Höhere Selbstwirksamkeit lindert signifikant die Symptome von Klimaangst und deren negative Auswirkungen auf das psychische Wohlbefinden. Umweltaktivismus und Werte tragen signifikant zu Klimaangst bei.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255688",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Ren X et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fpubh.2026.2017253",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Methodik übertragbar, aber Temperaturschwellen nicht auf Deutschland anwendbar.",
+  "title": "Temperatur und Feinstaub erhöhen gemeinsam das Schlaganfallrisiko",
+  "sum": "Studie untersuchte die kombinierte Wirkung von Kälteexposition und PM₂.₅-Belastung auf tägliche Schlaganfallzahlen in China.",
+  "result": "Bei extremer Kälte (5. Perzentil: -0,12 °C) führte ein Anstieg von PM₂.₅ um 49 μg/m³ zu 12,6 % höheren Schlaganfallzahlen (kumulatives RR = 1,126; 95 %-KI: 1,078–1,177). Gemeinsame Exposition gegenüber extremer Kälte und hohem PM₂.₅ zeigte ein RR von 1,258 (95 %-KI: 1,179–1,342) mit positiver Interaktion (RERI = 0,143; SI = 2,251).",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43247810",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Miao Y et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.1931978",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Methodik zur Kapazitätsplanung in Kliniken übertragbar, Klimavariabilität unterschiedlich.",
+  "title": "Regen und Luftschadstoffe verzögern geplante Kataraktoperationen",
+  "sum": "Datengestützte Netzwerkmodellierung der Assoziationen zwischen Wetterparametern, Luftqualität und täglichen Kataraktoperationen an einem Tertiärkrankenhaus.",
+  "result": "Differenzial-Evolution-optimierte Fuzzy Cognitive Map zeigte stärkste negative Assoziationen: Niederschlag (Gewicht: -0,0237), NO₂ (-0,0117), Taupunkt (-0,0104); positive Effekte von Mindesttemperatur (+0,0109) und Luftdruck (+0,0103). Umweltverschlechterungen korrelieren mit transienter Reduktion geplanter OPs, möglicherweise durch Zugänglichkeitsbarrieren für ältere Patienten.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43230651",
+  "journal": "Epidemiol Prev",
+  "year": "2026",
+  "author": "Cardani E et al.",
+  "pubdate": "Nov. 2026",
+  "added": "23.12.2026",
+  "doi": "10.19191/EP26.6.A989.130",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "English Abstract"
+  ],
+  "errata": [],
+  "transfer": "Italien (Mitteleuropa); Methodik zur Risikowahrnehmung durch Medienberichterstattung auf Deutschland anwendbar.",
+  "title": "Medienberichterstattung zur Mailänder Raucherfreizone: Narrativen und Risikowahrnehmung",
+  "sum": "Textanalyse von 30 Onlinemedien-Artikeln zur Luftqualitätsverordnung Mailands (Rauchverbot im Freien ab Januar 2025) bezüglich Framing und wissenschaftlicher Bezüge.",
+  "result": "63,3 % der Artikel waren neutral und informativ; nur 50 % zitieren wissenschaftliche oder institutionelle Quellen; moderate Inter-Rater-Übereinstimmung (Cohen's κ: 0,43–0,56). Zwei gegensätzliche Narrative: Verbot als Umweltmaßnahme vs. Einschränkung individueller Freiheitsrechte.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43252984",
   "journal": "J Vector Borne Dis",
   "year": "2026",
