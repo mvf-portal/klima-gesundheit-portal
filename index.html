@@ -2451,68 +2451,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "31. Dez. 2026, 05:00 Uhr";
+const SNAP_DATE = "1. Jan. 2027, 05:00 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"PLoS One", year:"2026", pmid:"43257811",
-    author:"Leal Filho W et al.", pubdate:"30.12.2026",
-    added:"30.12.2026", doi:"10.1371/journal.pone.0364102",
+    journal:"Lancet Planet Health", year:"2026", pmid:"43227960",
+    author:"Bose I et al.", pubdate:"22.12.2026",
+    added:"22.12.2026", doi:"10.1016/j.lanplh.2026.101555",
+    pubtype:["Journal Article", "Observational Study"], errata:[],
+    title:"Wasserknappheit als Pfad zwischen Klimahazarden und Ernährungsunsicherheit",
+    sum:"Cross-sectional-Studie mit 24.925 Erwachsenen in 23 Ländern zeigte, dass Wasserknappheit einen Großteil der Assoziation zwischen Überflutungen und Ernährungsunsicherheit vermittelt.",
+    result:"Überflutungsexposition assoziiert mit höherer Ernährungsunsicherheit (β=3,2 Prozentpunkte, 95%-KI 0,93–5,4) und höherer Wasserknappheit (β=0,88, 95%-KI 0,37–1,40). Wasserknappheit mediierte ~32% (95%-KI 13–91) des Überflutungseffekts.",
+    transfer:"Multi-länder, Low/Middle-Income; Mechanismus klimaunabhängig; für Präventionskonzepte relevant"
+  },
+  {
+    journal:"Lancet Planet Health", year:"2026", pmid:"43211663",
+    author:"Huebner GM et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.1016/j.lanplh.2026.101561",
     pubtype:["Journal Article"], errata:[],
-    title:"Gesundheitsrisiken durch Klimawandel in Städten – Wissensdefizite und Prioritäten",
-    sum:"Bibliometrische Analyse und internationale Umfrage unter 25 Ländern zu wahrgenommenen Gesundheitsfolgen des Klimawandels in urbanen Räumen.",
-    result:"83,3 % der Befragten berichteten bereits Gesundheitsbeeinträchtigungen durch Klimaereignisse; 37 % hatten in den letzten Jahren Erkrankungen erlebt, die sie auf Klimawandel zurückführten. Mehrheit der Respondenten war „extrem",
-    transfer:"25 Länder (Afrika, Europa, Amerika, Asien); qualitative Wahrnehmungsstudie mit Praxisrelevanz für Politikentwicklung."
+    title:"Sommerhitze und psychische Gesundheit in England",
+    sum:"Analyse von fast zwei Millionen Anrufen bei NHS-Telefonseelsorgen 2020–2023 zeigte Zusammenhang zwischen täglicher Temperatur und Inanspruchnahme psychischer Unterstützung.",
+    result:"Bei 99. Temperaturpercentil (22,6°C) Relatives Risiko für Anrufe 1,092 (95%-KI 1,066–1,118), entsprechend +9% im Vergleich zum minimalen Morbiditätspunkt (12,5°C). Kumulative Hitzewirkung maximal bei 3-Tage-Lag.",
+    transfer:"England, gemäßigte Klimazone, gutes Datensystem; übertragbar auf Deutschland"
   },
   {
-    journal:"J Glob Health", year:"2026", pmid:"43256884",
-    author:"Rudan D et al.", pubdate:"30.12.2026",
-    added:"30.12.2026", doi:"10.7189/jogh.16.04289",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Klimawandel und Urbanisierung gefährden psychische Gesundheit in Sub-Sahara-Afrika",
-    sum:"Narrative Literaturanalyse zur Rolle von Klimawandel, Migration, Urbanisierung und digitalen Veränderungen auf psychische Belastungen in Afrika südlich der Sahara.",
-    result:"Schnelle gesellschaftliche Übergänge (Verstädterung, prekäre Beschäftigung, Klimavertreibung, Digital-Exposure, Netzwerkauflösung) erzeugen psychische Belastung durch Disruption von Identität, Zugehörigkeit und Sinnstiftung – besonders bei jungen Menschen. Psychische Gesundheit sollte als Folge gesellschaftlicher Transformation verstanden werden, nicht nur als Versorgungslücke.",
-    transfer:"Sub-Sahara-Afrika; Rahmenkonzept und Multisektoral-Ansatz übertragbar, aber klinische und soziale Ressourcen grundlegend unterschiedlich."
-  },
-  {
-    journal:"Front Public Health", year:"2026", pmid:"43255688",
-    author:"Ren X et al.", pubdate:"15.12.2026",
-    added:"30.12.2026", doi:"10.3389/fpubh.2026.2017253",
+    journal:"Front Public Health", year:"2026", pmid:"43260124",
+    author:"Li S et al.", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fpubh.2026.2032639",
     pubtype:["Journal Article"], errata:[],
-    title:"Temperatur und Feinstaub erhöhen gemeinsam das Schlaganfallrisiko",
-    sum:"Studie untersuchte die kombinierte Wirkung von Kälteexposition und PM₂.₅-Belastung auf tägliche Schlaganfallzahlen in China.",
-    result:"Bei extremer Kälte (5. Perzentil: -0,12 °C) führte ein Anstieg von PM₂.₅ um 49 μg/m³ zu 12,6 % höheren Schlaganfallzahlen (kumulatives RR = 1,126; 95 %-KI: 1,078–1,177). Gemeinsame Exposition gegenüber extremer Kälte und hohem PM₂.₅ zeigte ein RR von 1,258 (95 %-KI: 1,179–1,342) mit positiver Interaktion (RERI = 0,143; SI = 2,251).",
-    transfer:"China; Methodik übertragbar, aber Temperaturschwellen nicht auf Deutschland anwendbar."
+    title:"Luftschadstoffe und Kinderatemwegseinweisungen in Lanzhou",
+    sum:"Zeitreihenstudie (2023–2024, 731 Tage) verband tägliche Kindereinweisungen wegen Atemwegserkrankungen mit Luftqualität und PM₂.₅-Speziation.",
+    result:"NO₂ signifikant assoziiert mit Atemwegsaufnahmen bei Lag 0: IRR 1,102 (95%-KI 1,040–1,167) pro IQR 19,7 μg/m³. Assoziation robust nach Overdispersion-Korrektur und gegenseitiger Anpassung. Schulkinder zeigten höchste Effekte (IRR 1,202, 95%-KI 1,103–1,310).",
+    transfer:"China, Nordostasien; Luftverschmutzungs-Methodik übertragbar; PM₂.₅/NO₂-Schwellen nicht direkt"
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43247810",
-    author:"Miao Y et al.", pubdate:"11.12.2026",
-    added:"28.12.2026", doi:"10.3389/fpubh.2026.1931978",
+    journal:"Lancet Planet Health", year:"2026", pmid:"43126175",
+    author:"Slutzman JE et al.", pubdate:"02.12.2026",
+    added:"02.12.2026", doi:"10.1016/j.lanplh.2026.101540",
     pubtype:["Journal Article"], errata:[],
-    title:"Regen und Luftschadstoffe verzögern geplante Kataraktoperationen",
-    sum:"Datengestützte Netzwerkmodellierung der Assoziationen zwischen Wetterparametern, Luftqualität und täglichen Kataraktoperationen an einem Tertiärkrankenhaus.",
-    result:"Differenzial-Evolution-optimierte Fuzzy Cognitive Map zeigte stärkste negative Assoziationen: Niederschlag (Gewicht: -0,0237), NO₂ (-0,0117), Taupunkt (-0,0104); positive Effekte von Mindesttemperatur (+0,0109) und Luftdruck (+0,0103). Umweltverschlechterungen korrelieren mit transienter Reduktion geplanter OPs, möglicherweise durch Zugänglichkeitsbarrieren für ältere Patienten.",
-    transfer:"China; Methodik zur Kapazitätsplanung in Kliniken übertragbar, Klimavariabilität unterschiedlich."
+    title:"Treibhausgasemissionen aus Nierenerkrankungsversorgung in Schweden",
+    sum:"Retrospektive Emissionsmodellierung für 24.660 Patienten mit chronischer Nierenerkrankung in Halland 2019 berechnete Gesamt- und pro-Patient-Emissionen nach Versorgungstyp.",
+    result:"Gesamtemissionen 12.589 Tonnen CO₂-Äquivalent. Pro-Patient: CKD-Stadium 3a 445 kg CO₂e, Dialysepatienten 8.144 kg CO₂e. Pro Encounter: Chirurgie 67,7 kg CO₂e, Hämodialyse 35,8 kg CO₂e. Scope 3 (Waren, Supplies) dominiert.",
+    transfer:"Schweden, gemäßigte Klimazone, vergleichbare Gesundheitsstruktur; übertragbar auf Deutschland"
   },
   {
-    journal:"Epidemiol Prev", year:"2026", pmid:"43230651",
-    author:"Cardani E et al.", pubdate:"Nov. 2026",
-    added:"23.12.2026", doi:"10.19191/EP26.6.A989.130",
-    pubtype:["Journal Article", "Observational Study", "English Abstract"], errata:[],
-    title:"Medienberichterstattung zur Mailänder Raucherfreizone: Narrativen und Risikowahrnehmung",
-    sum:"Textanalyse von 30 Onlinemedien-Artikeln zur Luftqualitätsverordnung Mailands (Rauchverbot im Freien ab Januar 2025) bezüglich Framing und wissenschaftlicher Bezüge.",
-    result:"63,3 % der Artikel waren neutral und informativ; nur 50 % zitieren wissenschaftliche oder institutionelle Quellen; moderate Inter-Rater-Übereinstimmung (Cohen's κ: 0,43–0,56). Zwei gegensätzliche Narrative: Verbot als Umweltmaßnahme vs. Einschränkung individueller Freiheitsrechte.",
-    transfer:"Italien (Mitteleuropa); Methodik zur Risikowahrnehmung durch Medienberichterstattung auf Deutschland anwendbar."
-  },
-  {
-    journal:"Ann Agric Environ Med", year:"2026", pmid:"43256859",
-    author:"Stronka MK et al.", pubdate:"17.12.2026",
-    added:"30.12.2026", doi:"10.26444/aaem/210001",
+    journal:"Lancet Planet Health", year:"2026", pmid:"43258595",
+    author:"Chomik R et al.", pubdate:"Dez. 2026",
+    added:"30.12.2026", doi:"10.1016/j.lanplh.2026.101568",
     pubtype:["Journal Article"], errata:[],
-    title:"Selbstwirksamkeit mindert Klimaangst und fördert psychisches Wohlbefinden",
-    sum:"Strukturgleichungsmodell-Analyse der Beziehung zwischen Klimaangst, Selbstwirksamkeit und psychischem Wohlbefinden bei 638 jungen Erwachsenen.",
-    result:"Selbstwirksamkeit mediiert den Zusammenhang zwischen Klimaangst und psychischem Wohlbefinden (PWB). Höhere Selbstwirksamkeit lindert signifikant die Symptome von Klimaangst und deren negative Auswirkungen auf das psychische Wohlbefinden. Umweltaktivismus und Werte tragen signifikant zu Klimaangst bei.",
-    transfer:"Polen; gemäßigte Klimazone, vergleichbare Bevölkerungsstruktur, psychologisches Interventionsprinzip übertragbar."
+    title:"Hitzeeffekte auf Inanspruchnahme von Gesundheitsleistungen in Australien",
+    sum:"Nationale Panelanalyse verband Hitzewellen (2002–2022) mit Inanspruchnahme von Hausarzt-, Apothekenleistungen und Akutkliniken.",
+    result:"Hitzewochenwochen assoziiert mit Reduktion ambulanter Versorgung (MBS –0,9%, 95%-KI –1,5 bis –0,4; PBS –0,7%, 95%-KI –1,0 bis –0,4), aber Anstieg Akutsektor (Hospitalisation +0,45%, 95%-KI 0,04–0,85; Notaufnahme +1,5%, 95%-KI 0,7–2,3). Psychische Notfälle +2,2–2,4%.",
+    transfer:"Australien, Tropisch/Subtropisch; Methodik übertragbar; höhere Temperaturschwellen als Deutschland"
+  },
+  {
+    journal:"Bull World Health Organ", year:"2027", pmid:"43261465",
+    author:"Islam MS et al.", pubdate:"01.01.2027",
+    added:"31.12.2026", doi:"10.2471/BLT.26.296032",
+    pubtype:["Journal Article"], errata:[],
+    title:"Klimabedingte Vertreibung und Kontinuität der Müttergesundheitsversorgung",
+    sum:"Querschnittsstudie mit 2.408 Frauen in vier klimavulnerablen Bezirken Bangladeschs untersuchte Assoziation von Vertreibung durch Klimahazarden mit Kontinuität der Mutterschaftsversorgung.",
+    result:"Vertriebene Frauen ≤5,2% mit hoher Versorgungskontinuität vs. 20,8% nicht-vertriebene. Adjustiertes Relatives Risiko für hohe Kontinuität: aRRR 0,16 (95%-KI 0,11–0,22). Bei wiederholter Vertreibung und Slow-Onset-Hazarden (Ufererosion) noch geringer: aRRR 0,03 (95%-KI 0,01–0,05).",
+    transfer:"Bangladesch, Tropisch; Methodik für Resilienzplanung in Katastrophengebieten relevant"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2523,7 +2523,7 @@ const RADAR_STAND = "31.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#klima-gesundheit";
 const RADAR_EIGENES = 1;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-02-03", "2027-02-03", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-02-15"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10", "2027-02-09", "2027-02-26"], [], []];
+const RADAR_FRISTEN = [["2026-12-31"], [], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-11", "2027-01-29"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-03-01", "2027-03-05", "2027-02-10", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2537,10 +2537,9 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "31.12.2026";
+const NEWS_STAND = "01.01.2027";
 const NEWS = [
   {titel:"Klimawandel verändert Hautkrankheiten: Studie aus 136 Ländern", datum:"2026-09-30", url:"https://www.monitor-versorgungsforschung.de/news/klimawandel-veraendert-hautkrankheiten-studie-aus-136-laendern/"},
-  {titel:"Hitzeschutz-Erklärung für Europa: IKK classic unterzeichnet", datum:"2026-08-31", url:"https://www.monitor-versorgungsforschung.de/news/hitzeschutz-erklaerung-fuer-europa-ikk-classic-unterzeichnet/"},
 ];
 // === NEWS-BLOCK-ENDE ===
 

@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43261465",
+  "journal": "Bull World Health Organ",
+  "year": "2027",
+  "author": "Islam MS et al.",
+  "pubdate": "01.01.2027",
+  "added": "31.12.2026",
+  "doi": "10.2471/BLT.26.296032",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Bangladesch, Tropisch; Methodik für Resilienzplanung in Katastrophengebieten relevant",
+  "title": "Klimabedingte Vertreibung und Kontinuität der Müttergesundheitsversorgung",
+  "sum": "Querschnittsstudie mit 2.408 Frauen in vier klimavulnerablen Bezirken Bangladeschs untersuchte Assoziation von Vertreibung durch Klimahazarden mit Kontinuität der Mutterschaftsversorgung.",
+  "result": "Vertriebene Frauen ≤5,2% mit hoher Versorgungskontinuität vs. 20,8% nicht-vertriebene. Adjustiertes Relatives Risiko für hohe Kontinuität: aRRR 0,16 (95%-KI 0,11–0,22). Bei wiederholter Vertreibung und Slow-Onset-Hazarden (Ufererosion) noch geringer: aRRR 0,03 (95%-KI 0,01–0,05).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260124",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Li S et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.2032639",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, Nordostasien; Luftverschmutzungs-Methodik übertragbar; PM₂.₅/NO₂-Schwellen nicht direkt",
+  "title": "Luftschadstoffe und Kinderatemwegseinweisungen in Lanzhou",
+  "sum": "Zeitreihenstudie (2023–2024, 731 Tage) verband tägliche Kindereinweisungen wegen Atemwegserkrankungen mit Luftqualität und PM₂.₅-Speziation.",
+  "result": "NO₂ signifikant assoziiert mit Atemwegsaufnahmen bei Lag 0: IRR 1,102 (95%-KI 1,040–1,167) pro IQR 19,7 μg/m³. Assoziation robust nach Overdispersion-Korrektur und gegenseitiger Anpassung. Schulkinder zeigten höchste Effekte (IRR 1,202, 95%-KI 1,103–1,310).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43258595",
+  "journal": "Lancet Planet Health",
+  "year": "2026",
+  "author": "Chomik R et al.",
+  "pubdate": "Dez. 2026",
+  "added": "30.12.2026",
+  "doi": "10.1016/j.lanplh.2026.101568",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australien, Tropisch/Subtropisch; Methodik übertragbar; höhere Temperaturschwellen als Deutschland",
+  "title": "Hitzeeffekte auf Inanspruchnahme von Gesundheitsleistungen in Australien",
+  "sum": "Nationale Panelanalyse verband Hitzewellen (2002–2022) mit Inanspruchnahme von Hausarzt-, Apothekenleistungen und Akutkliniken.",
+  "result": "Hitzewochenwochen assoziiert mit Reduktion ambulanter Versorgung (MBS –0,9%, 95%-KI –1,5 bis –0,4; PBS –0,7%, 95%-KI –1,0 bis –0,4), aber Anstieg Akutsektor (Hospitalisation +0,45%, 95%-KI 0,04–0,85; Notaufnahme +1,5%, 95%-KI 0,7–2,3). Psychische Notfälle +2,2–2,4%.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43227960",
+  "journal": "Lancet Planet Health",
+  "year": "2026",
+  "author": "Bose I et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1016/j.lanplh.2026.101555",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Multi-länder, Low/Middle-Income; Mechanismus klimaunabhängig; für Präventionskonzepte relevant",
+  "title": "Wasserknappheit als Pfad zwischen Klimahazarden und Ernährungsunsicherheit",
+  "sum": "Cross-sectional-Studie mit 24.925 Erwachsenen in 23 Ländern zeigte, dass Wasserknappheit einen Großteil der Assoziation zwischen Überflutungen und Ernährungsunsicherheit vermittelt.",
+  "result": "Überflutungsexposition assoziiert mit höherer Ernährungsunsicherheit (β=3,2 Prozentpunkte, 95%-KI 0,93–5,4) und höherer Wasserknappheit (β=0,88, 95%-KI 0,37–1,40). Wasserknappheit mediierte ~32% (95%-KI 13–91) des Überflutungseffekts.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43211663",
+  "journal": "Lancet Planet Health",
+  "year": "2026",
+  "author": "Huebner GM et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1016/j.lanplh.2026.101561",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England, gemäßigte Klimazone, gutes Datensystem; übertragbar auf Deutschland",
+  "title": "Sommerhitze und psychische Gesundheit in England",
+  "sum": "Analyse von fast zwei Millionen Anrufen bei NHS-Telefonseelsorgen 2020–2023 zeigte Zusammenhang zwischen täglicher Temperatur und Inanspruchnahme psychischer Unterstützung.",
+  "result": "Bei 99. Temperaturpercentil (22,6°C) Relatives Risiko für Anrufe 1,092 (95%-KI 1,066–1,118), entsprechend +9% im Vergleich zum minimalen Morbiditätspunkt (12,5°C). Kumulative Hitzewirkung maximal bei 3-Tage-Lag.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43126175",
+  "journal": "Lancet Planet Health",
+  "year": "2026",
+  "author": "Slutzman JE et al.",
+  "pubdate": "02.12.2026",
+  "added": "02.12.2026",
+  "doi": "10.1016/j.lanplh.2026.101540",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden, gemäßigte Klimazone, vergleichbare Gesundheitsstruktur; übertragbar auf Deutschland",
+  "title": "Treibhausgasemissionen aus Nierenerkrankungsversorgung in Schweden",
+  "sum": "Retrospektive Emissionsmodellierung für 24.660 Patienten mit chronischer Nierenerkrankung in Halland 2019 berechnete Gesamt- und pro-Patient-Emissionen nach Versorgungstyp.",
+  "result": "Gesamtemissionen 12.589 Tonnen CO₂-Äquivalent. Pro-Patient: CKD-Stadium 3a 445 kg CO₂e, Dialysepatienten 8.144 kg CO₂e. Pro Encounter: Chirurgie 67,7 kg CO₂e, Hämodialyse 35,8 kg CO₂e. Scope 3 (Waren, Supplies) dominiert.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43257811",
   "journal": "PLoS One",
   "year": "2026",
