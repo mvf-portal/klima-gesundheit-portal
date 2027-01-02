@@ -1,5 +1,119 @@
 [
  {
+  "pmid": "43264633",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Zhou X et al.",
+  "pubdate": "17.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.3389/fpubh.2026.2023127",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "China – Grundkonzepte zur Verknüpfung von Klima, Ökologie und Humangesundheit prinzipiell übertragbar, aber keine direkten Humangesundheitszahlen vorhanden.",
+  "title": "Klima, Vibrio und Antibiotikaresistenz in Meeresfrüchten: Surveillance-Rahmen",
+  "sum": "Die Studie entwickelt einen Überwachungsrahmen für die Wechselwirkung von Klimawandel, Vibrio-Bakterien und Antibiotikaresistenz in aquatischen Lebensmittelsystemen.",
+  "result": "Kein Review-Paper mit quantitativen Befunden zu Human-Health-Outcomes. Es werden plausible Übertragungsmechanismen (Chitininduzierte Kompetenz, konjugative Elemente, Biofilm-assoziierte Übertragung) beschrieben, aber keine abgeschlossenen Evidenzpfade von Klimatreiber über Exposition bis zur klinischen Erkrankung demonstriert. Der Rahmen unterscheidet Resistenzgen-Detektion, potenzielle Mobilität, phänotypische Resistenz und Übertragung, fordert aber gezielte Untersuchungen klinischer Outcomes ein.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43239740",
+  "journal": "Womens Health (Lond)",
+  "year": "2026",
+  "author": "Nugroho E",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1177/17455057261520667",
+  "pubtype": [
+   "Editorial"
+  ],
+  "errata": [],
+  "transfer": "Indonesien Fallbeispiel – Prinzipien der Katastrophenvorsorge für reproduktive Gesundheit universal übertragbar auf Deutschland.",
+  "title": "Sexuelle und reproduktive Gesundheit in Katastrophenvorsorge",
+  "sum": "Editorial-Analyse fordert Integration von Vorbereitungsmaßnahmen für sexuelle und reproduktive Gesundheitsservices als Kernfunktion der Katastrophenrisiko-Governance bei Klimakrise und Extremwetter.",
+  "result": "Kern-Erkenntnisse: Klimawandel und Naturkatastrophen unterbrechen Frauengesundheitsservices genau dann, wenn Frauen, Mädchen und Neugeborene sie brauchen (Schwangerschaftsschutz, sichere Geburt, Kontrazeption, Menstruationshygiene, postnatale Versorgung, Stillunterstützung); Risikobekämpfung erfordert klare institutionelle Verantwortlichkeiten, nachhaltige Finanzierung, trainiertes Personal, Notfallmaterial, funktionierende Referralsysteme und Gemeinschaftsbeteiligung; routinemäßige Preparedness-Assessments können Lücken vor Krisen identifizieren.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43238055",
+  "journal": "Curr Oncol",
+  "year": "2026",
+  "author": "Mirasheh M et al.",
+  "pubdate": "11.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/curroncol33120783",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Südeuropa, gemäßigte Zone – aber absolute Temperaturschwellen und Expositionsmuster nicht 1:1 auf Deutschland übertragbar; Governance-Ansätze und Reduktionspotenziale der Reiseemissionen relevant.",
+  "title": "Klima, Umwelt und gynäkologische Krebsarten: Emissionen und Gesundheitsfolgen",
+  "sum": "Narrative Review untersucht Auswirkungen von Temperatur, Luftverschmutzung und UV-Strahlung auf Eierstock-, Gebärmutter- und Gebärmutterhalskrebs sowie den Kohlenstoff-Fußabdruck diagnostischer und therapeutischer Prozesse.",
+  "result": "Positive Assoziationen: erhöhte Temperaturen mit Eierstock- und Gebärmutterhalskrebs-Inzidenz und -Mortalität sowie Gebärmutter-Krebs-Mortalität. PM2,5 und NO2 zeigten stärkste Evidenz für erhöhtes Krebsrisiko, aber Assoziationsstärke variierte by Krebstyp. UV-B-Strahlung: inverse Assoziation mit Eierstock- und Gebärmutterkrebs, aber positive mit Gebärmutterhalskrebs. Künstliches Licht bei Nacht assoziiert mit Eierstock-Krebs-Mortalität. Kohlenstoff-Fußabdruck des Gesundheitswesens primär durch Patientenverkehr getrieben. Heterogene Richtung und Ausmaß der Assoziationen über Krebstypen hinweg.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43219816",
+  "journal": "Proc Nutr Soc",
+  "year": "2026",
+  "author": "Mayes S et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1017/S0029665126106211",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Semiaride und Tropen – Methodik klimaresilient, aber Anbausysteme nicht auf gemäßigte Zone anwendbar.",
+  "title": "Untergenutzte Kulturpflanzen zur Ernährungssicherung unter Klimawandel",
+  "sum": "Review untersucht Potenzial von weniger kultivierten Pflanzen (Flügelbohne, Hirse, Bambara-Erdnuss) zur Sicherung Ernährung unter Klimastress und degradierter Böden.",
+  "result": "Drei global wichtige Getreide (Weizen, Reis, Mais) liefern über 50% der menschlichen Kalorien, sind aber unter Klimawandel gefährdet. Untergenutzte Kulturen zeigen höhere Proteinkonzentrationen als Staples, höhere Stresstoleranz, niedrigere Bewässerungserfordernisse und geringere externe Inputs. Diese Sorten könnten in degradierten, regenfederabhängigen Umgebungen besser gedeihen als konventionelle Staples – konkrete Ertragszahlen unter Klimastress nicht angegeben.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43186788",
+  "journal": "Environ Res",
+  "year": "2027",
+  "author": "Clarke RB et al.",
+  "pubdate": "08.02.2027",
+  "added": "14.12.2026",
+  "doi": "10.1016/j.envres.2026.126393",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Dänemark, gemäßigte Klimazone, vergleichbare Versorgungsstruktur zu Deutschland.",
+  "title": "Luftverschmutzung und Kindheitsgegensätze: Auswirkungen auf Schulleistung",
+  "sum": "Kohortenstudie untersuchte unabhängige und gemeinsame Effekte von Feinstaub-Exposition und Kindheitsnachteil auf Schulleistungen in Dänemark.",
+  "result": "Luftverschmutzung war unabhängig mit schlechterer Schulleistung assoziiert. Bei 15-Jahres-PM2,5-Exposition zeigte sich in der Gruppe mit niedriger Kindheitsbelastung die stärkste Assoziation (−0,81 GPA-Punkte pro 5 μg/m³ PM2,5-Anstieg [95%-KI −0,87 bis −0,74]), während die Gruppe mit hoher Belastung schwächer betroffen war (−0,36 [−0,47 bis −0,24]). PM10 zeigte ein ähnliches, aber schwächeres Muster. Eine Interaktion, dass Kindheitsnachteil die Luftschadstoff-Suszeptibilität erhöht, fand sich nicht konsistent.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43006798",
+  "journal": "Gynecol Endocrinol",
+  "year": "2026",
+  "author": "Genazzani AR et al.",
+  "pubdate": "31.12.2026",
+  "added": "10.11.2026",
+  "doi": "10.1080/09513590.2026.2758440",
+  "pubtype": [
+   "Consensus Statement",
+   "Journal Article",
+   "Practice Guideline",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "International, Europa prominent vertreten (Schweiz, Deutschland, Italien, Polen, Skandinavien); Grundprinzipien der Klimaresilience in der Adoleszentengesundheit breit übertragbar.",
+  "title": "Adoleszentengesundheit in Zeiten von Klimawandel und Digitalisierung",
+  "sum": "Internationale Positionspapier adressiert biopsychosoziale Gesundheitsherausforderungen für Jugendliche inklusive Klimawandel, psychische Gesundheit, Infektionen und digitale Risiken.",
+  "result": "Kernaussagen: Klimawandel und extreme Wetterereignisse beeinträchtigen Adoleszenten mental und reproduktiv; Jugendliche benötigen spezialisierte, entwicklungsgerechte Gesundheitssysteme; Investitionen in Adoleszentenegesundheit generieren unmittelbare Vorteile und verbessern langfristige Erwachsenenergebnisse. Die Empfehlungen betonen adoleszentengerechte Systeme, Jugendbeteiligung, Zugangsgerechtigkeit und multidisziplinäre Zusammenarbeit – konkrete Zahlen zu Klimaschäden bei Jugendlichen nicht berichtet.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43261465",
   "journal": "Bull World Health Organ",
   "year": "2027",
